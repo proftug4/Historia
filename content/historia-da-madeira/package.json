@@ -351,6 +351,26 @@
           "pt": "Resultados definitivos de 2021 e série retrospectiva da população residente, desde 1864.",
           "en": "Final 2021 census results and retrospective resident population series from 1864."
         }
+      },
+      {
+        "id": "ifcn-desertas",
+        "title": "Reserva Natural das Ilhas Desertas",
+        "publisher": "Instituto das Florestas e Conservação da Natureza",
+        "url": "https://ifcn.madeira.gov.pt/pt/areas-protegidas/ilhas-desertas?format=html",
+        "note": {
+          "pt": "História da protecção legal e enquadramento da conservação do lobo-marinho.",
+          "en": "History of legal protection and background on monk seal conservation."
+        }
+      },
+      {
+        "id": "ifcn-selvagens",
+        "title": "Sobre: Ilhas Selvagens",
+        "publisher": "Instituto das Florestas e Conservação da Natureza",
+        "url": "https://ifcn.madeira.gov.pt/pt/areas-protegidas/ilhas-selvagens/sobre?format=html",
+        "note": {
+          "pt": "Descrição das Selvagens e da criação da reserva em 1971.",
+          "en": "Description of the Selvagens and the creation of their reserve in 1971."
+        }
       }
     ],
     "resources": [
@@ -454,7 +474,15 @@
         "end": {
           "year": 1419
         },
-        "approximate": true
+        "approximate": true,
+        "places": [
+          "porto-santo",
+          "machico"
+        ],
+        "entities": [
+          "zarco",
+          "tristao"
+        ]
       },
       {
         "id": "doacao-a-d-henrique",
@@ -475,7 +503,14 @@
           "pt": "A carta de 1433 atribuiu a D. Henrique rendas e jurisdição, com reservas próprias da Coroa. A Ordem de Cristo recebeu competências espirituais. A mesma operação distribuiu, assim, direitos económicos, judiciais e religiosos por instituições diferentes.",
           "en": "The 1433 charter granted Henry revenues and jurisdiction, with certain powers reserved to the Crown. The Order of Christ received ecclesiastical authority. The grant thus distributed economic, judicial and religious powers among different institutions."
         },
-        "certainty": "documented"
+        "certainty": "documented",
+        "places": [
+          "porto-santo",
+          "funchal"
+        ],
+        "entities": [
+          "infante-henrique"
+        ]
       },
       {
         "id": "cartas-de-capitania",
@@ -501,7 +536,17 @@
           "year": 1450,
           "month": 11,
           "day": 1
-        }
+        },
+        "places": [
+          "machico",
+          "porto-santo",
+          "funchal"
+        ],
+        "entities": [
+          "tristao",
+          "perestrelo",
+          "zarco"
+        ]
       },
       {
         "id": "acucar-e-trabalho-escravizado",
@@ -525,7 +570,11 @@
         "end": {
           "year": 1529
         },
-        "approximate": true
+        "approximate": true,
+        "places": [
+          "funchal",
+          "machico"
+        ]
       },
       {
         "id": "encomendas-flamengas",
@@ -549,7 +598,10 @@
         "end": {
           "year": 1529
         },
-        "approximate": true
+        "approximate": true,
+        "places": [
+          "funchal"
+        ]
       },
       {
         "id": "saque-do-funchal",
@@ -568,7 +620,10 @@
           "pt": "Uma força francesa comandada por Peyrot de Monluc saqueou a cidade. O episódio expôs a vulnerabilidade de um porto comercial e teve repercussões diplomáticas no reinado de D. Sebastião. Uma força de socorro enviada da metrópole também praticou pilhagens, segundo o estudo do Arquivo Histórico da Madeira.",
           "en": "A French force led by Peyrot de Monluc sacked the city. The episode exposed the vulnerability of a trading port and had diplomatic repercussions during the reign of King Sebastian. According to the study published by the Madeira Historical Archive, a relief force sent from mainland Portugal also looted the city."
         },
-        "certainty": "documented"
+        "certainty": "documented",
+        "places": [
+          "funchal"
+        ]
       },
       {
         "id": "vinho-e-cereais",
@@ -593,7 +648,10 @@
         "end": {
           "year": 1799
         },
-        "approximate": true
+        "approximate": true,
+        "places": [
+          "funchal"
+        ]
       },
       {
         "id": "ocupacoes-britanicas",
@@ -618,6 +676,9 @@
         },
         "resources": [
           "funchal-1827"
+        ],
+        "places": [
+          "funchal"
         ]
       },
       {
@@ -642,6 +703,9 @@
         "certainty": "documented",
         "resources": [
           "quadro-1821"
+        ],
+        "places": [
+          "funchal"
         ]
       },
       {
@@ -666,7 +730,13 @@
         "end": {
           "year": 1899
         },
-        "approximate": true
+        "approximate": true,
+        "places": [
+          "funchal"
+        ],
+        "entities": [
+          "bordadeiras"
+        ]
       },
       {
         "id": "priscilla-havai",
@@ -685,7 +755,11 @@
           "pt": "A barca Priscilla saiu do Funchal em Junho de 1878 com emigrantes recrutados para o Havai. A procura de trabalho nas plantações de açúcar fez cruzar dois arquipélagos. O percurso de Estevão Pedro de Alencastre, natural do Porto Santo e mais tarde bispo no Havai, mostra como se formaram comunidades para lá do primeiro embarque.",
           "en": "The barque Priscilla left Funchal in June 1878 carrying emigrants recruited for Hawaiʻi. Demand for labour on sugar plantations linked two archipelagos. The life of Estevão Pedro de Alencastre, born on Porto Santo and later a bishop in Hawaiʻi, shows how communities formed beyond that first voyage."
         },
-        "certainty": "documented"
+        "certainty": "documented",
+        "places": [
+          "funchal",
+          "honolulu"
+        ]
       },
       {
         "id": "autonomia-administrativa",
@@ -706,7 +780,10 @@
           "pt": "O decreto de 8 de Agosto de 1901 estendeu à Madeira um regime administrativo próximo do estabelecido para distritos açorianos. A Junta Geral assumiu competências distritais, num regime sujeito ao quadro do Estado central.",
           "en": "The decree of 8 August 1901 extended to Madeira an administrative system similar to the one established for Azorean districts. The General Board exercised district powers within a framework set by the central state."
         },
-        "certainty": "documented"
+        "certainty": "documented",
+        "places": [
+          "funchal"
+        ]
       },
       {
         "id": "revolta-da-farinha",
@@ -727,7 +804,10 @@
           "pt": "O decreto de Janeiro restabeleceu o monopólio da importação de cereais a favor de um grupo de moageiros. Houve manifestações e greve de estivadores no Funchal, e a polícia reprimiu os protestos. A contestação reuniu trabalhadores, instituições locais e sectores do comércio.",
           "en": "The January decree restored a monopoly on grain imports for a group of millers. There were demonstrations and a dockworkers’ strike in Funchal, and the police suppressed the protests. Workers, local institutions and parts of the business community opposed the decree."
         },
-        "certainty": "documented"
+        "certainty": "documented",
+        "places": [
+          "funchal"
+        ]
       },
       {
         "id": "revolta-da-madeira",
@@ -753,7 +833,13 @@
           "year": 1931,
           "month": 5,
           "day": 2
-        }
+        },
+        "places": [
+          "funchal"
+        ],
+        "entities": [
+          "sousa-dias"
+        ]
       },
       {
         "id": "comissao-hidraulica",
@@ -796,7 +882,11 @@
         "end": {
           "year": 1959
         },
-        "approximate": true
+        "approximate": true,
+        "places": [
+          "agua-de-pena",
+          "venezuela"
+        ]
       },
       {
         "id": "aeroportos-madeira-porto-santo",
@@ -822,7 +912,38 @@
           "year": 1964,
           "month": 7,
           "day": 8
-        }
+        },
+        "places": [
+          "porto-santo",
+          "santa-cruz"
+        ]
+      },
+      {
+        "id": "reservas-insulares",
+        "start": {
+          "year": 1971
+        },
+        "category": "ambiente",
+        "sources": [
+          "ifcn-desertas",
+          "ifcn-selvagens"
+        ],
+        "title": {
+          "pt": "As Selvagens e as Desertas recebem protecção",
+          "en": "The Selvagens and Desertas gain protection"
+        },
+        "body": {
+          "pt": "A reserva das Selvagens foi criada em 1971. Nas Desertas, a protecção legal chegou em 1990, após o início de um programa de conservação do lobo-marinho. A história ambiental do arquipélago inclui estas ilhas e os espaços marinhos que as rodeiam.",
+          "en": "The Selvagens reserve was created in 1971. The Desertas gained legal protection in 1990, following the start of a monk seal conservation programme. The archipelago’s environmental history includes these islands and their surrounding waters."
+        },
+        "certainty": "documented",
+        "end": {
+          "year": 1990
+        },
+        "places": [
+          "selvagens",
+          "desertas"
+        ]
       },
       {
         "id": "transicao-democratica",
@@ -843,7 +964,10 @@
           "pt": "A queda da ditadura em 25 de Abril abriu espaço à reorganização política na Madeira. Movimentos e partidos apresentaram propostas de autogoverno e discutiram a representação regional. A forma concreta da autonomia foi objecto de debate durante o período constituinte.",
           "en": "The fall of the dictatorship on 25 April opened the way for political reorganisation in Madeira. Movements and parties put forward proposals for self-government and debated regional representation. The form autonomy would take was debated during the constituent period."
         },
-        "certainty": "documented"
+        "certainty": "documented",
+        "places": [
+          "funchal"
+        ]
       },
       {
         "id": "autonomia-1976",
@@ -867,6 +991,12 @@
         "certainty": "documented",
         "resources": [
           "diario-constituinte"
+        ],
+        "places": [
+          "funchal"
+        ],
+        "entities": [
+          "assembleia-regional"
         ]
       },
       {
@@ -889,6 +1019,9 @@
         "certainty": "documented",
         "resources": [
           "ficha-laurissilva"
+        ],
+        "places": [
+          "laurissilva"
         ]
       },
       {
@@ -909,6 +1042,712 @@
           "en": "The final results recorded 250,744 residents, 6.4% fewer than in 2011. The series also shows rises and falls in earlier decades. The totals reveal the change, while explaining it requires evidence on migration, births and deaths."
         },
         "certainty": "documented"
+      }
+    ],
+    "places": [
+      {
+        "id": "porto-santo",
+        "title": {
+          "pt": "Porto Santo",
+          "en": "Porto Santo"
+        },
+        "body": {
+          "pt": "Ponto aproximado em Vila Baleira. Porto Santo foi sede de capitania e abriu o primeiro dos dois aeroportos do arquipélago.",
+          "en": "Approximate point at Vila Baleira. Porto Santo was the seat of a captaincy and opened the first of the archipelago’s two airports."
+        },
+        "sources": [
+          "eve-madeira",
+          "ana-aeroportos"
+        ],
+        "coordinate": [
+          -16.333,
+          33.06
+        ]
+      },
+      {
+        "id": "machico",
+        "title": {
+          "pt": "Machico",
+          "en": "Machico"
+        },
+        "body": {
+          "pt": "A povoação deu nome à capitania de Tristão Vaz Teixeira.",
+          "en": "The settlement gave its name to Tristão Vaz Teixeira’s captaincy."
+        },
+        "sources": [
+          "eve-madeira",
+          "visit-historia"
+        ],
+        "coordinate": [
+          -16.765,
+          32.719
+        ]
+      },
+      {
+        "id": "funchal",
+        "title": {
+          "pt": "Funchal",
+          "en": "Funchal"
+        },
+        "body": {
+          "pt": "Porto comercial, sede distrital e centro das instituições regionais.",
+          "en": "Trading port, district seat and centre of regional government."
+        },
+        "sources": [
+          "eve-madeira",
+          "ocupacoes-britanicas",
+          "questao-autonomica"
+        ],
+        "coordinate": [
+          -16.908,
+          32.647
+        ]
+      },
+      {
+        "id": "santa-cruz",
+        "title": {
+          "pt": "Santa Cruz",
+          "en": "Santa Cruz"
+        },
+        "body": {
+          "pt": "Ponto aproximado do aeroporto da Madeira, no concelho de Santa Cruz.",
+          "en": "Approximate point of Madeira Airport, in the municipality of Santa Cruz."
+        },
+        "sources": [
+          "ana-madeira"
+        ],
+        "coordinate": [
+          -16.775,
+          32.694
+        ]
+      },
+      {
+        "id": "agua-de-pena",
+        "title": {
+          "pt": "Água de Pena",
+          "en": "Água de Pena"
+        },
+        "body": {
+          "pt": "Freguesia do concelho de Machico estudada pelo Arquivo Histórico da Madeira no contexto da emigração.",
+          "en": "Parish in Machico municipality studied by the Madeira Historical Archive in the context of emigration."
+        },
+        "sources": [
+          "agua-de-pena"
+        ],
+        "coordinate": [
+          -16.78,
+          32.714
+        ]
+      },
+      {
+        "id": "laurissilva",
+        "title": {
+          "pt": "Laurissilva da Madeira",
+          "en": "Laurisilva of Madeira"
+        },
+        "body": {
+          "pt": "Ponto de referência da UNESCO para um bem que abrange uma área extensa.",
+          "en": "UNESCO reference point for a property covering an extensive area."
+        },
+        "sources": [
+          "unesco-laurissilva"
+        ],
+        "coordinate": [
+          -17.0,
+          32.767
+        ]
+      },
+      {
+        "id": "desertas",
+        "title": {
+          "pt": "Ilhas Desertas",
+          "en": "Desertas Islands"
+        },
+        "body": {
+          "pt": "Ponto representativo na Deserta Grande, junto da ilha da Madeira.",
+          "en": "Representative point on Deserta Grande, near Madeira Island."
+        },
+        "sources": [
+          "ifcn-desertas"
+        ],
+        "coordinate": [
+          -16.518,
+          32.515
+        ]
+      },
+      {
+        "id": "selvagens",
+        "title": {
+          "pt": "Ilhas Selvagens",
+          "en": "Selvagens Islands"
+        },
+        "body": {
+          "pt": "Ponto representativo na Selvagem Grande, a sudeste da Madeira.",
+          "en": "Representative point on Selvagem Grande, southeast of Madeira."
+        },
+        "sources": [
+          "ifcn-selvagens"
+        ],
+        "coordinate": [
+          -15.871,
+          30.143
+        ]
+      },
+      {
+        "id": "honolulu",
+        "title": {
+          "pt": "Honolulu",
+          "en": "Honolulu"
+        },
+        "body": {
+          "pt": "Porto havaiano de chegada da Priscilla.",
+          "en": "Hawaiian arrival port of the Priscilla."
+        },
+        "sources": [
+          "emigracao-havai"
+        ],
+        "coordinate": [
+          -157.86,
+          21.31
+        ]
+      },
+      {
+        "id": "venezuela",
+        "title": {
+          "pt": "Venezuela",
+          "en": "Venezuela"
+        },
+        "body": {
+          "pt": "Caracas assinala no mapa o país de destino. Os emigrantes estabeleceram-se em diferentes localidades.",
+          "en": "Caracas marks the destination country on the map. Emigrants settled in various places."
+        },
+        "sources": [
+          "migracao-pos-guerra",
+          "agua-de-pena"
+        ],
+        "coordinate": [
+          -66.9,
+          10.49
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "eixo-do-povoamento",
+        "title": {
+          "pt": "Porto Santo, Machico e Funchal",
+          "en": "Porto Santo, Machico and Funchal"
+        },
+        "body": {
+          "pt": "Linha esquemática entre os centros do povoamento e das capitanias. A ligação indica a sequência da narrativa.",
+          "en": "Schematic line connecting centres of settlement and the captaincies. It follows the order of the story."
+        },
+        "sources": [
+          "eve-madeira",
+          "visit-historia"
+        ],
+        "points": [
+          "porto-santo",
+          "machico",
+          "funchal"
+        ],
+        "event": "porto-santo-e-machico"
+      },
+      {
+        "id": "ligacao-havai",
+        "title": {
+          "pt": "Do Funchal ao Havai",
+          "en": "From Funchal to Hawaiʻi"
+        },
+        "body": {
+          "pt": "Ligação esquemática entre o porto de partida e o porto de chegada da Priscilla. O traçado representa apenas a relação entre os portos.",
+          "en": "Schematic link between the Priscilla’s departure and arrival ports. The line represents the connection between the ports."
+        },
+        "sources": [
+          "emigracao-havai"
+        ],
+        "points": [
+          "funchal",
+          "honolulu"
+        ],
+        "event": "priscilla-havai"
+      },
+      {
+        "id": "ligacao-venezuela",
+        "title": {
+          "pt": "De Água de Pena à Venezuela",
+          "en": "From Água de Pena to Venezuela"
+        },
+        "body": {
+          "pt": "Ligação esquemática entre a freguesia estudada e a Venezuela. Caracas representa o país de destino.",
+          "en": "Schematic link between the parish studied and Venezuela. Caracas represents the destination country."
+        },
+        "sources": [
+          "agua-de-pena",
+          "migracao-pos-guerra"
+        ],
+        "points": [
+          "agua-de-pena",
+          "venezuela"
+        ],
+        "event": "emigracao-venezuela"
+      }
+    ],
+    "entities": [
+      {
+        "id": "infante-henrique",
+        "title": {
+          "pt": "Infante D. Henrique",
+          "en": "Prince Henry"
+        },
+        "body": {
+          "pt": "Donatário do arquipélago desde 1433, concedeu as cartas de capitania.",
+          "en": "As the archipelago’s grantee from 1433, he issued the captaincy charters."
+        },
+        "sources": [
+          "eve-madeira"
+        ],
+        "kind": "person"
+      },
+      {
+        "id": "zarco",
+        "title": {
+          "pt": "João Gonçalves Zarco",
+          "en": "João Gonçalves Zarco"
+        },
+        "body": {
+          "pt": "Navegador associado às primeiras viagens portuguesas e capitão do Funchal.",
+          "en": "Navigator associated with the first Portuguese voyages, and captain of Funchal."
+        },
+        "sources": [
+          "eve-madeira",
+          "visit-historia"
+        ],
+        "kind": "person"
+      },
+      {
+        "id": "tristao",
+        "title": {
+          "pt": "Tristão Vaz Teixeira",
+          "en": "Tristão Vaz Teixeira"
+        },
+        "body": {
+          "pt": "A sua carta de capitania de Machico data de 1440.",
+          "en": "His charter as captain of Machico dates to 1440."
+        },
+        "sources": [
+          "eve-madeira"
+        ],
+        "kind": "person"
+      },
+      {
+        "id": "perestrelo",
+        "title": {
+          "pt": "Bartolomeu Perestrelo",
+          "en": "Bartolomeu Perestrelo"
+        },
+        "body": {
+          "pt": "Recebeu a carta de capitania do Porto Santo em 1446.",
+          "en": "He received the captaincy charter for Porto Santo in 1446."
+        },
+        "sources": [
+          "eve-madeira"
+        ],
+        "kind": "person"
+      },
+      {
+        "id": "bordadeiras",
+        "title": {
+          "pt": "Bordadeiras",
+          "en": "Embroiderers"
+        },
+        "body": {
+          "pt": "O trabalho ao domicílio das bordadeiras ligava economias familiares às oficinas do Funchal.",
+          "en": "Home-based embroidery connected household economies to Funchal’s workshops."
+        },
+        "sources": [
+          "ivbam",
+          "museu-bordado"
+        ],
+        "kind": "people"
+      },
+      {
+        "id": "alencastre",
+        "title": {
+          "pt": "Estevão Pedro de Alencastre",
+          "en": "Estevão Pedro de Alencastre"
+        },
+        "body": {
+          "pt": "Natural de Porto Santo, cresceu no contexto da emigração madeirense e tornou-se bispo no Havai.",
+          "en": "Born on Porto Santo, he grew up within the Madeiran emigrant community and became a bishop in Hawaiʻi."
+        },
+        "sources": [
+          "emigracao-havai"
+        ],
+        "kind": "person"
+      },
+      {
+        "id": "sousa-dias",
+        "title": {
+          "pt": "General Sousa Dias",
+          "en": "General Sousa Dias"
+        },
+        "body": {
+          "pt": "Chefiou a junta revolucionária formada durante a Revolta da Madeira.",
+          "en": "He led the revolutionary junta formed during the Madeira Revolt."
+        },
+        "sources": [
+          "questao-autonomica"
+        ],
+        "kind": "person"
+      },
+      {
+        "id": "assembleia-regional",
+        "title": {
+          "pt": "Assembleia Legislativa da Madeira",
+          "en": "Legislative Assembly of Madeira"
+        },
+        "body": {
+          "pt": "Órgão de governo próprio da Região Autónoma, com representantes eleitos.",
+          "en": "An institution of self-government of the Autonomous Region, with elected representatives."
+        },
+        "sources": [
+          "autonomia"
+        ],
+        "kind": "institution"
+      }
+    ],
+    "entityLinks": [
+      {
+        "id": "henrique-zarco",
+        "to": "zarco",
+        "certainty": "documented",
+        "sources": [
+          "eve-madeira"
+        ],
+        "body": {
+          "pt": "D. Henrique concedeu a Zarco a carta da capitania do Funchal em 1450.",
+          "en": "Henry issued Zarco the captaincy charter for Funchal in 1450."
+        },
+        "from": "infante-henrique"
+      }
+    ],
+    "context": [
+      {
+        "id": "cronologias-e-cartas",
+        "title": {
+          "pt": "Chegadas, povoamento e cartas",
+          "en": "Arrivals, settlement and charters"
+        },
+        "body": {
+          "pt": "Os anos de 1418 e 1419 pertencem à cronologia convencional das chegadas. As cartas de capitania, datadas de 1440 a 1450, documentam a formalização da administração. Leia cada data à luz do processo a que se refere.",
+          "en": "The years 1418 and 1419 belong to the conventional chronology of the arrivals. The captaincy charters, dated 1440 to 1450, document the formalisation of administration. Read each date in light of the process it records."
+        },
+        "sources": [
+          "eve-madeira",
+          "visit-historia"
+        ],
+        "certainty": "documented"
+      },
+      {
+        "id": "levadas-e-direitos",
+        "title": {
+          "pt": "A água como recurso e como direito",
+          "en": "Water as a resource and a right"
+        },
+        "body": {
+          "pt": "Uma levada conduz água por gravidade. As regras de distribuição e as responsabilidades pela manutenção eram parte do funcionamento do sistema. A mesma água podia mover um moinho e seguir para terrenos de regadio.",
+          "en": "A levada carries water by gravity. Rules on distribution and responsibilities for maintenance formed part of the system. The same water could drive a mill and continue on to irrigate fields."
+        },
+        "sources": [
+          "levadas"
+        ],
+        "certainty": "documented"
+      },
+      {
+        "id": "contrato-de-colonia",
+        "title": {
+          "pt": "O contrato de colonia",
+          "en": "The colonia tenancy system"
+        },
+        "body": {
+          "pt": "No contrato de colonia, o senhorio detinha a terra e o colono trabalhava-a e realizava benfeitorias. A divisão de direitos sobre o solo e sobre as benfeitorias ajuda a explicar a insegurança vivida por muitas famílias rurais.",
+          "en": "Under the colonia tenancy system, the landowner held the land while the tenant farmed and improved it. Separate rights over land and improvements help explain the insecurity experienced by many rural families."
+        },
+        "sources": [
+          "migracao-pos-guerra"
+        ],
+        "certainty": "documented"
+      },
+      {
+        "id": "trabalho-e-mobilidade",
+        "title": {
+          "pt": "Liberdade, coerção e deslocação",
+          "en": "Freedom, coercion and mobility"
+        },
+        "body": {
+          "pt": "A escravização na economia açucareira, o recrutamento de trabalhadores para o Havai e a emigração familiar para a Venezuela tinham regimes jurídicos diferentes. Compare a capacidade de decidir partir, as condições à chegada e a visibilidade de cada grupo nas fontes.",
+          "en": "Enslavement in the sugar economy, recruitment for work in Hawaiʻi and family migration to Venezuela operated under different legal systems. Compare who could choose to leave, conditions on arrival and how visible each group is in the records."
+        },
+        "sources": [
+          "eve-madeira",
+          "emigracao-havai",
+          "agua-de-pena"
+        ],
+        "certainty": "documented"
+      }
+    ],
+    "eventLinks": [
+      {
+        "id": "acucar-e-arte",
+        "from": "acucar-e-trabalho-escravizado",
+        "to": "encomendas-flamengas",
+        "kind": "association",
+        "body": {
+          "pt": "As redes comerciais do açúcar ajudam a explicar a circulação de encomendas flamengas.",
+          "en": "Sugar trade networks help explain the movement of Flemish commissions."
+        },
+        "certainty": "documented",
+        "sources": [
+          "eve-madeira",
+          "masf-flamenga"
+        ]
+      },
+      {
+        "id": "protestos-de-1931",
+        "from": "revolta-da-farinha",
+        "to": "revolta-da-madeira",
+        "kind": "association",
+        "body": {
+          "pt": "Pimenta situa os protestos pelo abastecimento no ambiente de confronto em que ocorreu a revolta militar.",
+          "en": "Pimenta places the food supply protests in the climate of confrontation in which the military revolt occurred."
+        },
+        "certainty": "interpretation",
+        "sources": [
+          "questao-autonomica"
+        ]
+      },
+      {
+        "id": "dois-regimes",
+        "from": "autonomia-administrativa",
+        "to": "autonomia-1976",
+        "kind": "comparison",
+        "body": {
+          "pt": "Compare as competências administrativas da Junta Geral com as competências dos órgãos regionais previstos na Constituição.",
+          "en": "Compare the administrative powers of the General Board with the powers of the regional institutions established by the Constitution."
+        },
+        "certainty": "documented",
+        "sources": [
+          "questao-autonomica",
+          "autonomia"
+        ]
+      },
+      {
+        "id": "duas-migracoes",
+        "from": "priscilla-havai",
+        "to": "emigracao-venezuela",
+        "kind": "comparison",
+        "body": {
+          "pt": "O recrutamento para as plantações e as cartas de chamada revelam formas diferentes de organizar a partida.",
+          "en": "Plantation recruitment and letters of sponsorship show different ways of organising departure."
+        },
+        "certainty": "documented",
+        "sources": [
+          "emigracao-havai",
+          "agua-de-pena"
+        ]
+      }
+    ],
+    "indicators": [
+      {
+        "id": "populacao-residente",
+        "title": {
+          "pt": "População residente em cinco recenseamentos",
+          "en": "Resident population in five censuses"
+        },
+        "body": {
+          "pt": "Resultados censitários publicados para o território da actual Região Autónoma. A selecção começa em 1950, inclui recenseamentos antes e depois de 1976 e termina nos dois últimos do recorte. As barras mostram totais regionais.",
+          "en": "Published census counts for the territory of today’s Autonomous Region. The selection starts in 1950, includes counts before and after 1976 and ends with the last two in the period covered. Bars show regional totals."
+        },
+        "columns": [
+          {
+            "pt": "Ano do censo",
+            "en": "Census year"
+          },
+          {
+            "pt": "População residente",
+            "en": "Resident population"
+          }
+        ],
+        "unit": {
+          "pt": "habitantes",
+          "en": "residents"
+        },
+        "chartColumn": 1,
+        "certainty": "documented",
+        "sources": [
+          "censos"
+        ],
+        "rows": [
+          {
+            "label": {
+              "pt": "1950",
+              "en": "1950"
+            },
+            "cells": [
+              269769
+            ],
+            "sources": [
+              "censos"
+            ]
+          },
+          {
+            "label": {
+              "pt": "1970",
+              "en": "1970"
+            },
+            "cells": [
+              251135
+            ],
+            "sources": [
+              "censos"
+            ]
+          },
+          {
+            "label": {
+              "pt": "1981",
+              "en": "1981"
+            },
+            "cells": [
+              252844
+            ],
+            "sources": [
+              "censos"
+            ]
+          },
+          {
+            "label": {
+              "pt": "2011",
+              "en": "2011"
+            },
+            "cells": [
+              267785
+            ],
+            "sources": [
+              "censos"
+            ]
+          },
+          {
+            "label": {
+              "pt": "2021",
+              "en": "2021"
+            },
+            "cells": [
+              250744
+            ],
+            "sources": [
+              "censos"
+            ]
+          }
+        ]
+      }
+    ],
+    "tour": [
+      {
+        "id": "comecar-nas-ilhas",
+        "title": {
+          "pt": "Começar em Porto Santo",
+          "en": "Start on Porto Santo"
+        },
+        "body": {
+          "pt": "Abra o mapa e siga Porto Santo, Machico e Funchal. Depois, veja como as cartas de capitania formalizaram a distribuição do poder.",
+          "en": "Open the map and follow Porto Santo, Machico and Funchal. Then see how the captaincy charters formalised the division of power."
+        },
+        "sources": [
+          "eve-madeira",
+          "visit-historia"
+        ],
+        "event": "porto-santo-e-machico"
+      },
+      {
+        "id": "trabalho-e-encomendas",
+        "title": {
+          "pt": "Quem produzia e quem encomendava?",
+          "en": "Who produced sugar and who commissioned art?"
+        },
+        "body": {
+          "pt": "Relacione as mãos que trabalhavam nos canaviais e engenhos com a riqueza que permitiu encomendar arte flamenga.",
+          "en": "Connect the people working in cane fields and mills with the wealth that made commissions of Flemish art possible."
+        },
+        "sources": [
+          "eve-madeira",
+          "masf-flamenga"
+        ],
+        "event": "acucar-e-trabalho-escravizado"
+      },
+      {
+        "id": "ver-o-funchal",
+        "title": {
+          "pt": "Ler o Funchal em duas imagens",
+          "en": "Read Funchal through two images"
+        },
+        "body": {
+          "pt": "Compare a praça cheia da pintura do pronunciamento liberal com a vista da baía na capa. Que aspectos da vida da cidade põe cada artista em primeiro plano?",
+          "en": "Compare the crowded square in the painting of the Liberal declaration with the view of the bay on the cover. What aspects of city life does each artist foreground?"
+        },
+        "sources": [
+          "quadro-liberal",
+          "bulwer-gauci"
+        ],
+        "event": "pronunciamento-liberal"
+      },
+      {
+        "id": "partidas-e-redes",
+        "title": {
+          "pt": "Seguir quem partiu",
+          "en": "Follow those who left"
+        },
+        "body": {
+          "pt": "Localize a viagem da Priscilla e compare o recrutamento para o Havai com as cartas de chamada das famílias que emigraram para a Venezuela.",
+          "en": "Locate the voyage of the Priscilla and compare recruitment for Hawaiʻi with the letters of sponsorship used by families migrating to Venezuela."
+        },
+        "sources": [
+          "emigracao-havai",
+          "agua-de-pena"
+        ],
+        "event": "priscilla-havai"
+      },
+      {
+        "id": "protesto-e-regime",
+        "title": {
+          "pt": "Do pão à política",
+          "en": "From bread to politics"
+        },
+        "body": {
+          "pt": "Abra os dois acontecimentos de 1931 e compare os participantes e as reivindicações do protesto contra o monopólio e do levantamento republicano.",
+          "en": "Open both 1931 events and compare the participants and demands of the protest against the monopoly and the republican uprising."
+        },
+        "sources": [
+          "questao-autonomica"
+        ],
+        "event": "revolta-da-madeira"
+      },
+      {
+        "id": "autonomia-e-patrimonio",
+        "title": {
+          "pt": "Decidir e preservar",
+          "en": "Governing and conserving"
+        },
+        "body": {
+          "pt": "Consulte o documento da Constituinte e identifique os fundamentos da autonomia. Termine na Laurissilva e compare as funções que hoje se cruzam em torno da floresta e da água.",
+          "en": "Read the Constituent Assembly record and identify the grounds for autonomy. End in the Laurisilva and compare the uses that now intersect around the forest and its water."
+        },
+        "sources": [
+          "parlamento-1976",
+          "autonomia",
+          "unesco-laurissilva"
+        ],
+        "event": "autonomia-1976"
       }
     ]
   },
