@@ -1,0 +1,1031 @@
+{
+  "version": 1,
+  "id": "revolucao-industrial",
+  "title": {
+    "pt": "A Revolução Industrial",
+    "en": "The Industrial Revolution"
+  },
+  "summary": {
+    "pt": "Da água e do vapor às cidades fabris, investiga como máquinas, mercados e trabalho mudaram a vida quotidiana.",
+    "en": "From water and steam to factory towns, investigate how machinery, markets and labour changed everyday life."
+  },
+  "scope": {
+    "pt": "1712–1858. A máquina de Newcomen serve de antecedente. O recorte acompanha a mecanização e a expansão do trabalho fabril até à crise sanitária londrina de 1858. O foco é britânico, com comparações na Nova Inglaterra e na Valónia. Os ritmos locais diferiram e a industrialização prosseguiu.",
+    "en": "1712–1858. Newcomen’s engine provides a precedent. The story covers mechanisation and factory work up to London’s sanitary crisis in 1858. It focuses on Britain with comparisons in New England and Wallonia. Local paths differed and industrialisation continued."
+  },
+  "cover": "wylde",
+  "regions": [
+    {
+      "pt": "Europa",
+      "en": "Europe"
+    },
+    {
+      "pt": "América do Norte",
+      "en": "North America"
+    }
+  ],
+  "themes": [
+    {
+      "pt": "Tecnologia",
+      "en": "Technology"
+    },
+    {
+      "pt": "Trabalho",
+      "en": "Labour"
+    },
+    {
+      "pt": "Urbanização",
+      "en": "Urbanisation"
+    }
+  ],
+  "periods": [
+    {
+      "id": "primeiras-maquinas",
+      "title": {
+        "pt": "Antecedentes energéticos",
+        "en": "Energy precedents"
+      },
+      "start": 1712,
+      "end": 1768
+    },
+    {
+      "id": "mecanizacao",
+      "title": {
+        "pt": "Mecanização e fábrica",
+        "en": "Mechanisation and the factory"
+      },
+      "start": 1769,
+      "end": 1824
+    },
+    {
+      "id": "cidades",
+      "title": {
+        "pt": "Transportes, trabalho e cidades",
+        "en": "Transport, labour and cities"
+      },
+      "start": 1825,
+      "end": 1858
+    }
+  ],
+  "categories": [
+    {
+      "id": "energia",
+      "title": {
+        "pt": "Energia e máquinas",
+        "en": "Energy and machinery"
+      }
+    },
+    {
+      "id": "fabricas",
+      "title": {
+        "pt": "Fábricas e mercados",
+        "en": "Factories and markets"
+      }
+    },
+    {
+      "id": "transportes",
+      "title": {
+        "pt": "Transportes",
+        "en": "Transport"
+      }
+    },
+    {
+      "id": "trabalho",
+      "title": {
+        "pt": "Trabalho e reforma",
+        "en": "Labour and reform"
+      }
+    },
+    {
+      "id": "urbano",
+      "title": {
+        "pt": "Cidade e ambiente",
+        "en": "Cities and environment"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "bl",
+      "title": "The Industrial Revolution",
+      "publisher": "British Library",
+      "url": "https://www.britishlibrary.cn/en/articles/the-industrial-revolution/"
+    },
+    {
+      "id": "watt",
+      "title": "James Watt and the separate condenser",
+      "publisher": "Science Museum",
+      "url": "https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser/"
+    },
+    {
+      "id": "newcomen",
+      "title": "In Pursuit of Power",
+      "publisher": "Science Museum",
+      "url": "https://blog.sciencemuseum.org.uk/a-new-age/"
+    },
+    {
+      "id": "derwent",
+      "title": "Derwent Valley Mills",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1030/"
+    },
+    {
+      "id": "slater",
+      "title": "Old Slater Mill",
+      "publisher": "U.S. National Park Service",
+      "url": "https://www.nps.gov/places/slater-mill.htm"
+    },
+    {
+      "id": "rail",
+      "title": "Stockton and Darlington Railway",
+      "publisher": "National Railway Museum",
+      "url": "https://blog.railwaymuseum.org.uk/85/"
+    },
+    {
+      "id": "factory",
+      "title": "Factory Act 1833, educational transcription",
+      "publisher": "The National Archives",
+      "url": "https://cdn.nationalarchives.gov.uk/documents/education/factory-actdoc.pdf"
+    },
+    {
+      "id": "mines",
+      "title": "Coal mines",
+      "publisher": "UK Parliament",
+      "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/19thcentury/overview/coalmines/"
+    },
+    {
+      "id": "wallonia",
+      "title": "Major Mining Sites of Wallonia",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1344/"
+    },
+    {
+      "id": "census",
+      "title": "Manchester District: Total Population",
+      "publisher": "Great Britain Historical GIS, University of Portsmouth",
+      "url": "https://www.visionofbritain.org.uk/unit/10033007/cube/TOT_POP"
+    },
+    {
+      "id": "stink",
+      "title": "The Great Stink of 1858",
+      "publisher": "London Museum",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/great-stink-of-1858/"
+    },
+    {
+      "id": "goodall",
+      "title": "Cottonopolis engraving reproduction",
+      "publisher": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:CottonopolisCropped.jpg"
+    },
+    {
+      "id": "wylde-source",
+      "title": "Manchester from Kersal Moor (1857)",
+      "publisher": "Royal Collection / Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Manchester_from_Kersal_Moor_William_Wylde_(1857).jpg"
+    },
+    {
+      "id": "mit",
+      "title": "Cottonopolis, Edward Goodall engraving",
+      "publisher": "MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu/courses/14-731-economic-history-spring-2009/resources/14-731s09-th/"
+    }
+  ],
+  "resources": [
+    {
+      "id": "wylde",
+      "title": {
+        "pt": "Manchester vista de Kersal Moor, 1857",
+        "en": "Manchester from Kersal Moor, 1857"
+      },
+      "kind": "artwork",
+      "description": {
+        "pt": "A vista de William Wylde reúne figuras no primeiro plano e fábricas ao fundo. Compare esta reprodução com a gravura de Edward Goodall.",
+        "en": "William Wylde’s view brings together foreground figures and distant mills. Compare this reproduction with Edward Goodall’s engraving."
+      },
+      "creator": "William Wylde",
+      "credit": "Royal Collection; reproduction via Wikimedia Commons",
+      "license": "Public Domain",
+      "sources": [
+        "wylde-source"
+      ],
+      "file": "wylde.webp",
+      "rights": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "cottonopolis",
+      "title": {
+        "pt": "Manchester vista de Kersal Moor",
+        "en": "Manchester from Kersal Moor"
+      },
+      "kind": "artwork",
+      "description": {
+        "pt": "Recorte digital da gravura de Goodall a partir de Wylde. O fumo desenhado permite estudar a representação da paisagem fabril, distinta de uma medição da poluição.",
+        "en": "Digital crop of Goodall’s engraving after Wylde. The depicted smoke is evidence of how a factory landscape was represented, distinct from a pollution measurement."
+      },
+      "creator": "Edward Goodall after William Wylde",
+      "credit": "Wikimedia Commons, crop by Lawrencekhoo; related reproduction at MIT OpenCourseWare",
+      "license": "Public Domain",
+      "sources": [
+        "goodall",
+        "mit"
+      ],
+      "file": "cottonopolis.webp",
+      "rights": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "act-1833",
+      "title": {
+        "pt": "Factory Act de 1833",
+        "en": "Factory Act 1833"
+      },
+      "kind": "document",
+      "description": {
+        "pt": "A transcrição pedagógica permite distinguir o que a lei prescrevia do que a inspecção podia verificar.",
+        "en": "The educational transcription helps distinguish the law’s requirements from what inspectors could establish."
+      },
+      "creator": "Parlamento britânico / Parliament of the United Kingdom",
+      "credit": "The National Archives, educational transcription",
+      "license": "Institutional catalogue link",
+      "sources": [
+        "factory"
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "birmingham",
+      "title": {
+        "pt": "Birmingham",
+        "en": "Birmingham"
+      },
+      "coordinate": [
+        -1.9,
+        52.49
+      ],
+      "sources": [
+        "bl",
+        "watt"
+      ]
+    },
+    {
+      "id": "cromford",
+      "title": {
+        "pt": "Cromford",
+        "en": "Cromford"
+      },
+      "coordinate": [
+        -1.56,
+        53.11
+      ],
+      "sources": [
+        "derwent"
+      ]
+    },
+    {
+      "id": "manchester",
+      "title": {
+        "pt": "Manchester",
+        "en": "Manchester"
+      },
+      "coordinate": [
+        -2.24,
+        53.48
+      ],
+      "sources": [
+        "census",
+        "goodall"
+      ]
+    },
+    {
+      "id": "pawtucket",
+      "title": {
+        "pt": "Pawtucket",
+        "en": "Pawtucket"
+      },
+      "coordinate": [
+        -71.38,
+        41.88
+      ],
+      "sources": [
+        "slater"
+      ]
+    },
+    {
+      "id": "shildon",
+      "title": {
+        "pt": "Shildon",
+        "en": "Shildon"
+      },
+      "coordinate": [
+        -1.65,
+        54.63
+      ],
+      "sources": [
+        "rail"
+      ]
+    },
+    {
+      "id": "darlington",
+      "title": {
+        "pt": "Darlington",
+        "en": "Darlington"
+      },
+      "coordinate": [
+        -1.55,
+        54.52
+      ],
+      "sources": [
+        "rail"
+      ]
+    },
+    {
+      "id": "stockton",
+      "title": {
+        "pt": "Stockton-on-Tees",
+        "en": "Stockton-on-Tees"
+      },
+      "coordinate": [
+        -1.31,
+        54.57
+      ],
+      "sources": [
+        "rail"
+      ]
+    },
+    {
+      "id": "grand-hornu",
+      "title": {
+        "pt": "Grand-Hornu",
+        "en": "Grand-Hornu"
+      },
+      "coordinate": [
+        3.84,
+        50.44
+      ],
+      "sources": [
+        "wallonia"
+      ]
+    },
+    {
+      "id": "londres",
+      "title": {
+        "pt": "Londres",
+        "en": "London"
+      },
+      "coordinate": [
+        -0.13,
+        51.51
+      ],
+      "sources": [
+        "stink",
+        "factory"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "newcomen",
+      "title": {
+        "pt": "Thomas Newcomen",
+        "en": "Thomas Newcomen"
+      },
+      "kind": "person",
+      "body": {
+        "pt": "Associado à máquina atmosférica que empregava vapor e condensação para accionar bombas nas minas.",
+        "en": "Associated with the atmospheric engine that used steam and condensation to operate mine pumps."
+      },
+      "sources": [
+        "newcomen",
+        "watt"
+      ]
+    },
+    {
+      "id": "watt",
+      "title": {
+        "pt": "James Watt",
+        "en": "James Watt"
+      },
+      "kind": "person",
+      "body": {
+        "pt": "Separou a condensação do vapor do cilindro de trabalho. A parceria com Boulton ajudou a fabricar e comercializar máquinas.",
+        "en": "Separated steam condensation from the working cylinder. Partnership with Boulton helped manufacture and market engines."
+      },
+      "sources": [
+        "watt",
+        "bl"
+      ]
+    },
+    {
+      "id": "boulton",
+      "title": {
+        "pt": "Matthew Boulton",
+        "en": "Matthew Boulton"
+      },
+      "kind": "person",
+      "body": {
+        "pt": "Industrial de Birmingham e parceiro de Watt. A produção exigia oficinas, investimento e trabalho especializado.",
+        "en": "Birmingham industrialist and Watt’s partner. Production required workshops, investment and specialised labour."
+      },
+      "sources": [
+        "watt",
+        "bl"
+      ]
+    },
+    {
+      "id": "arkwright",
+      "title": {
+        "pt": "Richard Arkwright",
+        "en": "Richard Arkwright"
+      },
+      "kind": "person",
+      "body": {
+        "pt": "Empresário associado à patente da water frame e à organização das fiações mecanizadas de Cromford.",
+        "en": "Entrepreneur associated with the water-frame patent and organisation of mechanised mills at Cromford."
+      },
+      "sources": [
+        "bl",
+        "derwent"
+      ]
+    },
+    {
+      "id": "slater",
+      "title": {
+        "pt": "Samuel Slater",
+        "en": "Samuel Slater"
+      },
+      "kind": "person",
+      "body": {
+        "pt": "Levou a experiência em máquinas de fiação de Inglaterra para Rhode Island, combinando-a com financiamento e trabalho locais.",
+        "en": "Brought experience with spinning machinery from England to Rhode Island and combined it with local finance and labour."
+      },
+      "sources": [
+        "slater"
+      ]
+    },
+    {
+      "id": "parlamento",
+      "title": {
+        "pt": "Parlamento britânico",
+        "en": "UK Parliament"
+      },
+      "kind": "institution",
+      "body": {
+        "pt": "Limitou algumas formas de trabalho infantil e feminino em sectores definidos. As regras variavam conforme a lei e a actividade.",
+        "en": "It limited some forms of child and female labour in selected sectors. The rules depended on the law and activity."
+      },
+      "sources": [
+        "factory",
+        "mines"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "newcomen-1712",
+      "title": {
+        "pt": "Vapor para drenar minas",
+        "en": "Steam for mine drainage"
+      },
+      "body": {
+        "pt": "A máquina atmosférica de Newcomen usava vapor para bombear água. Após a condensação, a pressão atmosférica fazia descer o pistão. A aplicação respondia a um problema específico da mineração.",
+        "en": "Newcomen’s atmospheric engine used steam to pump water. Atmospheric pressure drove the piston down after condensation. The application answered a specific mining problem."
+      },
+      "sources": [
+        "newcomen",
+        "watt"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1712
+      },
+      "category": "energia",
+      "entities": [
+        "newcomen"
+      ]
+    },
+    {
+      "id": "watt-1769",
+      "title": {
+        "pt": "Watt patenteia o condensador separado",
+        "en": "Watt patents the separate condenser"
+      },
+      "body": {
+        "pt": "Condensar num recipiente separado mantinha o cilindro principal quente entre ciclos e reduzia o calor desperdiçado. O efeito económico dependia do fabrico e das condições de utilização.",
+        "en": "Condensing steam in a separate vessel kept the working cylinder hot between cycles and reduced wasted heat. Economic effects depended on manufacturing and operating conditions."
+      },
+      "sources": [
+        "watt",
+        "bl"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1769
+      },
+      "category": "energia",
+      "places": [
+        "birmingham"
+      ],
+      "entities": [
+        "watt",
+        "boulton"
+      ]
+    },
+    {
+      "id": "water-frame-1769",
+      "title": {
+        "pt": "Arkwright patenteia a water frame",
+        "en": "Arkwright patents the water frame"
+      },
+      "body": {
+        "pt": "Rolos estiravam as fibras para produzir fio de algodão. Usar energia externa favoreceu a reunião das operações numa unidade de produção. A data coincide com a patente de Watt, que respondia a outro problema técnico.",
+        "en": "Rollers drew fibres to produce cotton yarn. External power supported gathering operations in one production unit. The date coincides with Watt’s patent, which addressed a different technical problem."
+      },
+      "sources": [
+        "bl",
+        "derwent"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1769
+      },
+      "category": "fabricas",
+      "entities": [
+        "arkwright"
+      ]
+    },
+    {
+      "id": "cromford-1771",
+      "title": {
+        "pt": "Fiação movida a água em Cromford",
+        "en": "Water-powered spinning at Cromford"
+      },
+      "body": {
+        "pt": "A energia hidráulica, os edifícios, a maquinaria e a mão-de-obra organizada funcionavam em conjunto. Cromford ajuda a compreender a fábrica enquanto sistema e a coexistência de fontes de energia.",
+        "en": "Water power, buildings, machinery and organised labour worked together. Cromford helps explain the factory as a system and the coexistence of energy sources."
+      },
+      "sources": [
+        "derwent",
+        "bl"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1771
+      },
+      "category": "fabricas",
+      "places": [
+        "cromford"
+      ],
+      "entities": [
+        "arkwright"
+      ]
+    },
+    {
+      "id": "pawtucket-1793",
+      "title": {
+        "pt": "A fiação de Pawtucket",
+        "en": "The Pawtucket spinning mill"
+      },
+      "body": {
+        "pt": "O complexo introduziu fiação mecanizada de algodão em Rhode Island. Conhecimento britânico, água, investimento e trabalho locais combinaram-se num contexto diferente do de Cromford.",
+        "en": "The mill introduced mechanised cotton spinning in Rhode Island. British expertise combined with local water, investment and labour in a setting distinct from Cromford."
+      },
+      "sources": [
+        "slater"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1793
+      },
+      "category": "fabricas",
+      "places": [
+        "pawtucket"
+      ],
+      "entities": [
+        "slater"
+      ]
+    },
+    {
+      "id": "grand-hornu",
+      "title": {
+        "pt": "Minas e habitação no Grand-Hornu",
+        "en": "Mines and housing at Grand-Hornu"
+      },
+      "body": {
+        "pt": "Na primeira metade do século XIX, a mina e o bairro operário do Grand-Hornu ligaram a extracção de carvão ao urbanismo e à vida quotidiana dos trabalhadores. A data é aproximada.",
+        "en": "In the first half of the nineteenth century, the Grand-Hornu mine and workers’ settlement linked coal extraction to planning and everyday life. The date is approximate."
+      },
+      "sources": [
+        "wallonia"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1820
+      },
+      "category": "energia",
+      "approximate": true,
+      "places": [
+        "grand-hornu"
+      ]
+    },
+    {
+      "id": "stockton-1825",
+      "title": {
+        "pt": "Abre a linha Stockton–Darlington",
+        "en": "The Stockton–Darlington Railway opens"
+      },
+      "body": {
+        "pt": "A abertura combinou transporte de carvão, locomotivas a vapor e passageiros. A linha ligava áreas extractivas a mercados e portos. A tracção animal e mecânica coexistiram na primeira fase.",
+        "en": "The opening combined coal transport, steam locomotives and passenger traffic. The line linked mining areas to markets and ports. Horse and mechanical traction coexisted initially."
+      },
+      "sources": [
+        "rail"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1825,
+        "month": 9,
+        "day": 27
+      },
+      "category": "transportes",
+      "places": [
+        "shildon",
+        "darlington",
+        "stockton"
+      ]
+    },
+    {
+      "id": "factory-act-1833",
+      "title": {
+        "pt": "Factory Act de 1833",
+        "en": "Factory Act of 1833"
+      },
+      "body": {
+        "pt": "A lei regulou o emprego infantil nas fábricas abrangidas, definiu restrições por idade e horas e criou lugares de inspector. A transcrição permite confirmar as exclusões e o alcance da medida.",
+        "en": "The law regulated child employment in covered mills, set limits by age and hours and established inspectors. The transcription gives the exemptions and scope."
+      },
+      "sources": [
+        "factory"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1833
+      },
+      "category": "trabalho",
+      "places": [
+        "londres"
+      ],
+      "entities": [
+        "parlamento"
+      ],
+      "resources": [
+        "act-1833"
+      ]
+    },
+    {
+      "id": "mines-act-1842",
+      "title": {
+        "pt": "Lei das minas",
+        "en": "Mines and Collieries Act"
+      },
+      "body": {
+        "pt": "Após um inquérito parlamentar, a lei proibiu o trabalho subterrâneo feminino e o de rapazes com menos de dez anos. A extensão da protecção dependia da idade, do género e do sector.",
+        "en": "After a parliamentary inquiry, the law prohibited underground work by women and girls and by boys under ten. Protection depended on age, gender and industry."
+      },
+      "sources": [
+        "mines"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1842
+      },
+      "category": "trabalho",
+      "entities": [
+        "parlamento"
+      ]
+    },
+    {
+      "id": "manchester-1851",
+      "title": {
+        "pt": "Manchester nos números do censo",
+        "en": "Manchester in the census"
+      },
+      "body": {
+        "pt": "A série de população do distrito de registo evidencia crescimento. Mudanças de fronteiras administrativas e de compilação condicionam comparações. A gravura dá uma fonte visual de natureza diferente.",
+        "en": "The population series for the registration district shows growth. Boundary and compilation changes affect comparisons. The engraving supplies a different kind of evidence."
+      },
+      "sources": [
+        "census",
+        "goodall"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1851
+      },
+      "category": "urbano",
+      "places": [
+        "manchester"
+      ],
+      "resources": [
+        "wylde",
+        "cottonopolis"
+      ]
+    },
+    {
+      "id": "great-stink-1858",
+      "title": {
+        "pt": "A crise sanitária do Tamisa",
+        "en": "The Thames sanitary crisis"
+      },
+      "body": {
+        "pt": "O calor de 1858 agravou o cheiro do Tamisa e deu visibilidade ao desfasamento entre crescimento urbano e saneamento. Cheiro, contaminação e transmissão de doenças exigem explicações distintas.",
+        "en": "The heat of 1858 intensified the smell of the Thames and exposed a gap between urban growth and sewage infrastructure. Smell, contamination and disease transmission require distinct explanations."
+      },
+      "sources": [
+        "stink"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1858
+      },
+      "category": "urbano",
+      "places": [
+        "londres"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "linha-stockton",
+      "title": {
+        "pt": "Troço ferroviário inicial",
+        "en": "Early railway corridor"
+      },
+      "event": "stockton-1825",
+      "body": {
+        "pt": "Ligação esquemática entre pontos da linha inicial.",
+        "en": "Schematic connection between sites on the original line."
+      },
+      "sources": [
+        "rail"
+      ],
+      "points": [
+        "shildon",
+        "darlington",
+        "stockton"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "energia",
+      "title": {
+        "pt": "Fontes de energia sobrepostas",
+        "en": "Overlapping sources of power"
+      },
+      "body": {
+        "pt": "A água foi decisiva em Cromford e Pawtucket. A aplicação do vapor dependia da disponibilidade de combustível e da tarefa a que se destinava. As duas tecnologias coexistiram.",
+        "en": "Water power mattered at Cromford and Pawtucket. Steam use depended on fuel availability and the task at hand. Both technologies coexisted."
+      },
+      "sources": [
+        "derwent",
+        "slater",
+        "watt"
+      ],
+      "certainty": "interpretation"
+    },
+    {
+      "id": "regioes",
+      "title": {
+        "pt": "Industrializações em ritmos diferentes",
+        "en": "Industrialisation at different speeds"
+      },
+      "body": {
+        "pt": "Compare a fiação na Grã-Bretanha e em Rhode Island com a mineração valã. Matérias-primas, infra-estruturas e habitação moldaram configurações regionais diferentes.",
+        "en": "Compare British and Rhode Island spinning with Walloon mining. Raw materials, infrastructure and housing shaped distinct regional patterns."
+      },
+      "sources": [
+        "derwent",
+        "slater",
+        "wallonia"
+      ],
+      "certainty": "interpretation"
+    },
+    {
+      "id": "trabalho-fabril",
+      "title": {
+        "pt": "Trabalho, aprendizagem e inspecção",
+        "en": "Labour, learning and inspection"
+      },
+      "body": {
+        "pt": "A concentração de maquinaria e trabalhadores reforçou a disciplina de horários. Para medir o cumprimento de uma lei são necessários relatórios de inspecção, além do texto legislativo.",
+        "en": "Concentrating machinery and workers strengthened time discipline. Inspector reports are needed alongside legislation to assess compliance."
+      },
+      "sources": [
+        "bl",
+        "factory",
+        "mines"
+      ],
+      "certainty": "interpretation"
+    },
+    {
+      "id": "algodao",
+      "title": {
+        "pt": "O algodão e os mercados atlânticos",
+        "en": "Cotton and Atlantic markets"
+      },
+      "body": {
+        "pt": "A produção fabril ligou oficinas e trabalhadores a mercados transatlânticos. A escravatura também sustentou a produção de matérias-primas nesses mercados.",
+        "en": "Factory production linked mills and workers to Atlantic markets. Slavery also sustained raw-material production in those markets."
+      },
+      "sources": [
+        "bl",
+        "slater"
+      ],
+      "certainty": "interpretation"
+    }
+  ],
+  "eventLinks": [
+    {
+      "id": "agua-e-vapor",
+      "from": "watt-1769",
+      "to": "cromford-1771",
+      "body": {
+        "pt": "A proximidade das datas permite comparar duas soluções de energia. Em Cromford continuou o investimento na água quando o vapor era aperfeiçoado.",
+        "en": "The nearby dates allow comparison of two power solutions. Water power saw continued investment at Cromford as steam improved."
+      },
+      "sources": [
+        "watt",
+        "derwent"
+      ],
+      "certainty": "interpretation",
+      "kind": "comparison"
+    }
+  ],
+  "entityLinks": [
+    {
+      "id": "watt-boulton",
+      "from": "watt",
+      "to": "boulton",
+      "body": {
+        "pt": "A parceria articulou engenharia, fabrico e comercialização.",
+        "en": "The partnership connected engineering, manufacture and marketing."
+      },
+      "sources": [
+        "watt",
+        "bl"
+      ],
+      "certainty": "documented"
+    }
+  ],
+  "indicators": [
+    {
+      "id": "pop-manchester",
+      "title": {
+        "pt": "População no distrito de Manchester",
+        "en": "Population of Manchester district"
+      },
+      "body": {
+        "pt": "Valores da coluna «Population» do distrito de registo de Manchester. Os limites do distrito diferem dos da cidade actual. Leia a série com as suas notas administrativas.",
+        "en": "Values from the “Population” column for Manchester registration district. Its boundaries differ from those of the present-day city. Read the series with its administrative notes."
+      },
+      "columns": [
+        {
+          "pt": "Censo",
+          "en": "Census"
+        },
+        {
+          "pt": "População",
+          "en": "Population"
+        }
+      ],
+      "rows": [
+        {
+          "label": {
+            "pt": "1821",
+            "en": "1821"
+          },
+          "cells": [
+            81989
+          ],
+          "sources": [
+            "census"
+          ]
+        },
+        {
+          "label": {
+            "pt": "1831",
+            "en": "1831"
+          },
+          "cells": [
+            113375
+          ],
+          "sources": [
+            "census"
+          ]
+        },
+        {
+          "label": {
+            "pt": "1841",
+            "en": "1841"
+          },
+          "cells": [
+            163770
+          ],
+          "sources": [
+            "census"
+          ]
+        }
+      ],
+      "chartColumn": 1,
+      "unit": {
+        "pt": "habitantes",
+        "en": "residents"
+      },
+      "certainty": "documented",
+      "sources": [
+        "census"
+      ]
+    }
+  ],
+  "tour": [
+    {
+      "id": "energia",
+      "title": {
+        "pt": "Começar com um problema",
+        "en": "Start with a problem"
+      },
+      "event": "newcomen-1712",
+      "body": {
+        "pt": "Comece pela água das minas e pela tarefa específica que a máquina veio resolver. Compare a alteração de Watt.",
+        "en": "Start with water in mines and the specific job the engine solved. Compare Watt’s improvement."
+      },
+      "sources": [
+        "newcomen",
+        "watt"
+      ]
+    },
+    {
+      "id": "fabrica",
+      "title": {
+        "pt": "A fábrica como sistema",
+        "en": "The factory as a system"
+      },
+      "event": "cromford-1771",
+      "body": {
+        "pt": "Ligue a água, a maquinaria e a organização do trabalho. Compare a aplicação em Pawtucket.",
+        "en": "Connect water, machinery and work organisation. Compare the application at Pawtucket."
+      },
+      "sources": [
+        "derwent",
+        "slater"
+      ]
+    },
+    {
+      "id": "circulacao",
+      "title": {
+        "pt": "Mover carvão e pessoas",
+        "en": "Moving coal and people"
+      },
+      "event": "stockton-1825",
+      "body": {
+        "pt": "Observe como a infra-estrutura serviu cargas e passageiros.",
+        "en": "Consider how the infrastructure served freight and passengers."
+      },
+      "sources": [
+        "rail"
+      ]
+    },
+    {
+      "id": "condicoes",
+      "title": {
+        "pt": "Condições de trabalho e intervenção",
+        "en": "Working conditions and intervention"
+      },
+      "event": "factory-act-1833",
+      "body": {
+        "pt": "Pergunte quem foi protegido, em que locais e por que meios se procurava verificar o cumprimento.",
+        "en": "Ask who gained protection, in which workplaces and by what enforcement methods."
+      },
+      "sources": [
+        "factory",
+        "mines"
+      ]
+    },
+    {
+      "id": "cidade",
+      "title": {
+        "pt": "Os custos da concentração urbana",
+        "en": "The costs of urban concentration"
+      },
+      "event": "great-stink-1858",
+      "body": {
+        "pt": "Compare as pressões urbanas referidas no indicador de Manchester e no caso de Londres, preservando a distinção entre as duas cidades.",
+        "en": "Compare the urban pressures behind Manchester’s figures and London’s sanitation problem, keeping the two cities distinct."
+      },
+      "sources": [
+        "census",
+        "stink"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1230 @@
+{
+  "version": 1,
+  "id": "corrida-espacial",
+  "title": {
+    "pt": "A corrida espacial",
+    "en": "The Space Race"
+  },
+  "summary": {
+    "pt": "Dos primeiros satélites ao encontro Apollo–Soyuz, compara programas, missões e escolhas tecnológicas da era espacial.",
+    "en": "From the first satellites to the Apollo–Soyuz rendezvous, compare programmes, missions and technological choices of the Space Age."
+  },
+  "scope": {
+    "pt": "1952–1975. O ponto de partida é o planeamento do Ano Geofísico Internacional. Os primeiros satélites, voos humanos, a exploração lunar e as estações conduzem ao encontro Apollo–Soyuz. O foco são os programas soviético e norte-americano, dentro de uma actividade espacial mais vasta.",
+    "en": "1952–1975. The starting point is planning for the International Geophysical Year. Satellites, human flight, the Moon and orbital stations lead to Apollo–Soyuz. The focus is the Soviet and US programmes within wider space activity."
+  },
+  "cover": "earthrise",
+  "regions": [
+    {
+      "pt": "Europa",
+      "en": "Europe"
+    },
+    {
+      "pt": "América do Norte",
+      "en": "North America"
+    },
+    {
+      "pt": "Ásia",
+      "en": "Asia"
+    },
+    {
+      "pt": "Espaço",
+      "en": "Space"
+    }
+  ],
+  "themes": [
+    {
+      "pt": "Ciência",
+      "en": "Science"
+    },
+    {
+      "pt": "Guerra Fria",
+      "en": "Cold War"
+    },
+    {
+      "pt": "Tecnologia",
+      "en": "Technology"
+    }
+  ],
+  "periods": [
+    {
+      "id": "orbita",
+      "title": {
+        "pt": "Ciência e primeiras órbitas",
+        "en": "Science and first orbits"
+      },
+      "start": 1952,
+      "end": 1960
+    },
+    {
+      "id": "tripulado",
+      "title": {
+        "pt": "Voos tripulados",
+        "en": "Human spaceflight"
+      },
+      "start": 1961,
+      "end": 1967
+    },
+    {
+      "id": "lua-cooperacao",
+      "title": {
+        "pt": "Lua, estações e cooperação",
+        "en": "Moon, stations and cooperation"
+      },
+      "start": 1968,
+      "end": 1975
+    }
+  ],
+  "categories": [
+    {
+      "id": "ciencia",
+      "title": {
+        "pt": "Ciência e satélites",
+        "en": "Science and satellites"
+      }
+    },
+    {
+      "id": "tripulado",
+      "title": {
+        "pt": "Voo tripulado",
+        "en": "Human spaceflight"
+      }
+    },
+    {
+      "id": "lua",
+      "title": {
+        "pt": "Exploração lunar",
+        "en": "Lunar exploration"
+      }
+    },
+    {
+      "id": "cooperacao",
+      "title": {
+        "pt": "Cooperação",
+        "en": "Cooperation"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "sputnik",
+      "title": "The Dawn of the Space Age",
+      "publisher": "NASA History Office",
+      "url": "https://www.nasa.gov/history/dawn-of-the-space-age/"
+    },
+    {
+      "id": "explorer",
+      "title": "Explorer 1",
+      "publisher": "NASA Jet Propulsion Laboratory",
+      "url": "https://www.jpl.nasa.gov/missions/explorer-1/"
+    },
+    {
+      "id": "esa",
+      "title": "Major Achievements in Human Spaceflight",
+      "publisher": "European Space Agency",
+      "url": "https://www.esa.int/esapub/br/br230/br230.pdf#page=73"
+    },
+    {
+      "id": "tereshkova",
+      "title": "First woman in space: Valentina",
+      "publisher": "European Space Agency",
+      "url": "https://www.esa.int/articles/about-us/who-we-are/history/first-woman-in-space-valentina"
+    },
+    {
+      "id": "luna",
+      "title": "Lunar Exploration Chronology",
+      "publisher": "NASA History Office",
+      "url": "https://www.nasa.gov/wp-content/uploads/static/history/ap11ann/chronology.htm"
+    },
+    {
+      "id": "apollo8",
+      "title": "Apollo 8: Mission Details",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/missions/apollo/apollo-8-mission-details/"
+    },
+    {
+      "id": "earthrise",
+      "title": "Photograph AS08-14-2383",
+      "publisher": "NASA / Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:AS08-14-2383.jpg"
+    },
+    {
+      "id": "apollo11",
+      "title": "Apollo 11 Mission Overview",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/missions/apollo/apollo-11-mission-overview/"
+    },
+    {
+      "id": "aldrin",
+      "title": "Astronaut Photograph AS11-40-5903",
+      "publisher": "NASA Johnson Space Center",
+      "url": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?frame=5903&mission=AS11&roll=40"
+    },
+    {
+      "id": "apollo17",
+      "title": "Apollo 17: Mission Details",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/missions/apollo/apollo-17-mission-details/"
+    },
+    {
+      "id": "soyuz11",
+      "title": "The crew of Soyuz 11",
+      "publisher": "NASA Goddard Space Flight Center",
+      "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/space_level2/soyuz11.html"
+    },
+    {
+      "id": "astp",
+      "title": "The Apollo-Soyuz Mission",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/missions/apollo-soyuz/the-apollo-soyuz-mission/"
+    },
+    {
+      "id": "astp-overview",
+      "title": "Apollo–Soyuz Test Project: Overview",
+      "publisher": "NASA History Office",
+      "url": "https://www.nasa.gov/history/astp/overview.html"
+    }
+  ],
+  "resources": [
+    {
+      "id": "earthrise",
+      "title": {
+        "pt": "Earthrise · Apollo 8",
+        "en": "Earthrise · Apollo 8"
+      },
+      "kind": "photograph",
+      "description": {
+        "pt": "Fotografia a cores de 24 de Dezembro de 1968. A Lua constitui o primeiro plano e a Terra aparece parcialmente iluminada.",
+        "en": "Colour photograph taken on 24 December 1968. The Moon lies in the foreground and Earth is partly lit."
+      },
+      "creator": "William Anders / NASA",
+      "credit": "NASA, frame AS08-14-2383",
+      "license": "NASA media guidelines · US government work",
+      "sources": [
+        "earthrise",
+        "apollo8"
+      ],
+      "file": "earthrise.webp",
+      "rights": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
+    {
+      "id": "aldrin",
+      "title": {
+        "pt": "Buzz Aldrin na superfície lunar",
+        "en": "Buzz Aldrin on the lunar surface"
+      },
+      "kind": "photograph",
+      "description": {
+        "pt": "Neil Armstrong fotografou Aldrin durante a actividade extraveicular. O visor reflecte a paisagem, o equipamento e o fotógrafo.",
+        "en": "Neil Armstrong photographed Aldrin during the moonwalk. The visor reflects the terrain, equipment and photographer."
+      },
+      "creator": "Neil Armstrong / NASA",
+      "credit": "NASA Johnson Space Center, frame AS11-40-5903",
+      "license": "NASA media guidelines · US government work",
+      "sources": [
+        "aldrin",
+        "apollo11"
+      ],
+      "file": "aldrin.webp",
+      "rights": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
+    {
+      "id": "dossier",
+      "title": {
+        "pt": "Cronologia de missões lunares",
+        "en": "Chronology of lunar missions"
+      },
+      "kind": "document",
+      "description": {
+        "pt": "A cronologia da NASA enumera missões tripuladas e robóticas. Compare a finalidade de um impacto, de um voo orbital e de uma alunagem.",
+        "en": "NASA’s chronology lists crewed and robotic missions. Compare the aims of an impact, an orbital flight and a landing."
+      },
+      "creator": "NASA History Office",
+      "credit": "NASA, Lunar Exploration Chronology",
+      "license": "Institutional catalogue link",
+      "sources": [
+        "luna"
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "baikonur",
+      "title": {
+        "pt": "Cosmódromo de Baikonur",
+        "en": "Baikonur Cosmodrome"
+      },
+      "coordinate": [
+        63.3,
+        45.92
+      ],
+      "sources": [
+        "sputnik",
+        "esa",
+        "astp"
+      ]
+    },
+    {
+      "id": "cape",
+      "title": {
+        "pt": "Cabo Canaveral",
+        "en": "Cape Canaveral"
+      },
+      "coordinate": [
+        -80.58,
+        28.49
+      ],
+      "sources": [
+        "explorer"
+      ]
+    },
+    {
+      "id": "kennedy",
+      "title": {
+        "pt": "Centro Espacial Kennedy",
+        "en": "Kennedy Space Center"
+      },
+      "coordinate": [
+        -80.6,
+        28.61
+      ],
+      "sources": [
+        "apollo8",
+        "apollo11",
+        "astp"
+      ]
+    },
+    {
+      "id": "atlantico",
+      "title": {
+        "pt": "Atlântico Norte (região)",
+        "en": "North Atlantic (region)"
+      },
+      "coordinate": [
+        -33,
+        31
+      ],
+      "sources": [
+        "astp"
+      ],
+      "body": {
+        "pt": "Marca de contexto para o acoplamento em órbita sobre o Atlântico. Não assinala a posição exacta das naves.",
+        "en": "Context marker for orbital docking over the Atlantic. It does not mark the spacecraft’s exact position."
+      }
+    }
+  ],
+  "entities": [
+    {
+      "id": "urss",
+      "title": {
+        "pt": "Programa espacial soviético",
+        "en": "Soviet space programme"
+      },
+      "kind": "programme",
+      "body": {
+        "pt": "Incluiu satélites, sondas Luna, naves Vostok e Voskhod e, mais tarde, Soyuz e estações Salyut. Abrangeu objectivos científicos, militares e políticos.",
+        "en": "It included satellites, Luna probes, Vostok and Voskhod, and later Soyuz and Salyut. It pursued scientific, military and political goals."
+      },
+      "sources": [
+        "sputnik",
+        "esa",
+        "luna",
+        "astp-overview"
+      ]
+    },
+    {
+      "id": "nasa",
+      "title": {
+        "pt": "NASA",
+        "en": "NASA"
+      },
+      "kind": "institution",
+      "body": {
+        "pt": "Agência civil norte-americana criada em 1958. Conduziu Mercury e Apollo e coordenou a participação norte-americana em Apollo–Soyuz.",
+        "en": "US civilian agency established in 1958. It led Mercury and Apollo and coordinated US participation in Apollo–Soyuz."
+      },
+      "sources": [
+        "sputnik",
+        "esa",
+        "apollo11",
+        "astp"
+      ]
+    },
+    {
+      "id": "gagarin",
+      "title": {
+        "pt": "Iúri Gagárin",
+        "en": "Yuri Gagarin"
+      },
+      "kind": "person",
+      "body": {
+        "pt": "Cosmonauta que completou a primeira órbita terrestre tripulada, na Vostok 1.",
+        "en": "Cosmonaut who completed the first human Earth orbit, aboard Vostok 1."
+      },
+      "sources": [
+        "esa"
+      ]
+    },
+    {
+      "id": "tereshkova",
+      "title": {
+        "pt": "Valentina Tereshkova",
+        "en": "Valentina Tereshkova"
+      },
+      "kind": "person",
+      "body": {
+        "pt": "Primeira mulher no espaço. Voou sozinha na Vostok 6.",
+        "en": "The first woman in space. She flew solo aboard Vostok 6."
+      },
+      "sources": [
+        "tereshkova",
+        "esa"
+      ]
+    },
+    {
+      "id": "glenn",
+      "title": {
+        "pt": "John Glenn",
+        "en": "John Glenn"
+      },
+      "kind": "person",
+      "body": {
+        "pt": "Astronauta do Mercury e primeiro norte-americano a orbitar a Terra.",
+        "en": "Mercury astronaut and the first American to orbit Earth."
+      },
+      "sources": [
+        "esa"
+      ]
+    },
+    {
+      "id": "leonov",
+      "title": {
+        "pt": "Alexei Leonov",
+        "en": "Alexei Leonov"
+      },
+      "kind": "person",
+      "body": {
+        "pt": "Primeiro ser humano a sair de uma nave no espaço, na Voskhod 2. Participou depois na Apollo–Soyuz.",
+        "en": "The first person to leave a spacecraft in space, on Voskhod 2. He later flew on Apollo–Soyuz."
+      },
+      "sources": [
+        "esa",
+        "astp"
+      ]
+    },
+    {
+      "id": "anders",
+      "title": {
+        "pt": "William Anders",
+        "en": "William Anders"
+      },
+      "kind": "person",
+      "body": {
+        "pt": "Astronauta da Apollo 8 que fotografou a Terra acima do horizonte lunar.",
+        "en": "Apollo 8 astronaut who photographed Earth above the lunar horizon."
+      },
+      "sources": [
+        "apollo8",
+        "earthrise"
+      ]
+    },
+    {
+      "id": "armstrong",
+      "title": {
+        "pt": "Neil Armstrong",
+        "en": "Neil Armstrong"
+      },
+      "kind": "person",
+      "body": {
+        "pt": "Comandante da Apollo 11. Desceu à Lua com Aldrin, enquanto Collins permaneceu em órbita.",
+        "en": "Apollo 11 commander. He descended to the Moon with Aldrin while Collins remained in orbit."
+      },
+      "sources": [
+        "apollo11"
+      ]
+    },
+    {
+      "id": "aldrin",
+      "title": {
+        "pt": "Edwin «Buzz» Aldrin",
+        "en": "Edwin “Buzz” Aldrin"
+      },
+      "kind": "person",
+      "body": {
+        "pt": "Piloto do Eagle e um dos dois astronautas que trabalharam na superfície durante a Apollo 11.",
+        "en": "Eagle pilot and one of the two astronauts who worked on the surface during Apollo 11."
+      },
+      "sources": [
+        "apollo11",
+        "aldrin"
+      ]
+    },
+    {
+      "id": "collins",
+      "title": {
+        "pt": "Michael Collins",
+        "en": "Michael Collins"
+      },
+      "kind": "person",
+      "body": {
+        "pt": "Piloto do módulo de comando. Manteve a órbita lunar até ao reencontro com o módulo que regressou da superfície.",
+        "en": "Command-module pilot. He kept lunar orbit to rendezvous with the module returning from the surface."
+      },
+      "sources": [
+        "apollo11"
+      ]
+    },
+    {
+      "id": "stafford",
+      "title": {
+        "pt": "Thomas Stafford",
+        "en": "Thomas Stafford"
+      },
+      "kind": "person",
+      "body": {
+        "pt": "Comandante da nave norte-americana na missão Apollo–Soyuz. Trabalhou com a tripulação soviética comandada por Leonov.",
+        "en": "Commander of the US spacecraft on Apollo–Soyuz. He worked with the Soviet crew commanded by Leonov."
+      },
+      "sources": [
+        "astp"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "ano-geofisico",
+      "title": {
+        "pt": "Planear o Ano Geofísico Internacional",
+        "en": "Planning the International Geophysical Year"
+      },
+      "body": {
+        "pt": "A cooperação internacional organizou observações da Terra para 1957–1958. Em 1954 o conselho internacional aprovou uma resolução que defendia o lançamento de satélites científicos durante a campanha.",
+        "en": "International cooperation organised Earth observations for 1957–1958. In 1954 the international council adopted a resolution calling for scientific satellite launches during the campaign."
+      },
+      "sources": [
+        "sputnik"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1952
+      },
+      "category": "ciencia",
+      "end": {
+        "year": 1954
+      }
+    },
+    {
+      "id": "sputnik-1",
+      "title": {
+        "pt": "Sputnik 1 entra em órbita",
+        "en": "Sputnik 1 enters orbit"
+      },
+      "body": {
+        "pt": "A União Soviética lançou o primeiro satélite artificial em órbita terrestre. O sinal de rádio era captável no solo e uma órbita durava cerca de 98 minutos.",
+        "en": "The Soviet Union launched the first artificial satellite into Earth orbit. Its radio signal could be picked up on the ground and an orbit took about 98 minutes."
+      },
+      "sources": [
+        "sputnik"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1957,
+        "month": 10,
+        "day": 4
+      },
+      "category": "ciencia",
+      "places": [
+        "baikonur"
+      ],
+      "entities": [
+        "urss"
+      ]
+    },
+    {
+      "id": "explorer-1",
+      "title": {
+        "pt": "Explorer 1 mede radiação",
+        "en": "Explorer 1 measures radiation"
+      },
+      "body": {
+        "pt": "O primeiro satélite norte-americano bem-sucedido levava um detector de partículas. As suas observações e as de missões posteriores revelaram regiões de partículas carregadas presas pelo campo magnético terrestre.",
+        "en": "The first successful US satellite carried a particle detector. Its observations and those of subsequent missions revealed regions of charged particles trapped by Earth’s magnetic field."
+      },
+      "sources": [
+        "explorer"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1958,
+        "month": 1,
+        "day": 31
+      },
+      "category": "ciencia",
+      "places": [
+        "cape"
+      ]
+    },
+    {
+      "id": "luna-2",
+      "title": {
+        "pt": "Luna 2 atinge a Lua",
+        "en": "Luna 2 reaches the Moon"
+      },
+      "body": {
+        "pt": "A sonda lançada a 12 de Setembro atingiu a Lua no final da viagem. O friso regista o lançamento. O impacto distingue-se de uma descida controlada com instrumentos operacionais na superfície.",
+        "en": "The probe launched on 12 September and struck the Moon at the end of its journey. The timeline marks launch. Impact differs from a controlled landing with instruments operational on the surface."
+      },
+      "sources": [
+        "luna"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1959,
+        "month": 9,
+        "day": 12
+      },
+      "category": "lua",
+      "entities": [
+        "urss"
+      ],
+      "resources": [
+        "dossier"
+      ]
+    },
+    {
+      "id": "luna-3",
+      "title": {
+        "pt": "Luna 3 fotografa o lado oculto",
+        "en": "Luna 3 photographs the far side"
+      },
+      "body": {
+        "pt": "A sonda fotografou partes do lado lunar normalmente oculto da Terra e transmitiu imagens. Combinou navegação, fotografia e comunicações.",
+        "en": "The probe photographed parts of the far side of the Moon and transmitted images. It combined navigation, photography and communications."
+      },
+      "sources": [
+        "luna"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1959,
+        "month": 10,
+        "day": 4
+      },
+      "category": "lua",
+      "entities": [
+        "urss"
+      ],
+      "resources": [
+        "dossier"
+      ]
+    },
+    {
+      "id": "vostok-1",
+      "title": {
+        "pt": "Gagárin orbita a Terra",
+        "en": "Gagarin orbits Earth"
+      },
+      "body": {
+        "pt": "A Vostok 1 transportou Iúri Gagárin na primeira missão humana em órbita. Demonstrou que lançamento, órbita e regresso podiam ser cumpridos com um cosmonauta a bordo.",
+        "en": "Vostok 1 carried Yuri Gagarin on the first human flight in orbit. It demonstrated that launch, orbit and return could be completed with a cosmonaut aboard."
+      },
+      "sources": [
+        "esa"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1961,
+        "month": 4,
+        "day": 12
+      },
+      "category": "tripulado",
+      "places": [
+        "baikonur"
+      ],
+      "entities": [
+        "gagarin",
+        "urss"
+      ]
+    },
+    {
+      "id": "mercury-atlas-6",
+      "title": {
+        "pt": "John Glenn em órbita",
+        "en": "John Glenn in orbit"
+      },
+      "body": {
+        "pt": "Glenn tornou-se o primeiro norte-americano a orbitar a Terra. Mercury-Atlas 6 e Vostok 1 partilharam um objectivo orbital, com veículos e operações diferentes.",
+        "en": "Glenn became the first American to orbit Earth. Mercury-Atlas 6 and Vostok 1 shared an orbital objective, with different vehicles and operations."
+      },
+      "sources": [
+        "esa"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1962,
+        "month": 2,
+        "day": 20
+      },
+      "category": "tripulado",
+      "places": [
+        "cape"
+      ],
+      "entities": [
+        "glenn",
+        "nasa"
+      ]
+    },
+    {
+      "id": "vostok-6",
+      "title": {
+        "pt": "Valentina Tereshkova no espaço",
+        "en": "Valentina Tereshkova in space"
+      },
+      "body": {
+        "pt": "Tereshkova tornou-se a primeira mulher no espaço numa missão a solo, de 16 a 19 de Junho. O voo envolveu operações orbitais e teve forte valor simbólico.",
+        "en": "Tereshkova became the first woman in space on a solo mission from 16 to 19 June. The flight involved orbital operations and had strong symbolic value."
+      },
+      "sources": [
+        "esa",
+        "tereshkova"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1963,
+        "month": 6,
+        "day": 16
+      },
+      "category": "tripulado",
+      "end": {
+        "year": 1963,
+        "month": 6,
+        "day": 19
+      },
+      "places": [
+        "baikonur"
+      ],
+      "entities": [
+        "tereshkova",
+        "urss"
+      ]
+    },
+    {
+      "id": "voskhod-2",
+      "title": {
+        "pt": "Leonov sai da Voskhod 2",
+        "en": "Leonov leaves Voskhod 2"
+      },
+      "body": {
+        "pt": "Leonov realizou a primeira actividade extraveicular. Sair exigia manter suporte de vida no fato e conseguir regressar à nave. A actividade extraveicular tornou-se importante para o trabalho lunar e orbital.",
+        "en": "Leonov performed the first spacewalk. It required life support in the suit and the ability to return to the craft. Extravehicular activity grew important for lunar and orbital work."
+      },
+      "sources": [
+        "esa",
+        "apollo11"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1965,
+        "month": 3,
+        "day": 18
+      },
+      "category": "tripulado",
+      "entities": [
+        "leonov",
+        "urss"
+      ]
+    },
+    {
+      "id": "apollo-8",
+      "title": {
+        "pt": "Apollo 8 em órbita lunar",
+        "en": "Apollo 8 orbits the Moon"
+      },
+      "body": {
+        "pt": "A missão levou uma tripulação à órbita lunar e regressou à Terra. A fotografia Earthrise testemunha a perspectiva aberta pelo percurso. A missão não desceu à superfície.",
+        "en": "The mission carried a crew into lunar orbit and returned to Earth. Earthrise documents the perspective opened by that journey. The mission did not descend to the surface."
+      },
+      "sources": [
+        "apollo8",
+        "earthrise"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1968,
+        "month": 12,
+        "day": 21
+      },
+      "category": "lua",
+      "end": {
+        "year": 1968,
+        "month": 12,
+        "day": 27
+      },
+      "places": [
+        "kennedy"
+      ],
+      "entities": [
+        "anders",
+        "nasa"
+      ],
+      "resources": [
+        "earthrise"
+      ]
+    },
+    {
+      "id": "apollo-11",
+      "title": {
+        "pt": "Apollo 11 aluna",
+        "en": "Apollo 11 lands on the Moon"
+      },
+      "body": {
+        "pt": "Armstrong e Aldrin alunaram no Eagle enquanto Collins conservava a órbita lunar. A tripulação recolheu amostras, documentou o local e instalou experiências. A arquitectura separava descida, permanência em órbita e regresso à Terra.",
+        "en": "Armstrong and Aldrin landed in Eagle while Collins stayed in lunar orbit. The crew collected samples, documented the site and deployed experiments. The architecture separated descent, orbit and Earth return."
+      },
+      "sources": [
+        "apollo11",
+        "aldrin"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1969,
+        "month": 7,
+        "day": 20
+      },
+      "category": "lua",
+      "places": [
+        "kennedy"
+      ],
+      "entities": [
+        "armstrong",
+        "aldrin",
+        "collins",
+        "nasa"
+      ],
+      "resources": [
+        "aldrin",
+        "dossier"
+      ]
+    },
+    {
+      "id": "salyut-1",
+      "title": {
+        "pt": "A primeira estação espacial",
+        "en": "The first space station"
+      },
+      "body": {
+        "pt": "A União Soviética lançou a Salyut 1. A estação permitiu estadas e trabalho em órbita. A tripulação da Soyuz 11 trabalhou a bordo e morreu no regresso após a despressurização da cápsula.",
+        "en": "The Soviet Union launched Salyut 1. The station supported stays and work in orbit. The Soyuz 11 crew worked aboard it and died during return when their capsule depressurised."
+      },
+      "sources": [
+        "esa",
+        "soyuz11"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1971,
+        "month": 4,
+        "day": 19
+      },
+      "category": "tripulado",
+      "entities": [
+        "urss"
+      ]
+    },
+    {
+      "id": "apollo-17",
+      "title": {
+        "pt": "A última missão lunar do Apollo",
+        "en": "The last Apollo lunar mission"
+      },
+      "body": {
+        "pt": "A missão utilizou um veículo lunar e incluiu o geólogo Harrison Schmitt. A última alunagem tripulada do programa fez trabalho de campo e recolheu amostras para estudo posterior.",
+        "en": "The mission used a lunar rover and included geologist Harrison Schmitt. The programme’s last human landing carried out fieldwork and gathered samples for later study."
+      },
+      "sources": [
+        "apollo17"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1972,
+        "month": 12,
+        "day": 7
+      },
+      "category": "lua",
+      "end": {
+        "year": 1972,
+        "month": 12,
+        "day": 19
+      },
+      "places": [
+        "kennedy"
+      ],
+      "entities": [
+        "nasa"
+      ]
+    },
+    {
+      "id": "apollo-soyuz",
+      "title": {
+        "pt": "Apollo e Soyuz acoplam em órbita",
+        "en": "Apollo and Soyuz dock in orbit"
+      },
+      "body": {
+        "pt": "As naves lançadas de Baikonur e do Centro Espacial Kennedy acoplaram em órbita terrestre. Um adaptador permitiu transferir as tripulações e realizar experiências conjuntas entre veículos de sistemas diferentes.",
+        "en": "The spacecraft launched from Baikonur and Kennedy Space Center docked in Earth orbit. An adapter enabled crew transfer and joint experiments between differently designed vehicles."
+      },
+      "sources": [
+        "astp",
+        "astp-overview"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1975,
+        "month": 7,
+        "day": 17
+      },
+      "category": "cooperacao",
+      "places": [
+        "baikonur",
+        "kennedy",
+        "atlantico"
+      ],
+      "entities": [
+        "leonov",
+        "stafford",
+        "urss",
+        "nasa"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "competicao",
+      "title": {
+        "pt": "Competição e ciência partilhada",
+        "en": "Competition and shared science"
+      },
+      "body": {
+        "pt": "O Ano Geofísico Internacional criou um quadro cooperativo. A capacidade de colocar uma carga em órbita tinha também significado estratégico e de prestígio.",
+        "en": "The International Geophysical Year created a cooperative framework. Orbital launch capability also carried strategic and prestige value."
+      },
+      "sources": [
+        "sputnik",
+        "astp-overview"
+      ],
+      "certainty": "interpretation"
+    },
+    {
+      "id": "sistemas",
+      "title": {
+        "pt": "Programas com objectivos diferentes",
+        "en": "Programmes with different aims"
+      },
+      "body": {
+        "pt": "Uma sonda de impacto, um laboratório orbital e uma nave de alunagem têm critérios de sucesso diferentes. Compare as operações que cada missão procurava realizar.",
+        "en": "An impact probe, orbital laboratory and lunar lander had different success criteria. Compare the operations each mission set out to perform."
+      },
+      "sources": [
+        "luna",
+        "apollo11",
+        "esa"
+      ],
+      "certainty": "interpretation"
+    },
+    {
+      "id": "legado",
+      "title": {
+        "pt": "Investigação e interoperabilidade",
+        "en": "Research and interoperability"
+      },
+      "body": {
+        "pt": "Explorer 1 contribuiu para estudar a radiação terrestre; as missões lunares produziram amostras e medições. Apollo–Soyuz ensaiou a compatibilidade entre sistemas, com interesse para cooperação e salvamento.",
+        "en": "Explorer 1 contributed to studying Earth’s radiation; lunar missions produced samples and measurements. Apollo–Soyuz tested compatibility between systems, relevant to cooperation and rescue."
+      },
+      "sources": [
+        "explorer",
+        "apollo17",
+        "astp-overview"
+      ],
+      "certainty": "documented"
+    }
+  ],
+  "eventLinks": [
+    {
+      "id": "comparacao-orbita",
+      "from": "vostok-1",
+      "to": "mercury-atlas-6",
+      "body": {
+        "pt": "Os dois voos atingiram órbita terrestre tripulada. Esta é uma comparação de operações.",
+        "en": "Both achieved human Earth orbit. This compares flight operations."
+      },
+      "sources": [
+        "esa"
+      ],
+      "certainty": "documented",
+      "kind": "comparison"
+    },
+    {
+      "id": "orbita-a-alunagem",
+      "from": "apollo-8",
+      "to": "apollo-11",
+      "body": {
+        "pt": "Apollo 8 demonstrou navegação e regresso à Terra. Apollo 11 exigiu ainda separar, operar e reencontrar o módulo lunar.",
+        "en": "Apollo 8 demonstrated navigation and return to Earth. Apollo 11 additionally required separating, operating and rendezvousing with the lunar module."
+      },
+      "sources": [
+        "apollo8",
+        "apollo11"
+      ],
+      "certainty": "interpretation",
+      "kind": "association"
+    }
+  ],
+  "entityLinks": [
+    {
+      "id": "leonov-stafford",
+      "from": "leonov",
+      "to": "stafford",
+      "body": {
+        "pt": "Comandaram as tripulações soviética e norte-americana que se encontraram em órbita.",
+        "en": "They commanded the Soviet and US crews that met in orbit."
+      },
+      "sources": [
+        "astp"
+      ],
+      "certainty": "documented"
+    }
+  ],
+  "indicators": [
+    {
+      "id": "programas",
+      "title": {
+        "pt": "Programas e objectivos",
+        "en": "Programmes and aims"
+      },
+      "body": {
+        "pt": "Compare operações realizadas por exemplos seleccionados. A mesma operação pode aparecer em programas diferentes.",
+        "en": "Compare operations in selected examples. Different programmes could perform the same type of operation."
+      },
+      "columns": [
+        {
+          "pt": "Programa",
+          "en": "Programme"
+        },
+        {
+          "pt": "Exemplo",
+          "en": "Example"
+        },
+        {
+          "pt": "Objectivo demonstrado",
+          "en": "Demonstrated aim"
+        }
+      ],
+      "certainty": "documented",
+      "sources": [
+        "esa",
+        "luna",
+        "apollo11",
+        "astp"
+      ],
+      "rows": [
+        {
+          "label": {
+            "pt": "Vostok",
+            "en": "Vostok"
+          },
+          "cells": [
+            {
+              "pt": "Vostok 1",
+              "en": "Vostok 1"
+            },
+            {
+              "pt": "Órbita terrestre tripulada",
+              "en": "Crewed Earth orbit"
+            }
+          ],
+          "sources": [
+            "esa"
+          ]
+        },
+        {
+          "label": {
+            "pt": "Mercury",
+            "en": "Mercury"
+          },
+          "cells": [
+            {
+              "pt": "Mercury-Atlas 6",
+              "en": "Mercury-Atlas 6"
+            },
+            {
+              "pt": "Órbita terrestre tripulada",
+              "en": "Crewed Earth orbit"
+            }
+          ],
+          "sources": [
+            "esa"
+          ]
+        },
+        {
+          "label": {
+            "pt": "Luna",
+            "en": "Luna"
+          },
+          "cells": [
+            {
+              "pt": "Luna 3",
+              "en": "Luna 3"
+            },
+            {
+              "pt": "Fotografia remota da Lua",
+              "en": "Remote lunar photography"
+            }
+          ],
+          "sources": [
+            "luna"
+          ]
+        },
+        {
+          "label": {
+            "pt": "Apollo",
+            "en": "Apollo"
+          },
+          "cells": [
+            {
+              "pt": "Apollo 11",
+              "en": "Apollo 11"
+            },
+            {
+              "pt": "Alunagem tripulada e regresso",
+              "en": "Crewed lunar landing and return"
+            }
+          ],
+          "sources": [
+            "apollo11"
+          ]
+        },
+        {
+          "label": {
+            "pt": "Salyut",
+            "en": "Salyut"
+          },
+          "cells": [
+            {
+              "pt": "Salyut 1",
+              "en": "Salyut 1"
+            },
+            {
+              "pt": "Estação em órbita terrestre",
+              "en": "Earth-orbiting station"
+            }
+          ],
+          "sources": [
+            "esa",
+            "soyuz11"
+          ]
+        },
+        {
+          "label": {
+            "pt": "Apollo–Soyuz",
+            "en": "Apollo–Soyuz"
+          },
+          "cells": [
+            {
+              "pt": "Encontro de 1975",
+              "en": "1975 rendezvous"
+            },
+            {
+              "pt": "Acoplamento e transferência entre sistemas",
+              "en": "Docking and transfer between systems"
+            }
+          ],
+          "sources": [
+            "astp"
+          ]
+        }
+      ]
+    }
+  ],
+  "tour": [
+    {
+      "id": "sinal",
+      "title": {
+        "pt": "Um sinal a partir da órbita",
+        "en": "A signal from orbit"
+      },
+      "event": "sputnik-1",
+      "body": {
+        "pt": "Compare a capacidade de lançar o Sputnik com a experiência científica levada pelo Explorer.",
+        "en": "Compare Sputnik’s launch to orbit with the scientific experiment carried by Explorer."
+      },
+      "sources": [
+        "sputnik",
+        "explorer"
+      ]
+    },
+    {
+      "id": "tripulacoes",
+      "title": {
+        "pt": "Viver o primeiro voo orbital",
+        "en": "First human orbit"
+      },
+      "event": "vostok-1",
+      "body": {
+        "pt": "Compare Vostok e Mercury. Continue até Vostok 6 e Voskhod 2 para ver outros objectivos.",
+        "en": "Compare Vostok and Mercury. Continue to Vostok 6 and Voskhod 2 to see other objectives."
+      },
+      "sources": [
+        "esa",
+        "tereshkova"
+      ]
+    },
+    {
+      "id": "horizonte",
+      "title": {
+        "pt": "Olhar a Terra da Lua",
+        "en": "Seeing Earth from the Moon"
+      },
+      "event": "apollo-8",
+      "body": {
+        "pt": "Abra Earthrise, identifique o horizonte lunar e relacione a imagem com a órbita da nave.",
+        "en": "Open Earthrise, identify the lunar horizon and connect the view with the spacecraft’s orbit."
+      },
+      "sources": [
+        "apollo8",
+        "earthrise"
+      ]
+    },
+    {
+      "id": "superficie",
+      "title": {
+        "pt": "Separar as tarefas da alunagem",
+        "en": "Dividing the landing tasks"
+      },
+      "event": "apollo-11",
+      "body": {
+        "pt": "Acompanhe as funções de Collins, Armstrong e Aldrin. Ligue a fotografia à documentação do trabalho na superfície.",
+        "en": "Follow Collins, Armstrong and Aldrin’s roles. Link the photograph to the documentation of surface work."
+      },
+      "sources": [
+        "apollo11",
+        "aldrin"
+      ]
+    },
+    {
+      "id": "adaptador",
+      "title": {
+        "pt": "Ligar naves diferentes",
+        "en": "Joining different spacecraft"
+      },
+      "event": "apollo-soyuz",
+      "body": {
+        "pt": "O acoplamento exigiu compatibilidade técnica e práticas comuns. Compare-o com missões orientadas para primazias.",
+        "en": "Docking required technical compatibility and shared practices. Compare it with missions driven by firsts."
+      },
+      "sources": [
+        "astp"
+      ]
+    }
+  ]
+}

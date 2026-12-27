@@ -1,0 +1,1050 @@
+{
+  "version": 1,
+  "id": "expansao-maritima-portuguesa",
+  "title": {
+    "pt": "A expansão marítima portuguesa",
+    "en": "Portuguese maritime expansion"
+  },
+  "summary": {
+    "pt": "Das primeiras conquistas no Atlântico às redes do Índico, segue as rotas e os encontros que transformaram sociedades em quatro continentes.",
+    "en": "From early Atlantic conquests to Indian Ocean networks, follow the routes and encounters that transformed societies across four continents."
+  },
+  "scope": {
+    "pt": "1415–1596. A conquista de Ceuta abre o recorte. A construção do Forte Jesus, em Mombaça, encerra-o com um exemplo da consolidação de uma rede fortificada. A colonização e o comércio marítimo prosseguiram muito depois. As linhas unem pontos de passagem seleccionados e são esquemáticas.",
+    "en": "1415–1596. The conquest of Ceuta opens the story. The construction of Fort Jesus in Mombasa closes it with an example of a fortified network taking shape. Colonisation and ocean trade continued long afterwards. Route lines join selected waypoints schematically."
+  },
+  "cover": "cantino",
+  "regions": [
+    {
+      "pt": "Atlântico",
+      "en": "Atlantic"
+    },
+    {
+      "pt": "África",
+      "en": "Africa"
+    },
+    {
+      "pt": "Oceano Índico",
+      "en": "Indian Ocean"
+    },
+    {
+      "pt": "América do Sul",
+      "en": "South America"
+    },
+    {
+      "pt": "Europa",
+      "en": "Europe"
+    },
+    {
+      "pt": "Ásia",
+      "en": "Asia"
+    }
+  ],
+  "themes": [
+    {
+      "pt": "Navegação",
+      "en": "Navigation"
+    },
+    {
+      "pt": "Comércio",
+      "en": "Trade"
+    },
+    {
+      "pt": "Colonização",
+      "en": "Colonisation"
+    }
+  ],
+  "periods": [
+    {
+      "id": "atlantico",
+      "title": {
+        "pt": "Expansão no Atlântico",
+        "en": "Atlantic expansion"
+      },
+      "start": 1415,
+      "end": 1487
+    },
+    {
+      "id": "oceanos",
+      "title": {
+        "pt": "Travessias interoceânicas",
+        "en": "Ocean crossings"
+      },
+      "start": 1488,
+      "end": 1509
+    },
+    {
+      "id": "fortes",
+      "title": {
+        "pt": "Portos e fortalezas",
+        "en": "Ports and forts"
+      },
+      "start": 1510,
+      "end": 1596
+    }
+  ],
+  "categories": [
+    {
+      "id": "viagens",
+      "title": {
+        "pt": "Viagens",
+        "en": "Voyages"
+      }
+    },
+    {
+      "id": "conquista",
+      "title": {
+        "pt": "Conquista e ocupação",
+        "en": "Conquest and occupation"
+      }
+    },
+    {
+      "id": "comercio",
+      "title": {
+        "pt": "Comércio e contactos",
+        "en": "Trade and encounters"
+      }
+    },
+    {
+      "id": "cartografia",
+      "title": {
+        "pt": "Cartografia",
+        "en": "Cartography"
+      }
+    },
+    {
+      "id": "escravatura",
+      "title": {
+        "pt": "Escravatura",
+        "en": "Slavery"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "marinha",
+      "title": "The Navy, 700 years serving Portugal at sea",
+      "publisher": "Marinha Portuguesa",
+      "url": "https://www.marinha.pt/en/a-marinha/historia/servir-portugal/Pages/default.aspx"
+    },
+    {
+      "id": "ghana",
+      "title": "St. George’s Castle, Elmina (1482)",
+      "publisher": "Ghana Museums and Monuments Board",
+      "url": "https://gmmb.gov.gh/st-georges-castle-elmina-castle-elmina-1482/"
+    },
+    {
+      "id": "dias",
+      "title": "Marble cross part",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-63150"
+    },
+    {
+      "id": "gama",
+      "title": "Vasco da Gama, c.1460–1524",
+      "publisher": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-14176"
+    },
+    {
+      "id": "loc",
+      "title": "Brazil: A Country Study. Early Colonization",
+      "publisher": "Library of Congress",
+      "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/br/brazilcountrystu00huds_0/brazilcountrystu00huds_0.pdf#page=114"
+    },
+    {
+      "id": "cantino-source",
+      "title": "Cantino planisphere (1502), digital reproduction",
+      "publisher": "Biblioteca Estense Universitaria / Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Cantino_planisphere_1502.jpg"
+    },
+    {
+      "id": "goa",
+      "title": "Churches and Convents of Goa",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/234/"
+    },
+    {
+      "id": "melaka",
+      "title": "Melaka and George Town",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1223/"
+    },
+    {
+      "id": "melaka-dossier",
+      "title": "Melaka and George Town nomination dossier",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/document/152086"
+    },
+    {
+      "id": "voyages",
+      "title": "Early Slaving Voyages",
+      "publisher": "SlaveVoyages",
+      "url": "https://legacy.slavevoyages.org/common/getflatpage/essays/interpretation/overview-trans-atlantic-slave-trade/early-slaving-voyages/3/en/"
+    },
+    {
+      "id": "mombasa",
+      "title": "Fort Jesus, Mombasa",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1295/"
+    },
+    {
+      "id": "met",
+      "title": "Saltcellar with Portuguese Figures",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/309900"
+    },
+    {
+      "id": "cambridge",
+      "title": "Elmina and Benin, in The Portuguese in West Africa, 1415–1670",
+      "publisher": "Cambridge University Press",
+      "url": "https://www.cambridge.org/core/books/abs/portuguese-in-west-africa-14151670/elmina-and-benin/DD92706689D65D16E8EB6AE7979A0E90"
+    }
+  ],
+  "resources": [
+    {
+      "id": "cantino",
+      "title": {
+        "pt": "Planisfério de Cantino",
+        "en": "Cantino planisphere"
+      },
+      "kind": "map",
+      "description": {
+        "pt": "Mapa português anónimo de 1502, transmitido a Ferrara por Alberto Cantino. A posição e a forma dos lugares são testemunhos da cartografia da época.",
+        "en": "Anonymous Portuguese map of 1502 sent to Ferrara by Alberto Cantino. The positions and shapes of places are evidence of contemporary cartography."
+      },
+      "creator": "Anónimo / Unknown",
+      "credit": "Biblioteca Estense Universitaria, Modena; Wikimedia Commons",
+      "license": "Public Domain",
+      "sources": [
+        "cantino-source"
+      ],
+      "file": "cantino.webp",
+      "rights": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    {
+      "id": "saleiro",
+      "title": {
+        "pt": "Saleiro com figuras portuguesas",
+        "en": "Saltcellar with Portuguese figures"
+      },
+      "kind": "artwork",
+      "description": {
+        "pt": "O marfim atribuído a um escultor Edo regista figuras portuguesas segundo convenções artísticas da corte do Benim.",
+        "en": "The ivory attributed to an Edo sculptor depicts Portuguese figures according to artistic conventions of the Benin court."
+      },
+      "creator": "Master of the Heraldic Ship (attributed)",
+      "credit": "The Metropolitan Museum of Art, 1972.63a, b",
+      "license": "CC0 1.0",
+      "sources": [
+        "met"
+      ],
+      "file": "saltcellar.webp",
+      "rights": "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access"
+    },
+    {
+      "id": "padrao",
+      "title": {
+        "pt": "Fragmento de padrão de pedra",
+        "en": "Stone cross fragment"
+      },
+      "kind": "document",
+      "description": {
+        "pt": "Compare a materialidade do padrão com as rotas esquemáticas do atlas.",
+        "en": "Compare the stone marker itself with the schematic routes in the atlas."
+      },
+      "creator": "Oficina portuguesa / Portuguese workshop",
+      "credit": "Royal Museums Greenwich, object 63150",
+      "license": "Institutional catalogue link",
+      "sources": [
+        "dias"
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "lisboa",
+      "title": {
+        "pt": "Lisboa",
+        "en": "Lisbon"
+      },
+      "coordinate": [
+        -9.14,
+        38.72
+      ],
+      "sources": [
+        "marinha",
+        "gama"
+      ]
+    },
+    {
+      "id": "ceuta",
+      "title": {
+        "pt": "Ceuta",
+        "en": "Ceuta"
+      },
+      "coordinate": [
+        -5.32,
+        35.89
+      ],
+      "sources": [
+        "marinha"
+      ]
+    },
+    {
+      "id": "elmina",
+      "title": {
+        "pt": "Elmina",
+        "en": "Elmina"
+      },
+      "coordinate": [
+        -1.35,
+        5.08
+      ],
+      "sources": [
+        "ghana"
+      ]
+    },
+    {
+      "id": "cabo",
+      "title": {
+        "pt": "Cabo da Boa Esperança",
+        "en": "Cape of Good Hope"
+      },
+      "coordinate": [
+        18.47,
+        -34.36
+      ],
+      "sources": [
+        "dias",
+        "gama"
+      ]
+    },
+    {
+      "id": "malindi",
+      "title": {
+        "pt": "Malindi",
+        "en": "Malindi"
+      },
+      "coordinate": [
+        40.12,
+        -3.22
+      ],
+      "sources": [
+        "gama"
+      ]
+    },
+    {
+      "id": "calecute",
+      "title": {
+        "pt": "Calecute",
+        "en": "Calicut"
+      },
+      "coordinate": [
+        75.78,
+        11.26
+      ],
+      "sources": [
+        "gama"
+      ]
+    },
+    {
+      "id": "porto-seguro",
+      "title": {
+        "pt": "Porto Seguro, Bahia",
+        "en": "Porto Seguro, Bahia"
+      },
+      "coordinate": [
+        -39.07,
+        -16.45
+      ],
+      "sources": [
+        "loc"
+      ]
+    },
+    {
+      "id": "goa",
+      "title": {
+        "pt": "Velha Goa",
+        "en": "Old Goa"
+      },
+      "coordinate": [
+        73.91,
+        15.5
+      ],
+      "sources": [
+        "goa"
+      ]
+    },
+    {
+      "id": "melaka",
+      "title": {
+        "pt": "Malaca",
+        "en": "Melaka"
+      },
+      "coordinate": [
+        102.25,
+        2.19
+      ],
+      "sources": [
+        "melaka"
+      ]
+    },
+    {
+      "id": "mombaca",
+      "title": {
+        "pt": "Mombaça",
+        "en": "Mombasa"
+      },
+      "coordinate": [
+        39.68,
+        -4.06
+      ],
+      "sources": [
+        "mombasa"
+      ]
+    },
+    {
+      "id": "benim",
+      "title": {
+        "pt": "Cidade do Benim",
+        "en": "Benin City"
+      },
+      "coordinate": [
+        5.63,
+        6.34
+      ],
+      "sources": [
+        "met",
+        "cambridge"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "joao-i",
+      "title": {
+        "pt": "D. João I",
+        "en": "John I of Portugal"
+      },
+      "kind": "person",
+      "body": {
+        "pt": "Rei de Portugal e comandante da expedição régia contra Ceuta em 1415. Mobilizou a Coroa e recursos de vários portos portugueses.",
+        "en": "King of Portugal and commander of the royal expedition against Ceuta in 1415. It mobilised the Crown and resources from several ports."
+      },
+      "sources": [
+        "marinha"
+      ]
+    },
+    {
+      "id": "henrique",
+      "title": {
+        "pt": "Infante D. Henrique",
+        "en": "Prince Henry of Portugal"
+      },
+      "kind": "person",
+      "body": {
+        "pt": "Participou na expedição a Ceuta e patrocinou explorações na costa atlântica africana.",
+        "en": "He took part in the Ceuta expedition and sponsored exploration of the Atlantic coast of Africa."
+      },
+      "sources": [
+        "marinha",
+        "voyages"
+      ]
+    },
+    {
+      "id": "bartolomeu",
+      "title": {
+        "pt": "Bartolomeu Dias",
+        "en": "Bartolomeu Dias"
+      },
+      "kind": "person",
+      "body": {
+        "pt": "A expedição que comandou contornou o extremo sul de África em 1488. Padrões de pedra assinalavam a presença portuguesa.",
+        "en": "His expedition rounded southern Africa in 1488. Stone markers recorded claims to a Portuguese presence."
+      },
+      "sources": [
+        "dias"
+      ]
+    },
+    {
+      "id": "vasco",
+      "title": {
+        "pt": "Vasco da Gama",
+        "en": "Vasco da Gama"
+      },
+      "kind": "person",
+      "body": {
+        "pt": "Comandante da armada que ligou Lisboa a Calecute pela rota do Cabo. No Índico encontrou redes marítimas e poderes já estabelecidos.",
+        "en": "Commander of the fleet that linked Lisbon to Calicut by the Cape route. In the Indian Ocean he encountered established maritime networks and powers."
+      },
+      "sources": [
+        "gama"
+      ]
+    },
+    {
+      "id": "cabral",
+      "title": {
+        "pt": "Pedro Álvares Cabral",
+        "en": "Pedro Álvares Cabral"
+      },
+      "kind": "person",
+      "body": {
+        "pt": "Comandante da expedição que chegou à Bahia em 1500 antes de prosseguir para o Índico.",
+        "en": "Commander of the expedition that reached Bahia in 1500 before continuing towards the Indian Ocean."
+      },
+      "sources": [
+        "loc"
+      ]
+    },
+    {
+      "id": "edo",
+      "title": {
+        "pt": "Povos Edo e corte do Benim",
+        "en": "Edo peoples and Benin court"
+      },
+      "kind": "people",
+      "body": {
+        "pt": "A corte regulava contactos comerciais. Os marfins mostram como os artistas Edo escolheram representar visitantes portugueses.",
+        "en": "The court regulated trading contacts. Ivories show how Edo artists chose to represent Portuguese visitors."
+      },
+      "sources": [
+        "met",
+        "cambridge"
+      ]
+    },
+    {
+      "id": "sultanato",
+      "title": {
+        "pt": "Sultanato de Malaca",
+        "en": "Malacca Sultanate"
+      },
+      "kind": "institution",
+      "body": {
+        "pt": "Poder malaio sediado num entreposto do estreito antes da ocupação portuguesa. O porto ligava comerciantes de várias origens.",
+        "en": "A Malay power based in a trading centre on the strait before the Portuguese occupation. The port brought together merchants from many places."
+      },
+      "sources": [
+        "melaka",
+        "melaka-dossier"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "ceuta-1415",
+      "title": {
+        "pt": "A tomada de Ceuta",
+        "en": "The conquest of Ceuta"
+      },
+      "body": {
+        "pt": "A expedição de D. João I conquistou a cidade no lado africano do estreito de Gibraltar. A Coroa passou a sustentar uma praça fora da Península num cruzamento da navegação atlântica e mediterrânica. A conquista militar não equivaleu ao controlo do interior marroquino.",
+        "en": "John I’s expedition conquered the city on the African side of the Strait of Gibraltar. The Crown maintained an overseas stronghold at a junction of Atlantic and Mediterranean navigation. The conquest did not deliver control of Morocco’s interior."
+      },
+      "sources": [
+        "marinha"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1415
+      },
+      "category": "conquista",
+      "places": [
+        "ceuta",
+        "lisboa"
+      ],
+      "entities": [
+        "joao-i",
+        "henrique"
+      ]
+    },
+    {
+      "id": "trafico-atlantico",
+      "title": {
+        "pt": "Formam-se circuitos de escravização",
+        "en": "Atlantic trafficking networks take shape"
+      },
+      "body": {
+        "pt": "A captura e venda de africanos por portugueses tornou-se parte da expansão atlântica do século XV. Redes de comércio e violência ligaram costas africanas, ilhas atlânticas e mercados europeus. A data situa um processo com registos desiguais.",
+        "en": "The capture and sale of Africans by Portuguese actors became part of fifteenth-century Atlantic expansion. Networks of trade and violence linked African shores, Atlantic islands and European markets. The date locates an unevenly recorded process."
+      },
+      "sources": [
+        "voyages"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1450
+      },
+      "category": "escravatura",
+      "end": {
+        "year": 1500
+      },
+      "approximate": true,
+      "entities": [
+        "henrique"
+      ]
+    },
+    {
+      "id": "elmina-1482",
+      "title": {
+        "pt": "A fortaleza de Elmina",
+        "en": "Elmina Castle"
+      },
+      "body": {
+        "pt": "Portugal estabeleceu uma fortaleza comercial na actual costa do Gana. O ouro foi central na fundação. O sítio, ligado a redes africanas preexistentes, viria também a integrar o tráfico atlântico de pessoas escravizadas.",
+        "en": "Portugal established a trading fort on the coast of present-day Ghana. Gold was central to its founding. Linked to established African networks, the site later became part of transatlantic trafficking in enslaved people."
+      },
+      "sources": [
+        "ghana",
+        "cambridge",
+        "voyages"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1482
+      },
+      "category": "comercio",
+      "places": [
+        "elmina"
+      ]
+    },
+    {
+      "id": "cabo-1488",
+      "title": {
+        "pt": "Dias contorna o sul de África",
+        "en": "Dias rounds southern Africa"
+      },
+      "body": {
+        "pt": "A expedição de Bartolomeu Dias demonstrou que era possível passar do Atlântico para as águas a leste de África. O percurso deu informação prática para outras expedições, sem eliminar os riscos de ventos, correntes e abastecimento.",
+        "en": "Dias’s expedition demonstrated that a passage was possible from the Atlantic to waters east of Africa. It provided practical knowledge without removing the risks of winds, currents and supplies."
+      },
+      "sources": [
+        "dias",
+        "marinha"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1488
+      },
+      "category": "viagens",
+      "places": [
+        "cabo"
+      ],
+      "entities": [
+        "bartolomeu"
+      ],
+      "resources": [
+        "padrao"
+      ]
+    },
+    {
+      "id": "calecute-1498",
+      "title": {
+        "pt": "A armada chega a Calecute",
+        "en": "The fleet reaches Calicut"
+      },
+      "body": {
+        "pt": "A armada que saíra de Lisboa em 1497 alcançou Calecute pelo cabo da Boa Esperança. Para a travessia a partir da costa oriental africana, recorreu ao conhecimento náutico disponível em Malindi. O acesso ao comércio exigia negociar com poderes locais.",
+        "en": "The fleet that left Lisbon in 1497 reached Calicut via the Cape. It drew on navigational expertise at Malindi for the crossing from eastern Africa. Access to trade required negotiations with local powers."
+      },
+      "sources": [
+        "gama",
+        "marinha"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1498,
+        "month": 5
+      },
+      "category": "viagens",
+      "places": [
+        "lisboa",
+        "cabo",
+        "malindi",
+        "calecute"
+      ],
+      "entities": [
+        "vasco"
+      ]
+    },
+    {
+      "id": "bahia-1500",
+      "title": {
+        "pt": "A expedição de Cabral na Bahia",
+        "en": "Cabral’s expedition off Bahia"
+      },
+      "body": {
+        "pt": "A frota chegou à costa habitada da Bahia. A carta de Pêro Vaz de Caminha regista observações e trocas, vistas do lado português. As perspectivas das comunidades indígenas exigem outros testemunhos.",
+        "en": "The fleet reached the inhabited coast of Bahia. Pêro Vaz de Caminha’s letter records observations and exchanges from a Portuguese viewpoint. Indigenous perspectives require other evidence."
+      },
+      "sources": [
+        "loc"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1500,
+        "month": 4,
+        "day": 22
+      },
+      "category": "viagens",
+      "places": [
+        "porto-seguro"
+      ],
+      "entities": [
+        "cabral"
+      ]
+    },
+    {
+      "id": "cantino-1502",
+      "title": {
+        "pt": "Conhecimento costeiro no planisfério",
+        "en": "Coastal knowledge in the planisphere"
+      },
+      "body": {
+        "pt": "O mapa reúne referências de proveniências diferentes. Compare a atenção dada à costa africana com os espaços ainda não descritos e observe como a cartografia circulou entre cortes europeias.",
+        "en": "The map collates information from different origins. Compare the detail of Africa’s coastline with places still undescribed, and consider how maps circulated among European courts."
+      },
+      "sources": [
+        "cantino-source"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1502
+      },
+      "category": "cartografia",
+      "resources": [
+        "cantino"
+      ]
+    },
+    {
+      "id": "goa-1510",
+      "title": {
+        "pt": "Ocupação portuguesa de Goa",
+        "en": "Portuguese occupation of Goa"
+      },
+      "body": {
+        "pt": "A conquista criou uma base na costa ocidental da Índia. Goa tornou-se uma sede de administração do Estado da Índia. A paisagem religiosa cristã desenvolveu-se numa sociedade com tradições anteriores e persistentes.",
+        "en": "The conquest created a base on India’s west coast. Goa became an administrative centre of the Estado da Índia. A Christian religious landscape developed within a society with older, enduring traditions."
+      },
+      "sources": [
+        "goa"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1510
+      },
+      "category": "conquista",
+      "places": [
+        "goa"
+      ]
+    },
+    {
+      "id": "malaca-1511",
+      "title": {
+        "pt": "A tomada de Malaca",
+        "en": "The seizure of Melaka"
+      },
+      "body": {
+        "pt": "A ocupação incidiu num porto que o sultanato malaio já tornara central no estreito. As redes comerciais asiáticas e a pluralidade de comunidades continuaram a marcar a cidade durante as ocupações europeias.",
+        "en": "The Portuguese seized a port that the Malay sultanate had already made central to the strait. Asian trading networks and diverse communities continued to shape the city during European occupations."
+      },
+      "sources": [
+        "melaka",
+        "melaka-dossier"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1511
+      },
+      "category": "conquista",
+      "places": [
+        "melaka"
+      ],
+      "entities": [
+        "sultanato"
+      ]
+    },
+    {
+      "id": "marfins-benim",
+      "title": {
+        "pt": "Artífices Edo representam portugueses",
+        "en": "Edo artists depict the Portuguese"
+      },
+      "body": {
+        "pt": "O saleiro do Metropolitan Museum, datado de cerca de 1525–1600, incorpora figuras portuguesas numa linguagem visual Edo. O início aproximado da datação situa a peça no friso.",
+        "en": "The Metropolitan Museum saltcellar, dated about 1525–1600, integrates Portuguese figures into an Edo visual language. The approximate earliest dating positions it on the timeline."
+      },
+      "sources": [
+        "met",
+        "cambridge"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1525
+      },
+      "category": "comercio",
+      "approximate": true,
+      "places": [
+        "benim"
+      ],
+      "entities": [
+        "edo"
+      ],
+      "resources": [
+        "saleiro"
+      ]
+    },
+    {
+      "id": "forte-jesus",
+      "title": {
+        "pt": "Construção do Forte Jesus",
+        "en": "Construction of Fort Jesus"
+      },
+      "body": {
+        "pt": "Os portugueses ergueram o Forte Jesus em Mombaça entre 1593 e 1596 para proteger o acesso ao porto. Disputas posteriores ilustram o valor estratégico do lugar e os limites do controlo garantido por uma fortificação.",
+        "en": "The Portuguese built Fort Jesus in Mombasa between 1593 and 1596 to protect the port. Later contests show its strategic value and the limits of control delivered by a fortification."
+      },
+      "sources": [
+        "mombasa"
+      ],
+      "certainty": "documented",
+      "start": {
+        "year": 1593
+      },
+      "category": "conquista",
+      "end": {
+        "year": 1596
+      },
+      "places": [
+        "mombaca"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "ceuta",
+      "title": {
+        "pt": "Lisboa a Ceuta",
+        "en": "Lisbon to Ceuta"
+      },
+      "event": "ceuta-1415",
+      "body": {
+        "pt": "Passagem da costa atlântica ibérica para o estreito de Gibraltar.",
+        "en": "From the Iberian Atlantic coast to the Strait of Gibraltar."
+      },
+      "sources": [
+        "marinha"
+      ],
+      "points": [
+        "lisboa",
+        "ceuta"
+      ]
+    },
+    {
+      "id": "rota-cabo",
+      "title": {
+        "pt": "A rota do Cabo até Calecute",
+        "en": "Cape route to Calicut"
+      },
+      "event": "calecute-1498",
+      "body": {
+        "pt": "Pontos seleccionados da viagem de 1497–1498. A travessia do Atlântico, a passagem do Cabo e a etapa do Índico apresentavam problemas de navegação diferentes.",
+        "en": "Selected waypoints of the 1497–1498 voyage. Crossing the Atlantic, rounding the Cape and sailing the Indian Ocean presented different navigational problems."
+      },
+      "sources": [
+        "gama",
+        "marinha"
+      ],
+      "points": [
+        "lisboa",
+        "cabo",
+        "malindi",
+        "calecute"
+      ]
+    },
+    {
+      "id": "via-bahia",
+      "title": {
+        "pt": "A escala atlântica de 1500",
+        "en": "The Atlantic landfall of 1500"
+      },
+      "event": "bahia-1500",
+      "body": {
+        "pt": "Ligação entre a partida e a chegada à Bahia dentro de uma expedição que prosseguiu para a Índia.",
+        "en": "From departure to landfall in Bahia, within an expedition that continued to India."
+      },
+      "sources": [
+        "loc"
+      ],
+      "points": [
+        "lisboa",
+        "porto-seguro"
+      ]
+    }
+  ],
+  "context": [
+    {
+      "id": "motivos",
+      "title": {
+        "pt": "Guerra, comércio e navegação",
+        "en": "War, trade and navigation"
+      },
+      "body": {
+        "pt": "Os objectivos da Coroa e dos mercadores variaram. Praças fortificadas, bens transaccionáveis e informação náutica tiveram pesos diferentes em Ceuta, Elmina e Goa.",
+        "en": "The Crown and merchants pursued different goals. Fortified strongholds, trade goods and navigational information mattered differently in Ceuta, Elmina and Goa."
+      },
+      "sources": [
+        "marinha",
+        "ghana",
+        "goa"
+      ],
+      "certainty": "interpretation"
+    },
+    {
+      "id": "fontes-e-vozes",
+      "title": {
+        "pt": "Ler os testemunhos em conjunto",
+        "en": "Reading evidence together"
+      },
+      "body": {
+        "pt": "A carta de Caminha e o planisfério registam olhares europeus. O marfim Edo dá acesso a outra tradição de representação. Cada testemunho foi produzido para fins diferentes.",
+        "en": "Caminha’s letter and the planisphere record European views. The Edo ivory opens another tradition of representation. Each source was made for different purposes."
+      },
+      "sources": [
+        "cantino-source",
+        "loc",
+        "met"
+      ],
+      "certainty": "interpretation"
+    },
+    {
+      "id": "costas",
+      "title": {
+        "pt": "Portos, coerção e limites do poder",
+        "en": "Ports, coercion and limits of power"
+      },
+      "body": {
+        "pt": "Convém distinguir comércio, conquista e administração efectiva. As deslocações forçadas do tráfico escravista ligaram costas e mercados com consequências que excedem o recorte da narrativa.",
+        "en": "Distinguish trade, conquest and effective administration. Forced displacement under slave trafficking linked shores and markets, with consequences beyond the scope of the story."
+      },
+      "sources": [
+        "ghana",
+        "voyages",
+        "melaka",
+        "mombasa"
+      ],
+      "certainty": "interpretation"
+    }
+  ],
+  "eventLinks": [
+    {
+      "id": "cabo-e-gama",
+      "from": "cabo-1488",
+      "to": "calecute-1498",
+      "body": {
+        "pt": "A passagem comprovada e a experiência na costa africana facilitaram o planeamento. O sucesso também dependeu do conhecimento náutico do Índico.",
+        "en": "The demonstrated passage and experience along Africa’s coast aided planning. Success also depended on navigational knowledge in the Indian Ocean."
+      },
+      "sources": [
+        "dias",
+        "gama"
+      ],
+      "certainty": "interpretation",
+      "kind": "cause"
+    }
+  ],
+  "entityLinks": [
+    {
+      "id": "d-joao-henrique",
+      "from": "joao-i",
+      "to": "henrique",
+      "body": {
+        "pt": "Pai e filho participaram na conquista de Ceuta.",
+        "en": "Father and son took part in the conquest of Ceuta."
+      },
+      "sources": [
+        "marinha"
+      ],
+      "certainty": "documented"
+    }
+  ],
+  "tour": [
+    {
+      "id": "estreito",
+      "title": {
+        "pt": "Começar no estreito",
+        "en": "Start at the strait"
+      },
+      "event": "ceuta-1415",
+      "body": {
+        "pt": "Localize o estreito de Gibraltar. Um objectivo militar pôde orientar uma grande operação marítima.",
+        "en": "Locate the Strait of Gibraltar. A military objective could shape a major maritime operation."
+      },
+      "sources": [
+        "marinha"
+      ]
+    },
+    {
+      "id": "rede",
+      "title": {
+        "pt": "Comércio e violência",
+        "en": "Trade and violence"
+      },
+      "event": "elmina-1482",
+      "body": {
+        "pt": "Distinga o acesso ao ouro e a incorporação posterior no tráfico de pessoas escravizadas.",
+        "en": "Distinguish the pursuit of gold from later involvement in trafficking in enslaved people."
+      },
+      "sources": [
+        "ghana",
+        "voyages"
+      ]
+    },
+    {
+      "id": "cabo",
+      "title": {
+        "pt": "Navegar em águas conhecidas por outros",
+        "en": "Sailing waters others knew"
+      },
+      "event": "calecute-1498",
+      "body": {
+        "pt": "Siga Lisboa, Cabo, Malindi e Calecute. Compare a experiência atlântica com o conhecimento disponível no Índico.",
+        "en": "Follow Lisbon, the Cape, Malindi and Calicut. Compare Atlantic experience with knowledge available in the Indian Ocean."
+      },
+      "sources": [
+        "gama",
+        "marinha"
+      ]
+    },
+    {
+      "id": "objectos",
+      "title": {
+        "pt": "Observar quem representou quem",
+        "en": "Consider who depicted whom"
+      },
+      "event": "marfins-benim",
+      "body": {
+        "pt": "Compare o mapa português e o saleiro Edo. Faça perguntas sobre autoria e destinatários.",
+        "en": "Compare the Portuguese map and the Edo saltcellar. Ask who made each and for whom."
+      },
+      "sources": [
+        "cantino-source",
+        "met"
+      ]
+    },
+    {
+      "id": "controlo",
+      "title": {
+        "pt": "Do percurso à fortificação",
+        "en": "From passage to fortification"
+      },
+      "event": "forte-jesus",
+      "body": {
+        "pt": "Em Mombaça observe o esforço de controlar um porto e as disputas posteriores pelo lugar.",
+        "en": "In Mombasa consider the attempt to control a port and the later struggles over the site."
+      },
+      "sources": [
+        "mombasa"
+      ]
+    }
+  ]
+}
