@@ -1,0 +1,16 @@
+# Fontes e licenças
+
+Os pacotes indicam em cada acontecimento, passagem, entidade, indicador e relação os identificadores das referências utilizadas. Os títulos das fontes mantêm a língua da publicação. A aplicação apresenta o autor, a proveniência, a licença e a ligação ao registo de cada recurso.
+
+| Narrativa | Referências principais |
+|---|---|
+| Expansão marítima | [Marinha Portuguesa](https://www.marinha.pt/en/a-marinha/historia/servir-portugal/Pages/default.aspx), [Ghana Museums and Monuments Board](https://gmmb.gov.gh/st-georges-castle-elmina-castle-elmina-1482/), [SlaveVoyages](https://www.slavevoyages.org/voyage/essays), [UNESCO, Fort Jesus](https://whc.unesco.org/en/list/1295/) e [Metropolitan Museum](https://www.metmuseum.org/art/collection/search/309900) |
+| Revolução Industrial | [British Library](https://www.britishlibrary.cn/en/articles/the-industrial-revolution/), [Science Museum](https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser/), [Derwent Valley Mills](https://whc.unesco.org/en/list/1030/), [The National Archives](https://cdn.nationalarchives.gov.uk/documents/education/factory-actdoc.pdf) e [Great Britain Historical GIS](https://www.visionofbritain.org.uk/unit/10033007/cube/TOT_POP) |
+| Corrida espacial | [NASA History Office](https://www.nasa.gov/history/dawn-of-the-space-age/), [ESA](https://www.esa.int/esapub/br/br230/br230.pdf#page=73), [Jet Propulsion Laboratory](https://www.jpl.nasa.gov/missions/explorer-1/), [Apollo 11](https://www.nasa.gov/missions/apollo/apollo-11-mission-overview/) e [Apollo–Soyuz](https://www.nasa.gov/missions/apollo-soyuz/the-apollo-soyuz-mission/) |
+
+- O [planisfério de Cantino](https://commons.wikimedia.org/wiki/File:Cantino_planisphere_1502.jpg), a [vista de William Wylde](https://commons.wikimedia.org/wiki/File:Manchester_from_Kersal_Moor_William_Wylde_(1857).jpg) e a [gravura de Edward Goodall](https://commons.wikimedia.org/wiki/File:CottonopolisCropped.jpg) estão identificados como domínio público. O cabeçalho e a imagem de partilha utilizam a reprodução do planisfério.
+- A reprodução do [saleiro com figuras portuguesas, 1972.63a, b](https://www.metmuseum.org/art/collection/search/309900) provém do programa [Met Open Access, CC0](https://www.metmuseum.org/about-the-met/policies-and-documents/open-access).
+- As fotografias Apollo [AS08-14-2383](https://commons.wikimedia.org/wiki/File:AS08-14-2383.jpg) e [AS11-40-5903](https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?frame=5903&mission=AS11&roll=40) são material NASA. Aplicam-se as [condições de utilização de imagens NASA](https://www.nasa.gov/nasa-brand-center/images-and-media/).
+- A base local de terras é derivada de [Natural Earth 1:110m](https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/), de domínio público. A aplicação usa os contornos exteriores arredondados a duas casas decimais. Contornos históricos, quando fornecidos, são identificados separadamente.
+- A fonte [Instrument Serif](https://github.com/google/fonts/tree/main/ofl/instrumentserif) é distribuída sob [SIL Open Font License 1.1](../web/art/OFL-Instrument-Serif.txt).
+- O logótipo, o favicon e a composição da imagem de partilha foram desenhados para o Historia. As capas são reproduções de fontes históricas identificadas. O motor não depende de imagens geradas por IA.
