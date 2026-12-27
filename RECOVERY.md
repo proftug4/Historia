@@ -1,5 +1,7 @@
-# Salvaguarda do Historia
+# Recuperação da edição 1.0
 
-Ramo de recuperação após a indisponibilidade do checkout original. Este ramo ainda não constitui uma edição publicável.
+O executor original ficou indisponível antes do primeiro commit. Esta recuperação aproveitou o motor, o modelo, o HTML, os estilos, os conteúdos históricos, o desenho do editor, os testes e as referências conservados na sessão. Foram reconstituídos a partir desses elementos o catálogo, a cache, os formulários, a arquitectura do pipeline e o conjunto de testes. Os IDs das três histórias e dos seus acontecimentos foram preservados.
 
-O primeiro commit recupera o HTML, a folha de estilos, as utilidades DOM, o modelo de validação, o motor das narrativas e os rascunhos do formato e das fontes. O resto da aplicação, as narrativas e os binários históricos são tratados nos commits seguintes. Nenhum ficheiro deste ramo foi transferido para `main`.
+As reproduções fotográficas, a fonte, a cartografia e a imagem de partilha foram recuperadas dos mesmos repositórios públicos ou recriadas com a receita em `recovery/materialize.py`. Os binários originais do volume deixaram de estar acessíveis. Os derivados reconstruídos podem variar em compressão e enquadramento. Nenhuma quarta narrativa faz parte do catálogo; a extensão em teste usa uma pasta temporária.
+
+Os ficheiros em `recovery/data/` documentam a reconstrução e não são lidos pelo motor nem pelo pipeline de publicação. A fonte canónica de publicação depois da recuperação é `content/`.

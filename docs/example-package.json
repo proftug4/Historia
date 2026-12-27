@@ -1,0 +1,107 @@
+{
+  "narrative": {
+    "version": 1,
+    "id": "exemplo-sintetico",
+    "title": {
+      "pt": "Exemplo sintético",
+      "en": "Synthetic example"
+    },
+    "summary": {
+      "pt": "Modelo mínimo para substituir.",
+      "en": "Minimal template to replace."
+    },
+    "scope": {
+      "pt": "1900–1901, datas fictícias de exemplo.",
+      "en": "1900–1901, fictitious example dates."
+    },
+    "cover": "capa",
+    "regions": [
+      {
+        "pt": "Europa",
+        "en": "Europe"
+      }
+    ],
+    "themes": [
+      {
+        "pt": "Exemplo",
+        "en": "Example"
+      }
+    ],
+    "periods": [
+      {
+        "id": "periodo",
+        "title": {
+          "pt": "Período de exemplo",
+          "en": "Example period"
+        },
+        "start": 1900,
+        "end": 1901
+      }
+    ],
+    "categories": [
+      {
+        "id": "categoria",
+        "title": {
+          "pt": "Categoria",
+          "en": "Category"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "id": "fonte",
+        "title": "Placeholder to replace",
+        "publisher": "Example",
+        "url": "https://example.com/"
+      }
+    ],
+    "resources": [
+      {
+        "id": "capa",
+        "title": {
+          "pt": "Imagem de exemplo",
+          "en": "Example image"
+        },
+        "description": {
+          "pt": "Píxel sintético. Substitua antes de publicar.",
+          "en": "Synthetic pixel. Replace before publishing."
+        },
+        "kind": "diagram",
+        "file": "capa.png",
+        "creator": "Historia",
+        "credit": "Placeholder",
+        "license": "CC0 1.0",
+        "sources": [
+          "fonte"
+        ]
+      }
+    ],
+    "events": [
+      {
+        "id": "acontecimento",
+        "title": {
+          "pt": "Acontecimento de exemplo",
+          "en": "Example event"
+        },
+        "body": {
+          "pt": "Indique aqui o que aconteceu e associe fontes.",
+          "en": "Describe what happened and attach sources."
+        },
+        "start": {
+          "year": 1900
+        },
+        "category": "categoria",
+        "certainty": "hypothesis",
+        "sources": [
+          "fonte"
+        ]
+      }
+    ]
+  },
+  "files": [
+    {
+      "name": "capa.png",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+/b1sAAAAASUVORK5CYII="
+    }
+  ]
+}

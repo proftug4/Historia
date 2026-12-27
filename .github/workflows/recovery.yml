@@ -3,44 +3,24 @@ on:
   push:
     branches: ['recuperacao/historia-v1']
   workflow_dispatch:
-concurrency:
-  group: historia-asset-recovery
-  cancel-in-progress: false
 permissions:
   contents: read
 jobs:
-  recover-and-verify:
+  verify:
     if: github.ref == 'refs/heads/recuperacao/historia-v1'
-    permissions:
-      contents: write
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      - name: Restore original-source media and portable packages
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y imagemagick
-          python3 recovery/materialize.py
-      - run: npm install --no-audit --no-fund
+          cache: npm
+      - run: npm ci
       - run: npm run validate
-      - run: npm run build
-      - name: Save materialised files to the recovery branch
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- content web/art package-lock.json
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Salvaguardar os pacotes históricos e recursos reconstruídos"
-          git push origin HEAD:refs/heads/recuperacao/historia-v1
       - run: npm test
       - run: npx playwright install --with-deps chromium
       - run: npm run test:browser
-      - uses: actions/upload-artifact@v4
-        with:
-          name: historia-recovered-files
-          path: |
-            content
-            web/art
+      - run: npm run build
+      - name: Inspect Pages configuration
+        run: |
+          curl -sS -o /dev/null -w 'Pages API HTTP %{http_code}\n' https://api.github.com/repos/proftug4/Historia/pages
