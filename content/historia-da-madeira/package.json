@@ -284,7 +284,7 @@
       },
       {
         "id": "agua-de-pena",
-        "title": "A Emigração de Água de Pena e a sua Antroponímia",
+        "title": "A Emigração de Água de Pena e a sua Antroponímia nos Livros de Passaportes do Governo Civil do Funchal de 1955 a 1970",
         "publisher": "Arquivo Histórico da Madeira · Arquivo e Biblioteca da Madeira",
         "url": "https://ahm-abm.madeira.gov.pt/index.php/ahm/article/view/19",
         "note": {
@@ -370,6 +370,46 @@
         "note": {
           "pt": "Descrição das Selvagens e da criação da reserva em 1971.",
           "en": "Description of the Selvagens and the creation of their reserve in 1971."
+        }
+      },
+      {
+        "id": "cidade-funchal",
+        "title": "Dia da Cidade do Funchal",
+        "publisher": "Direcção Regional da Cultura da Madeira",
+        "url": "https://cultura.madeira.gov.pt/index.php/olhares-sobre-o-passado/dia-da-cidade-do-funchal",
+        "note": {
+          "pt": "Identifica a carta régia que elevou o Funchal a cidade em 1508.",
+          "en": "Identifies the royal charter elevating Funchal to city status in 1508."
+        }
+      },
+      {
+        "id": "colonia-extincao",
+        "title": "Acórdão n.º 47/1990",
+        "publisher": "Tribunal Constitucional",
+        "url": "https://www.tribunalconstitucional.pt/tc/acordaos/19900047.html",
+        "note": {
+          "pt": "Cita a legislação de extinção da colonia e discute a remição, ou aquisição do direito sobre o solo, pelo colono.",
+          "en": "Quotes the laws ending colonia tenancy and discusses tenants’ acquisition of rights to their land."
+        }
+      },
+      {
+        "id": "cee-adesao",
+        "title": "History of the European Union – 1980-89",
+        "publisher": "União Europeia",
+        "url": "https://european-union.europa.eu/principles-countries-history/history-eu/1980-89_en",
+        "note": {
+          "pt": "Cronologia oficial da adesão de Portugal e Espanha às Comunidades Europeias.",
+          "en": "Official chronology of Portugal and Spain joining the European Communities."
+        }
+      },
+      {
+        "id": "ce-ultraperiferia",
+        "title": "Outermost regions",
+        "publisher": "Comissão Europeia · Política Regional",
+        "url": "https://ec.europa.eu/regional_policy/policy/what/glossary/outermost-regions_en",
+        "note": {
+          "pt": "Identifica a Madeira entre as regiões ultraperiféricas e explica os condicionamentos que fundamentam medidas específicas.",
+          "en": "Identifies Madeira as an outermost region and explains the conditions behind specific measures for those regions."
         }
       }
     ],
@@ -574,6 +614,32 @@
         "places": [
           "funchal",
           "machico"
+        ]
+      },
+      {
+        "id": "funchal-cidade",
+        "start": {
+          "year": 1508,
+          "month": 8,
+          "day": 21
+        },
+        "category": "politica",
+        "sources": [
+          "cidade-funchal",
+          "eve-madeira",
+          "masf-flamenga"
+        ],
+        "title": {
+          "pt": "O Funchal é elevado a cidade",
+          "en": "Funchal is granted city status"
+        },
+        "body": {
+          "pt": "D. Manuel I elevou a vila do Funchal a cidade por carta régia. O crescimento do porto e as redes açucareiras ajudam a situar esta mudança de estatuto. As encomendas de arte das décadas seguintes dão outra medida da importância adquirida pelo Funchal.",
+          "en": "King Manuel I granted Funchal city status by royal charter. The growth of the port and its sugar trade networks provide the setting for this change in status. The art commissioned in the following decades offers another measure of Funchal’s growing importance."
+        },
+        "certainty": "documented",
+        "places": [
+          "funchal"
         ]
       },
       {
@@ -998,6 +1064,50 @@
         "entities": [
           "assembleia-regional"
         ]
+      },
+      {
+        "id": "extincao-da-colonia",
+        "start": {
+          "year": 1977,
+          "month": 10,
+          "day": 18
+        },
+        "category": "sociedade",
+        "sources": [
+          "colonia-extincao",
+          "migracao-pos-guerra"
+        ],
+        "title": {
+          "pt": "Um decreto regional extingue os contratos de colonia",
+          "en": "A regional decree ends colonia tenancies"
+        },
+        "body": {
+          "pt": "Depois da previsão constitucional de 1976, o Decreto Regional n.º 13/77/M extinguiu os contratos de colonia. Previu mecanismos pelos quais os colonos podiam adquirir o solo onde tinham realizado benfeitorias. As regras de indemnização e de aquisição suscitaram litígios que chegaram ao Tribunal Constitucional.",
+          "en": "Following the 1976 constitutional provision, Regional Decree No. 13/77/M ended colonia tenancies. It provided mechanisms for tenants to acquire the land they had improved. Rules on compensation and acquisition led to disputes that reached the Constitutional Court."
+        },
+        "certainty": "documented"
+      },
+      {
+        "id": "adesao-comunidades-europeias",
+        "start": {
+          "year": 1986,
+          "month": 1,
+          "day": 1
+        },
+        "category": "economia",
+        "sources": [
+          "cee-adesao",
+          "ce-ultraperiferia"
+        ],
+        "title": {
+          "pt": "A Madeira integra as Comunidades Europeias com Portugal",
+          "en": "Madeira joins the European Communities with Portugal"
+        },
+        "body": {
+          "pt": "A adesão portuguesa de 1986 incluiu a Madeira. A política europeia passou a reconhecer condições específicas das regiões ultraperiféricas, entre elas a insularidade e a distância dos grandes mercados. Este enquadramento acrescentou uma escala europeia às políticas de desenvolvimento regional.",
+          "en": "Portugal’s 1986 accession included Madeira. European policy came to recognise the particular conditions of outermost regions, including insularity and distance from major markets. This brought a European dimension to regional development policy."
+        },
+        "certainty": "documented"
       },
       {
         "id": "laurissilva-unesco",
@@ -1555,6 +1665,21 @@
         "sources": [
           "emigracao-havai",
           "agua-de-pena"
+        ]
+      },
+      {
+        "id": "autonomia-e-colonia",
+        "from": "autonomia-1976",
+        "to": "extincao-da-colonia",
+        "kind": "consequence",
+        "body": {
+          "pt": "O decreto regional aplicou a previsão constitucional de extinção dos regimes de colonia.",
+          "en": "The regional decree implemented the constitutional provision ending colonia tenancies."
+        },
+        "certainty": "documented",
+        "sources": [
+          "colonia-extincao",
+          "parlamento-1976"
         ]
       }
     ],
