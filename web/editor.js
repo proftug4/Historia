@@ -214,7 +214,7 @@ export function mountEditor(root,{lang,session}={}) {
     }});
     files.replaceChildren(el('h2',{},t('Ficheiros do pacote','Package files')),
       el('label',{class:'field'},t('Acrescentar imagem ou PDF (até 8 MiB)','Add image or PDF (up to 8 MiB)'),upload),
-      ...(data.files.length?[el('ul',{},data.files.map(file=>el('li',{class:'row'},file.name,
+      ...(data.files.length?[el('ul',{},data.files.map(file=>el('li',{class:'row','data-file':file.name},el('span',{},file.name),
         act('Remover ficheiro','Remove file',()=>{data.files=data.files.filter(item=>item!==file);touch();drawFiles();}))))]:[]));
   }
   function draw() {

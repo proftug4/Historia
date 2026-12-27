@@ -153,7 +153,8 @@ try {
   await fill('narrative.sources[0].publisher','Historia');await fill('narrative.sources[0].url','https://example.com');
   const pic=await readFile('web/art/hero.webp');
   await page.locator('input[type=file][accept*=".webp"]').setInputFiles({name:'teste.webp',mimeType:'image/webp',buffer:pic});
-  await page.getByText('teste.webp',{exact:true}).first().waitFor();
+  await waitText(page,'.notice','Ficheiro acrescentado');
+  await page.locator('[data-file="teste.webp"]').waitFor();
   const resources=await open('Recursos');await add(resources,'Recursos');
   await fill('narrative.resources[0].id','capa');await two('narrative.resources[0].title','A capa','Cover');
   await two('narrative.resources[0].description','Imagem de teste','Test image');
@@ -243,6 +244,9 @@ try {
   ok('update, archived offline story, draft preservation and independent synthetic story');
   assert.deepEqual(consoleIssues,[]);
   ok('no relevant console errors or uncaught exceptions');
+}catch(error){
+  if(consoleIssues.length)console.error('Browser console:',consoleIssues);
+  throw error;
 }finally{
   await browser?.close();
   app.close();

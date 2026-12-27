@@ -22,5 +22,6 @@ jobs:
       - run: npm run test:browser
       - run: npm run build
       - name: Inspect Pages configuration
+        if: always()
         run: |
           curl -sS -o /dev/null -w 'Pages API HTTP %{http_code}\n' https://api.github.com/repos/proftug4/Historia/pages

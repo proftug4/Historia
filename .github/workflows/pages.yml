@@ -1,0 +1,88 @@
+name: Validate and publish Historia
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency:
+  group: historia-${{ github.event_name == 'pull_request' && github.ref || 'pages' }}
+  cancel-in-progress: false
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: npm run validate
+        env:
+          HISTORIA_BASELINE: ${{ github.event.pull_request.base.sha || github.event.before }}
+      - run: npm test
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
+      - run: npm run build
+      - if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: verify
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
+      - id: deploy
+        uses: actions/deploy-pages@v4
+      - name: Confirm public commit and narrative URLs
+        env:
+          HISTORIA_PUBLISHED_URL: ${{ steps.deploy.outputs.page_url }}
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {setTimeout} from 'node:timers/promises';
+          const base = new URL(process.env.HISTORIA_PUBLISHED_URL);
+          const sha = process.env.GITHUB_SHA;
+          async function get(path) {
+            const url = new URL(path, base);
+            const response = await fetch(url, {cache:'no-store'});
+            assert.equal(response.status, 200, url.href);
+            return response;
+          }
+          let confirmed = false;
+          for(let i=0;i<12;i++) {
+            try {
+              const version = await (await get('version.json?commit='+sha)).json();
+              assert.equal(version.commit, sha);
+              confirmed = true;
+              break;
+            } catch(error) {
+              console.log('Waiting for public version:', error.message);
+              await setTimeout(5000);
+            }
+          }
+          assert.ok(confirmed,'The public site did not serve the expected commit');
+          const catalogue = await (await get('catalog.json?commit='+sha)).json();
+          for(const item of catalogue.stories) {
+            const story = await (await get(item.manifest)).json();
+            assert.equal(story.id,item.id);
+            const deep = '?'+new URLSearchParams({n:item.id,e:story.events[0].id});
+            assert.match(await (await get(deep)).text(),/<main id="main"/);
+            assert.ok((await get(item.cover)).headers.get('content-type').startsWith('image/'));
+          }
+          console.log('Public commit',sha,'validated for',catalogue.stories.length,'stories');
+          JS

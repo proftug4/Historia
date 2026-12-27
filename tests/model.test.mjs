@@ -74,3 +74,8 @@ test('import rejects non-HTTPS sources, unknown fields, unsafe paths and false m
   assert.match(validatePackage(injected).join('\n'),/unknown: __proto__/);
   assert.equal({}.injected,undefined);
 });
+
+test('published authoring example is a complete importable package',async()=>{
+  const example=new Blob([await readFile('docs/example-package.json')]);
+  assert.equal((await readPackage(example)).narrative.id,'exemplo-sintetico');
+});
