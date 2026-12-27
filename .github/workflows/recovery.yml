@@ -1,0 +1,25 @@
+name: Historia recovery validation
+on:
+  push:
+    branches: ['recuperacao/historia-v1']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  recover-and-verify:
+    if: github.ref == 'refs/heads/recuperacao/historia-v1'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: python3 recovery/materialize.py
+      - run: npm run validate
+      - run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: historia-recovered-files
+          path: |
+            content
+            web/art
