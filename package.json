@@ -1,0 +1,15 @@
+{
+  "name": "historia-exploratorium",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "validate": "node scripts/build.mjs --validate",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs",
+    "test": "node tests/model.test.mjs",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "devDependencies": {"playwright":"1.58.2"}
+}
