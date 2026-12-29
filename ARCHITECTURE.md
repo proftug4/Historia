@@ -31,7 +31,11 @@ O navegador verifica o script no registo. A aplicação também verifica no regr
 
 Na [execução 52472809504](https://github.com/proftug4/Historia/actions/runs/52472809504), o teste chegou ao limite de 30 s à espera dos cartões. A [execução 52473245752](https://github.com/proftug4/Historia/actions/runs/52473245752) passou no mesmo commit. A versão original também falhou localmente nessa linha. Uma reprodução com duas abas mostrou três cartões e dois núcleos, com o candidato de seis histórias em estado `installed`. Não há telemetria que permita atribuir retrospectivamente o episódio da quarta história a esta causa ou excluir atrasos de distribuição.
 
+No Playwright 1.58.2, `waitForFunction(async()=>false)` terminou devolvendo false. A implementação avalia a promessa como verdadeira antes de resolver o valor. Na prova pública, o observador encontrou o candidato ainda em instalação apesar da suposta espera. Obtenha primeiro o registo com `evaluateHandle` e use predicados síncronos sobre esse objecto. Não substitua a espera por pausas fixas.
+
 `waiting` indica instalação concluída. Reabrir o sítio antes da activação pode prolongar a vida do controlador anterior. Por isso o teste acompanha o mesmo candidato até `activated` numa página da mesma origem fora de `/Historia/`, fecha o observador e só então valida a navegação, a geração e o catálogo. Preserve também a prova de reconexão automática sem intervenção no worker após o corte.
+
+Na primeira série local, 20 transições passaram. Depois de corrigir também o predicado assíncrono, a série seguinte parou na ronda 14 com ERR_FAILED em 0123456789ac/assets/aldrin.webp. A verificação online introduzida no teste desligava a rede assim que aparecia o título, antes de terminar o carregamento diferido. A prova final descodifica as imagens e verifica a revisão nos três estados consecutivos (offline, online, offline). O corte deliberado durante a instalação é independente e continua em tests/automatic.mjs.
 
 Execute `HISTORIA_UPDATE_ROUNDS=20 npm run test:browser` para repetir a transição. A primeira ronda usa o perfil da prova do editor. As restantes usam contextos novos com uma cópia do armazenamento do rascunho. O teste termina à primeira falha. Em Chromium Playwright 1.58.2, os 20 ciclos locais após a correcção passaram nos tempos seguintes, em ms, por ordem.
 
@@ -40,8 +44,25 @@ Execute `HISTORIA_UPDATE_ROUNDS=20 npm run test:browser` para repetir a transiç
 5016 4681 5026 5773 4966 4038 4760 4592 5365 4958
 ```
 
+Na série final com as duas verificações adicionais, os 20 ciclos consecutivos passaram com os seguintes tempos em ms.
+
+```
+4041 4420 4359 4223 4899 4506 4370 4665 4875 4812
+4421 4683 4158 4599 4318 5149 4801 4864 5256 4397
+```
+
 A amostra cobre este ambiente e não garante ausência de intermitência. A propagação no Pages, a suspensão de abas e as políticas de quota e remoção do navegador continuam a condicionar a disponibilidade.
 
 ## Reversão
 
-Crie um ramo a partir da main actual e reverta o merge da correcção com `git revert -m 1 <SHA-do-merge>`. Preserve alterações posteriores de conteúdos. Execute validação contra a main, testes Node, Chromium e build. Integre a reversão na main para publicar pelo fluxo Pages com novo SHA. Confirme version.json, as seis ligações directas, a transição a partir da versão afectada e uma narrativa offline. Evite apagar caches ou IndexedDB. Se voltar ao teste antigo, preserve a sincronização do observador do commit ca825d7 para não reintroduzir a corrida.
+Para reverter esta intervenção imediatamente após a publicação, crie um ramo a partir da main. O commit ca825d7 contém o código da aplicação de 9544857 e a prova de activação. Reaplique também a espera síncrona. Se existirem alterações posteriores nos mesmos ficheiros, reconcilie-as antes de integrar.
+
+```sh
+git switch -c reversao-cache
+git restore --source=ca825d7 -- scripts/build.mjs web/app.js web/engine.js web/index.html web/sw.js package.json tests/browser.mjs
+git show --format= --unified=0 1cc1e80 | git apply --unidiff-zero
+HISTORIA_BASELINE=origin/main npm run validate
+npm test && npm run test:browser && npm run build
+```
+
+Reveja o diff, ajuste a documentação e faça commit. A prova de reconexão em tests/automatic.mjs requer o mecanismo novo e volta a ser aplicável quando se repuser a funcionalidade. Integre a reversão na main para publicar pelo fluxo Pages com novo SHA. Confirme version.json, as seis ligações directas, a transição a partir da versão afectada e uma narrativa offline. Evite apagar caches ou IndexedDB.

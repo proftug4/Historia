@@ -252,8 +252,11 @@ async function testUpdate(context,page) {
   spaceUpdate.pack.narrative.summary.pt+=' Revisão de teste.';
   const edited=[...packs.filter(item=>item.pack.narrative.id!==space),spaceUpdate,{pack:synthetic,revision:'0123456789ab'}];
   await build({packages:edited,output,commit:'browser-update'});
-  await page.evaluate(async()=>{const reg=await navigator.serviceWorker.ready;await reg.update();});
-  await page.waitForFunction(async()=>Boolean((await navigator.serviceWorker.getRegistration())?.waiting));
+  const registration=await page.evaluateHandle(()=>navigator.serviceWorker.ready);
+  await registration.evaluate(reg=>reg.update());
+  // Playwright 1.58 polls the predicate's immediate result. A Promise is
+  // truthy even when its eventual value is false.
+  await page.waitForFunction(reg=>reg.waiting?.state==='installed',registration);
   await other.locator('aside[role=status]').waitFor();
   await page.locator('aside[role=status]').waitFor();
   assert.equal(await other.locator('.card').count(),catalog.stories.length);
@@ -265,7 +268,8 @@ async function testUpdate(context,page) {
   const outside=new URL('/observer',base).href;
   await observer.route(outside,route=>route.fulfill({contentType:'text/html',body:'<!doctype html>'}));
   await observer.goto(outside);
-  const candidate=await observer.evaluateHandle(async scope=>(await navigator.serviceWorker.getRegistration(scope)).waiting,base);
+  const observed=await observer.evaluateHandle(scope=>navigator.serviceWorker.getRegistration(scope),base);
+  const candidate=await observer.waitForFunction(reg=>reg.waiting,observed);
   assert.equal(await candidate.evaluate(worker=>worker.state),'installed');
   await page.close();
   await observer.waitForFunction(worker=>worker.state==='activated',candidate);
@@ -292,14 +296,26 @@ async function testUpdate(context,page) {
     await updated.getByRole('combobox',{name:'Fronteiras por ano'}).selectOption(year);
     assert.equal(await updated.locator('.map-territory.'+kind).count(),1);
   }
+  async function checkApollo(revision) {
+    await updated.goto(nav(space,'apollo-11'));
+    await waitText(updated,'[data-event-detail] h3','Apollo 11 aluna');
+    // Rendering the title can precede requests for lazy illustrations.
+    // Finish and verify those requests before changing the network state.
+    const images=await updated.locator('main img').evaluateAll(async nodes=>{
+      await Promise.all(nodes.map(img=>{img.loading='eager';return img.decode();}));
+      return nodes.map(img=>img.src);
+    });
+    assert.ok(images.some(url=>url.endsWith('/aldrin.webp')));
+    assert.ok(images.every(url=>url.includes('/'+revision+'/assets/')));
+  }
+  const archived=catalog.stories.find(item=>item.id===space).revision;
   await context.setOffline(true);
-  await updated.goto(nav(space,'apollo-11'));
-  await waitText(updated,'[data-event-detail] h3','Apollo 11 aluna');
+  await checkApollo(archived);
   await context.setOffline(false);
-  await updated.goto(nav(space,'apollo-11'));
-  await waitText(updated,'[data-event-detail] h3','Apollo 11 aluna');
+  await checkApollo(spaceUpdate.revision);
   assert.ok(await updated.evaluate(()=>performance.getEntriesByType('resource').some(r=>r.name.includes('/0123456789ac/narrative.json'))));
   await context.setOffline(true);
+  await checkApollo(archived);
   await updated.goto(base+'?editor');
   await draftSaved(updated);
   await context.setOffline(false);
