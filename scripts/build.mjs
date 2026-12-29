@@ -52,6 +52,9 @@ export function checkBaseline(packages,ref) {
     for(const event of previous.events)if(!retained.has(event.id))throw new Error('Published event ID removed: '+previous.id+'/'+event.id);
   }
 }
+async function integrity(path) {
+  return 'sha256-'+createHash('sha256').update(await readFile(path)).digest('base64');
+}
 async function bytesUnder(dir) {
   const result=[];
   for(const entry of (await readdir(dir,{withFileTypes:true})).sort((a,b)=>a.name.localeCompare(b.name,'en'))) {
@@ -74,9 +77,22 @@ export async function build({packages,output='dist',commit='local'}={}) {
     for(const bytes of await bytesUnder('web'))fingerprint.update(bytes);
     fingerprint.update(JSON.stringify(catalog)).update(commit);
     const generation=fingerprint.digest('hex').slice(0,16);
-    const worker=await readFile(join(temp,'sw.js'),'utf8');
-    await writeFile(join(temp,'sw.js'),worker.replace('__BUILD__',generation));
+    // A document and its module graph must address the same release, even
+    // before the first worker controls the page.
+    const release='./releases/'+generation+'/';
     await writeFile(join(temp,'catalog.json'),format(catalog));
+    const shell={};
+    for(const file of ['app.js','dom.js','engine.js','model.js','editor.js','style.css','catalog.json',
+      'art/mark.svg','art/serif.ttf','art/hero.webp','art/land.json']) {
+      const path=release+file;
+      await cp(join(temp,file),join(temp,path));
+      shell[path]=await integrity(join(temp,path));
+    }
+    const index=join(temp,'index.html');
+    await writeFile(index,(await readFile(index,'utf8')).replaceAll('__RELEASE__',release));
+    shell['./index.html']=await integrity(index);
+    const worker=await readFile(join(temp,'sw.js'),'utf8');
+    await writeFile(join(temp,'sw.js'),worker.replace('__BUILD__',generation).replace('__SHELL__',JSON.stringify(shell)));
     await mkdir(join(temp,'schema'));
     await writeFile(join(temp,'schema','package-v1.json'),format(packageSchema));
     await writeFile(join(temp,'version.json'),format({version:'1.0.0',commit,generation,stories:catalog.stories.length}));

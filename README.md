@@ -1,6 +1,6 @@
 # Historia — Explore the past
 
-Atlas histórico interactivo da colecção Exploratorium. A versão 1.0 reúne três narrativas bilingues: a expansão marítima portuguesa (1415–1596), a Revolução Industrial (1712–1858) e a corrida espacial (1952–1975).
+Atlas histórico interactivo da colecção Exploratorium. O catálogo reúne seis narrativas bilingues sobre a expansão marítima portuguesa, a História da Madeira, a Revolução Industrial, a Segunda Guerra Mundial, a Guerra Fria e a corrida espacial.
 
 - [Historia no GitHub Pages](https://proftug4.github.io/Historia/)
 - [Portal Exploratorium](https://proftug4.github.io/exploratorium/)
@@ -11,6 +11,8 @@ Atlas histórico interactivo da colecção Exploratorium. A versão 1.0 reúne t
 Pesquise o catálogo ou filtre por período, região e tema. Cada narrativa oferece uma visita guiada e secções de exploração. Cada acontecimento tem uma ligação permanente para partilha ou código QR. Use EN/PT para alterar a língua.
 
 «Guardar para offline» descarrega a narrativa e os seus recursos locais. Documentos externos continuam a exigir ligação. Os rascunhos do editor são guardados neste navegador. Exporte um pacote para transportar o trabalho ou entregá-lo a um mantenedor.
+
+O catálogo inicial pode actualizar-se automaticamente quando está aberto num único separador sem interacção. Se aparecer o aviso de nova versão, guarde o rascunho, feche todos os separadores do Historia e volte a abrir. A versão anterior à introdução do aviso pode precisar deste passo sem o indicar. Evite limpar os dados do sítio, pois incluem os rascunhos e as narrativas guardadas.
 
 ## Verificar localmente
 
