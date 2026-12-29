@@ -23,7 +23,7 @@ const consoleIssues=[];
 function monitor(page) {
   page.on('pageerror',error=>consoleIssues.push(error.message));
   page.on('console',message=>{
-    if(message.type()==='error'&&!message.text().includes('ERR_INTERNET_DISCONNECTED'))consoleIssues.push(message.text());
+    if(message.type()==='error'&&!message.text().includes('ERR_INTERNET_DISCONNECTED'))consoleIssues.push([message.text(),message.location().url]);
   });
 }
 const nav=(id,event)=>base+'?n='+id+(event?'&e='+event:'');
@@ -195,6 +195,34 @@ try {
   assert.equal(await page.locator('label[title="narrative.title.pt"] input').inputValue(),'Narrativa de teste');
   ok('editor creation, change, save, real preview, export, import and rejection');
 
+  const state=await context.storageState({indexedDB:true});
+  const rounds=Number(process.env.HISTORIA_UPDATE_ROUNDS??1);
+  assert.ok(Number.isSafeInteger(rounds)&&rounds>0);
+  for(let i=1;i<=rounds;i++) {
+    const start=performance.now();
+    if(i===1)await testUpdate(context,page);
+    else {
+      await build({packages:packs,output,commit:'browser-first'});
+      const fresh=await browser.newContext({storageState:state});
+      const tab=await fresh.newPage();
+      monitor(tab);
+      await tab.goto(base);
+      await tab.waitForFunction(()=>!!navigator.serviceWorker.controller);
+      await testUpdate(fresh,tab);
+    }
+    console.log('Update '+i+'/'+rounds+' OK '+Math.round(performance.now()-start)+' ms');
+  }
+  ok('no relevant console errors or uncaught exceptions');
+}catch(error){
+  if(consoleIssues.length)console.error('Browser console:',consoleIssues);
+  throw error;
+}finally{
+  await browser?.close();
+  app.close();
+  await rm(temp,{recursive:true,force:true});
+}
+
+async function testUpdate(context,page) {
   await page.goto(nav(space,'apollo-11'));
   await page.getByRole('button',{name:'Guardar para offline'}).click();
   await waitText(page,'.story-hero [role=status]','Disponível offline');
@@ -212,6 +240,12 @@ try {
   await context.setOffline(false);
   ok('cached shell, documents, map and editor draft offline');
 
+  const other=await context.newPage();
+  monitor(other);
+  await other.goto(base);
+  await other.locator('.card').first().waitFor();
+  const title=page.locator('label[title="narrative.title.pt"] input');
+  await title.fill('Alteração por guardar');
   const synthetic=await example();
   const spaceUpdate=structuredClone(packs.find(item=>item.pack.narrative.id===space));
   spaceUpdate.revision='0123456789ac';
@@ -220,6 +254,11 @@ try {
   await build({packages:edited,output,commit:'browser-update'});
   await page.evaluate(async()=>{const reg=await navigator.serviceWorker.ready;await reg.update();});
   await page.waitForFunction(async()=>Boolean((await navigator.serviceWorker.getRegistration())?.waiting));
+  await other.locator('aside[role=status]').waitFor();
+  await page.locator('aside[role=status]').waitFor();
+  assert.equal(await other.locator('.card').count(),catalog.stories.length);
+  assert.equal(await title.inputValue(),'Alteração por guardar');
+  await other.close();
   // Observe from the same origin, outside the worker scope. A new Historia
   // navigation here could itself keep the old worker alive indefinitely.
   const observer=await context.newPage();
@@ -235,6 +274,14 @@ try {
   monitor(updated);
   await updated.goto(base);
   await updated.waitForFunction(count=>document.querySelectorAll('.card').length===count,catalog.stories.length+1);
+  const current=await updated.evaluate(async()=>({
+    controlled:Boolean(navigator.serviceWorker.controller),
+    url:document.querySelector('script[type=module]').src,
+    version:await (await fetch('./version.json')).json()
+  }));
+  assert.ok(current.controlled);
+  assert.equal(current.url,base+'releases/'+current.version.generation+'/app.js');
+  assert.equal(current.version.commit,'browser-update');
   await updated.goto(nav(synthetic.narrative.id,'d1'));
   await waitText(updated,'[data-event-detail]','4 a.E.C.');
   assert.equal(await updated.locator('.event-mark').count(),3);
@@ -248,17 +295,15 @@ try {
   await context.setOffline(true);
   await updated.goto(nav(space,'apollo-11'));
   await waitText(updated,'[data-event-detail] h3','Apollo 11 aluna');
+  await context.setOffline(false);
+  await updated.goto(nav(space,'apollo-11'));
+  await waitText(updated,'[data-event-detail] h3','Apollo 11 aluna');
+  assert.ok(await updated.evaluate(()=>performance.getEntriesByType('resource').some(r=>r.name.includes('/0123456789ac/narrative.json'))));
+  await context.setOffline(true);
   await updated.goto(base+'?editor');
   await draftSaved(updated);
   await context.setOffline(false);
   ok('update, archived offline story, draft preservation and independent synthetic story');
   assert.deepEqual(consoleIssues,[]);
-  ok('no relevant console errors or uncaught exceptions');
-}catch(error){
-  if(consoleIssues.length)console.error('Browser console:',consoleIssues);
-  throw error;
-}finally{
-  await browser?.close();
-  app.close();
-  await rm(temp,{recursive:true,force:true});
+  await context.close();
 }
