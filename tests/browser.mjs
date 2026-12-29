@@ -220,7 +220,17 @@ try {
   await build({packages:edited,output,commit:'browser-update'});
   await page.evaluate(async()=>{const reg=await navigator.serviceWorker.ready;await reg.update();});
   await page.waitForFunction(async()=>Boolean((await navigator.serviceWorker.getRegistration())?.waiting));
+  // Observe from the same origin, outside the worker scope. A new Historia
+  // navigation here could itself keep the old worker alive indefinitely.
+  const observer=await context.newPage();
+  const outside=new URL('/observer',base).href;
+  await observer.route(outside,route=>route.fulfill({contentType:'text/html',body:'<!doctype html>'}));
+  await observer.goto(outside);
+  const candidate=await observer.evaluateHandle(async scope=>(await navigator.serviceWorker.getRegistration(scope)).waiting,base);
+  assert.equal(await candidate.evaluate(worker=>worker.state),'installed');
   await page.close();
+  await observer.waitForFunction(worker=>worker.state==='activated',candidate);
+  await observer.close();
   const updated=await context.newPage();
   monitor(updated);
   await updated.goto(base);
