@@ -530,7 +530,7 @@
         "publisher": "Instituto de Educação Aberta e à Distância, Moçambique",
         "url": "https://ieda.gov.mz/site/wp-content/uploads/2025/12/03%20Ciencias%20Sociais%205a_assinado.pdf#page=130",
         "note": {
-          "pt": "Manual moçambicano que reflecte a narrativa nacional; cotejado com estudos e documentação externa.",
+          "pt": "Manual moçambicano que reflecte a narrativa nacional, cotejado com estudos e documentação externa.",
           "en": "Mozambican teaching material reflecting the national narrative, read alongside research and external records."
         }
       },
@@ -552,7 +552,7 @@
         "publisher": "Bloomsbury Academic",
         "url": "https://www.bloomsbury.com/uk/wiriyamu-massacre-9781350119987/",
         "note": {
-          "pt": "História oral baseada em entrevistas; permite interrogar experiência e memória das pessoas envolvidas.",
+          "pt": "História oral baseada em entrevistas que permite interrogar experiência e memória das pessoas envolvidas.",
           "en": "Interview-based oral history, useful for examining the experiences and memories of those involved."
         }
       },
@@ -1033,9 +1033,9 @@
           "en": "Reference points in equirectangular projection. Marker sizes do not represent area or population. Goa also stands for Daman and Diu."
         },
         "kind": "map",
-        "creator": "Historia; Natural Earth",
+        "creator": "Historia / Natural Earth",
         "credit": "Mapa editorial bilingue com base de terras Natural Earth 1:110m",
-        "license": "CC BY 4.0 (map); public domain (land base)",
+        "license": "CC BY 4.0 (map) / public domain (land base)",
         "sources": [
           "natural-earth",
           "rtpmap",
@@ -1055,9 +1055,9 @@
           "en": "Reference points in equirectangular projection. Marker sizes do not represent area or population. Goa also stands for Daman and Diu."
         },
         "kind": "map",
-        "creator": "Historia; Natural Earth",
+        "creator": "Historia / Natural Earth",
         "credit": "Mapa editorial bilingue com base de terras Natural Earth 1:110m",
-        "license": "CC BY 4.0 (map); public domain (land base)",
+        "license": "CC BY 4.0 (map) / public domain (land base)",
         "sources": [
           "natural-earth",
           "rtpmap",
@@ -6744,8 +6744,8 @@
         "from": "lusaca",
         "to": "alvor",
         "body": {
-          "pt": "Lusaca definiu uma transição entre Portugal e a FRELIMO; o Alvor previu a partilha do poder por três movimentos angolanos e Portugal.",
-          "en": "Lusaka provided for a transition between Portugal and FRELIMO; Alvor envisaged power-sharing among three Angolan movements and Portugal."
+          "pt": "Lusaca definiu uma transição entre Portugal e a FRELIMO. O Alvor previu a partilha do poder por três movimentos angolanos e Portugal.",
+          "en": "Lusaka provided for a transition between Portugal and FRELIMO. Alvor envisaged power-sharing among three Angolan movements and Portugal."
         },
         "sources": [
           "lusaka",
@@ -6809,8 +6809,8 @@
           "en": "Names of the war"
         },
         "body": {
-          "pt": "«Guerra Colonial» salienta a relação de domínio e é a expressão corrente na historiografia portuguesa. «Guerra do Ultramar» reflecte a designação usada pelo Estado Novo e permanece em meios militares e associativos. «Luta» ou «Guerra de Libertação Nacional» exprime os projectos anticoloniais e é corrente nas histórias nacionais africanas. A mesma pessoa podia usar termos diferentes com a mudança de contexto. «Província ultramarina» era uma categoria constitucional portuguesa após 1951; «colónia» descreve a relação política e a classificação internacional persistente.",
-          "en": "‘Colonial War’ foregrounds the relationship of rule and is commonly used in Portuguese historiography. ‘Overseas War’ reflects Estado Novo usage and remains current in some military and veterans’ settings. ‘National Liberation Struggle’ or ‘War of National Liberation’ expresses anti-colonial aims and is common in African national histories. People could use different terms in different settings. ‘Overseas province’ was Portugal’s constitutional category after 1951; ‘colony’ describes the political relationship and the persistent international classification."
+          "pt": "«Guerra Colonial» salienta a relação de domínio e é a expressão corrente na historiografia portuguesa. «Guerra do Ultramar» reflecte a designação usada pelo Estado Novo e permanece em meios militares e associativos. «Luta» ou «Guerra de Libertação Nacional» exprime os projectos anticoloniais e é corrente nas histórias nacionais africanas. A mesma pessoa podia usar termos diferentes com a mudança de contexto. «Província ultramarina» era uma categoria constitucional portuguesa após 1951. «Colónia» descreve a relação política e a classificação internacional persistente.",
+          "en": "‘Colonial War’ foregrounds the relationship of rule and is commonly used in Portuguese historiography. ‘Overseas War’ reflects Estado Novo usage and remains current in some military and veterans’ settings. ‘National Liberation Struggle’ or ‘War of National Liberation’ expresses anti-colonial aims and is common in African national histories. People could use different terms in different settings. ‘Overseas province’ was Portugal’s constitutional category after 1951. ‘Colony’ describes the political relationship and the persistent international classification."
         },
         "sources": [
           "act",
@@ -6881,8 +6881,8 @@
           "en": "External support and local decision-making"
         },
         "body": {
-          "pt": "Apoios diplomáticos, treino e armamento vieram de países africanos, da União Soviética e de outros países do bloco socialista, da China e de redes ocidentais em combinações variáveis. Cabo Verde e Guiné partilharam um partido; Angola chegou à independência com três grandes movimentos rivais; em Moçambique a FRELIMO foi a contraparte principal em Lusaca. As trajectórias resultaram também de escolhas locais, exílios, línguas, organizações laborais e relações com governos vizinhos.",
-          "en": "Diplomatic backing, training and weapons came in shifting combinations from African countries, the Soviet Union and other socialist countries, China and Western networks. Cape Verde and Guinea shared a party; Angola reached independence with three major rival movements; FRELIMO was Portugal’s principal counterpart at Lusaka. These trajectories also arose from local choices, exile, languages, labour organising and relationships with neighbouring governments."
+          "pt": "Apoios diplomáticos, treino e armamento vieram de países africanos, da União Soviética e de outros países do bloco socialista, da China e de redes ocidentais em combinações variáveis. Cabo Verde e Guiné partilharam um partido. Angola chegou à independência com três grandes movimentos rivais. Em Moçambique a FRELIMO foi a contraparte principal em Lusaca. As trajectórias resultaram também de escolhas locais, exílios, línguas, organizações laborais e relações com governos vizinhos.",
+          "en": "Diplomatic backing, training and weapons came in shifting combinations from African countries, the Soviet Union and other socialist countries, China and Western networks. Cape Verde and Guinea shared a party. Angola reached independence with three major rival movements. FRELIMO was Portugal’s principal counterpart at Lusaka. These trajectories also arose from local choices, exile, languages, labour organising and relationships with neighbouring governments."
         },
         "sources": [
           "mabeko",
