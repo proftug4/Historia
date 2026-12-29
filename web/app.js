@@ -12,9 +12,50 @@ const t=(pt,en)=>lang==='pt'?pt:en;
 const loc=value=>textFor(value,lang);
 let catalogPromise,session,pageRender=0;
 const worker='serviceWorker' in navigator&&isSecureContext?
-  navigator.serviceWorker.register('./sw.js').catch(()=>null):Promise.resolve(null);
+  navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(()=>null):Promise.resolve(null);
+
+const updateNotice=el('aside',{class:'wrap notice',role:'status',hidden:true});
+main.before(updateNotice);
+let interacted=false;
+for(const type of ['pointerdown','keydown','input','scroll'])
+  addEventListener(type,()=>{interacted=true;},{once:true});
+
+worker.then(reg=>{
+  if(!reg)return;
+  let requested;
+  function offer() {
+    const next=reg.waiting;
+    if(!next||!navigator.serviceWorker.controller)return;
+    updateNotice.hidden=false;
+    if(interacted||location.search||location.hash||document.hidden)return;
+    try {
+      if(Date.now()-Number(sessionStorage.getItem('historia-reload'))<60000)return;
+    } catch {return;}
+    requested=next;
+    next.postMessage({action:'activate-home'});
+  }
+  navigator.serviceWorker.addEventListener('controllerchange',()=>{
+    if(!requested||navigator.serviceWorker.controller!==requested||interacted)return;
+    requested=null;
+    try {sessionStorage.setItem('historia-reload',String(Date.now()));} catch {return;}
+    location.reload();
+  });
+  function watch() {
+    const next=reg.installing;
+    next?.addEventListener('statechange',()=>{if(next.state==='installed')offer();});
+    offer();
+  }
+  reg.addEventListener('updatefound',watch);
+  watch();
+  const check=()=>reg.waiting?offer():reg.update().catch(()=>{});
+  addEventListener('online',check);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)check();});
+  setInterval(()=>{if(!document.hidden&&navigator.onLine)check();},15*60*1000);
+});
 
 function setChrome() {
+  updateNotice.textContent=t('Nova versão disponível. Guarde o seu trabalho, feche todos os separadores do Historia e volte a abrir.',
+    'Update available. Save your work, close all Historia tabs and reopen.');
   document.documentElement.lang=t('pt-PT','en');
   const skip=document.querySelector('#skip');
   skip.textContent=t('Saltar para o conteúdo','Skip to content');
@@ -79,7 +120,7 @@ function home(items) {
   }
   const label=(text,control)=>el('label',{},text,control);
   main.replaceChildren(el('section',{class:'hero'},
-    el('img',{src:'./art/hero.webp',alt:'',fetchpriority:'high',width:1536,height:768}),
+    el('img',{src:new URL('./art/hero.webp',import.meta.url),alt:'',fetchpriority:'high',width:1536,height:768}),
     el('div',{class:'wrap hero-inner'},el('p',{class:'eyebrow'},t('Atlas interactivo · Exploratorium','Interactive atlas · Exploratorium')),
       el('h1',{},t('Explora o passado.','Explore the past.')),
       el('p',{},t('Viaja por acontecimentos, lugares e documentos que ajudam a compreender como o mundo mudou.','Travel through events, places and documents that help explain how the world changed.')),
@@ -104,16 +145,26 @@ async function saveOffline(item) {
   return reply;
 }
 
+async function archivedStory(id) {
+  if(!('caches' in window))return;
+  const marker=await caches.match(new URL('./__historia-offline/'+id,location.href));
+  if(!marker)return;
+  const item=await marker.json();
+  const cached=await caches.match(new URL(item.manifest,location.href));
+  if(cached)return {item,narrative:await cached.json()};
+}
+
 async function loadStory(item) {
+  // A recently visited manifest alone does not guarantee that its assets exist.
+  if(!navigator.onLine) {
+    const saved=await archivedStory(item.id);
+    if(saved)return saved;
+  }
   try {return {item,narrative:await json(item.manifest)};}
   catch(error) {
-    if(!('caches' in window))throw error;
-    const marker=await caches.match(new URL('./__historia-offline/'+item.id,location.href));
-    if(!marker)throw error;
-    const archived=await marker.json();
-    const cached=await caches.match(new URL(archived.manifest,location.href));
-    if(!cached)throw error;
-    return {item:archived,narrative:await cached.json()};
+    const saved=await archivedStory(item.id);
+    if(saved)return saved;
+    throw error;
   }
 }
 async function render() {
@@ -128,7 +179,7 @@ async function render() {
       session=mountEditor(main,{lang,session});
       return;
     }
-    catalogPromise??=json('./catalog.json').catch(error=>{catalogPromise=undefined;throw error;});
+    catalogPromise??=json(new URL('./catalog.json',import.meta.url)).catch(error=>{catalogPromise=undefined;throw error;});
     const {stories}=await catalogPromise;
     if(ticket!==pageRender)return;
     if(!params.has('n')) {

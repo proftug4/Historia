@@ -231,7 +231,7 @@ export function mountStory(root,n,{lang='pt',eventId,assetURL,onEvent,onOffline,
     }
     plot.append(coast,layer);
     transform();paint();
-    mapData??=json('./art/land.json').catch(()=>null);
+    mapData??=json(new URL('./art/land.json',import.meta.url)).catch(()=>null);
     mapData.then(data=>{
       if(!data){precision.textContent+=' '+t('Base cartográfica indisponível.','Basemap unavailable.');return;}
       for(const ring of data)coast.append(svg('path',{d:shape(ring,true),class:'map-land'}));
