@@ -336,14 +336,14 @@
       },
       {
         "id": "cassanje",
-        "title": "Jeremy Ball, Dos abusos às revoltas? Trabalho forçado, reformas portuguesas, política tradicional e religião na baixa de Cassange",
+        "title": "Alexander Keese, Dos abusos às revoltas? Trabalho forçado, reformas portuguesas, política tradicional e religião na baixa de Cassange",
         "publisher": "Africana Studia, Universidade do Porto",
         "url": "https://ojs.letras.up.pt/index.php/AfricanaStudia/article/view/7161"
       },
       {
         "id": "cassanje-af",
-        "title": "As revoltas na Baixa de Cassange e o direito à memória e história nas lutas de libertação de Angola",
-        "publisher": "Boletim do Tempo Presente, Universidade Federal de Sergipe",
+        "title": "G. Brito Silva, As revoltas na Baixa de Cassange e o direito à memória e história nas lutas de libertação de Angola",
+        "publisher": "Cadernos do Tempo Presente, Universidade Federal de Sergipe",
         "url": "https://periodicos.ufs.br/tempo/article/view/17075"
       },
       {
@@ -825,6 +825,24 @@
         "title": "The Pan-Africanist Movement and the road to liberation",
         "publisher": "African Union",
         "url": "https://oau60.au.int/en/pan-africanist-movement-and-road-liberation"
+      },
+      {
+        "id": "veteranos-tese",
+        "title": "Fátima da Cruz Rodrigues, Antigos combatentes africanos das Forças Armadas Portuguesas",
+        "publisher": "Universidade de Coimbra",
+        "url": "https://hdl.handle.net/10316/23328"
+      },
+      {
+        "id": "veteranos-angola",
+        "title": "Saved by the Civil War: African ‘Loyalists’ in the Portuguese Armed Forces and Angola’s Transition to Independence",
+        "publisher": "Instituto de História Contemporânea, NOVA FCSH",
+        "url": "https://ihc.fcsh.unl.pt/saved-civil-war/"
+      },
+      {
+        "id": "mercado-trabalho",
+        "title": "Cousins from overseas: How the existing workforce adapts to a massive forced return migration shock",
+        "publisher": "European Economic Review",
+        "url": "https://doi.org/10.1016/j.euroecorev.2024.104925"
       }
     ],
     "resources": [
@@ -3417,6 +3435,7 @@
         },
         "sources": [
           "africanos",
+          "veteranos-tese",
           "ium"
         ],
         "start": {
@@ -4387,7 +4406,8 @@
         },
         "sources": [
           "retornados",
-          "primos"
+          "primos",
+          "mercado-trabalho"
         ],
         "start": {
           "year": 1981
@@ -4754,8 +4774,8 @@
       {
         "id": "mbanza",
         "title": {
-          "pt": "Mbanza Kongo (então São Salvador)",
-          "en": "Mbanza Kongo (then São Salvador)"
+          "pt": "Mbanza Kongo",
+          "en": "Mbanza Kongo"
         },
         "coordinate": [
           14.24,
@@ -4764,7 +4784,11 @@
         "sources": [
           "rtp",
           "unang"
-        ]
+        ],
+        "body": {
+          "pt": "São Salvador na administração colonial portuguesa.",
+          "en": "São Salvador in the Portuguese colonial administration."
+        }
       },
       {
         "id": "cabinda",
@@ -4841,8 +4865,8 @@
       {
         "id": "moxico",
         "title": {
-          "pt": "Luena (então Luso), Moxico",
-          "en": "Luena (then Luso), Moxico"
+          "pt": "Luena (Moxico)",
+          "en": "Luena (Moxico)"
         },
         "coordinate": [
           19.91,
@@ -4851,13 +4875,17 @@
         "sources": [
           "unang",
           "mabeko"
-        ]
+        ],
+        "body": {
+          "pt": "Luso na administração colonial portuguesa.",
+          "en": "Luso in the Portuguese colonial administration."
+        }
       },
       {
         "id": "muangai",
         "title": {
-          "pt": "Muangai (referência regional aproximada)",
-          "en": "Muangai (approximate regional marker)"
+          "pt": "Muangai (aprox.)",
+          "en": "Muangai (approx.)"
         },
         "coordinate": [
           21.6,
@@ -4874,8 +4902,8 @@
       {
         "id": "kinsasa",
         "title": {
-          "pt": "Kinshasa (Leopoldville até 1966)",
-          "en": "Kinshasa (Leopoldville until 1966)"
+          "pt": "Kinshasa",
+          "en": "Kinshasa"
         },
         "coordinate": [
           15.32,
@@ -4885,7 +4913,11 @@
           "frus",
           "mpla",
           "mabeko"
-        ]
+        ],
+        "body": {
+          "pt": "Leopoldville até 1966.",
+          "en": "Leopoldville until 1966."
+        }
       },
       {
         "id": "lusaca",
@@ -4968,8 +5000,8 @@
       {
         "id": "cassaca",
         "title": {
-          "pt": "Cassacá (referência regional aproximada)",
-          "en": "Cassacá (approximate regional marker)"
+          "pt": "Cassacá (aprox.)",
+          "en": "Cassacá (approx.)"
         },
         "coordinate": [
           -15.2,
@@ -5057,8 +5089,8 @@
       {
         "id": "maputo",
         "title": {
-          "pt": "Maputo (então Lourenço Marques)",
-          "en": "Maputo (then Lourenço Marques)"
+          "pt": "Maputo",
+          "en": "Maputo"
         },
         "coordinate": [
           32.58,
@@ -5068,7 +5100,11 @@
           "ind-law",
           "icj",
           "rtp"
-        ]
+        ],
+        "body": {
+          "pt": "Lourenço Marques até 1976.",
+          "en": "Lourenço Marques until 1976."
+        }
       },
       {
         "id": "beira",
@@ -5088,8 +5124,8 @@
       {
         "id": "chibuto",
         "title": {
-          "pt": "Região de Gaza (referência em Chibuto)",
-          "en": "Gaza region (reference point at Chibuto)"
+          "pt": "Gaza (Chibuto)",
+          "en": "Gaza (Chibuto)"
         },
         "coordinate": [
           33.53,
@@ -5165,8 +5201,8 @@
       {
         "id": "chai",
         "title": {
-          "pt": "Chai (referência regional aproximada)",
-          "en": "Chai (approximate regional marker)"
+          "pt": "Chai (aprox.)",
+          "en": "Chai (approx.)"
         },
         "coordinate": [
           40.15,
@@ -6958,6 +6994,24 @@
           "retornados",
           "literacia",
           "dhada"
+        ],
+        "certainty": "interpretation"
+      },
+      {
+        "id": "reintegracao",
+        "title": {
+          "pt": "Percursos de integração e exclusão",
+          "en": "Integration and exclusion"
+        },
+        "body": {
+          "pt": "Em Portugal, o alojamento temporário, o acesso ao emprego e as redes de parentesco condicionaram a integração de quem chegou. Estudos a partir do censo de 1981 identificam mudanças diferentes no trabalho assalariado, por conta própria e na inactividade entre residentes que já se encontravam em Portugal. Estes resultados dependem dos grupos e métodos analisados. Nos novos Estados, antigos militares africanos tiveram percursos diversos, incluindo integração em forças angolanas, migração, exclusão e violência em certos contextos guineenses.",
+          "en": "In Portugal, temporary housing, access to work and family networks shaped the integration of arrivals. Studies using the 1981 census identify different shifts in paid employment, self-employment and inactivity among people already living in Portugal. These results depend on the groups and methods studied. In the new states, former African soldiers followed different paths, including service in Angolan forces, migration, exclusion and violence in some Guinean settings."
+        },
+        "sources": [
+          "mercado-trabalho",
+          "retornados",
+          "veteranos-tese",
+          "veteranos-angola"
         ],
         "certainty": "interpretation"
       }
