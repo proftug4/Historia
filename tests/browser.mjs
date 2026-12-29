@@ -296,14 +296,26 @@ async function testUpdate(context,page) {
     await updated.getByRole('combobox',{name:'Fronteiras por ano'}).selectOption(year);
     assert.equal(await updated.locator('.map-territory.'+kind).count(),1);
   }
+  async function checkApollo(revision) {
+    await updated.goto(nav(space,'apollo-11'));
+    await waitText(updated,'[data-event-detail] h3','Apollo 11 aluna');
+    // Rendering the title can precede requests for lazy illustrations.
+    // Finish and verify those requests before changing the network state.
+    const images=await updated.locator('main img').evaluateAll(async nodes=>{
+      await Promise.all(nodes.map(img=>{img.loading='eager';return img.decode();}));
+      return nodes.map(img=>img.src);
+    });
+    assert.ok(images.some(url=>url.endsWith('/aldrin.webp')));
+    assert.ok(images.every(url=>url.includes('/'+revision+'/assets/')));
+  }
+  const archived=catalog.stories.find(item=>item.id===space).revision;
   await context.setOffline(true);
-  await updated.goto(nav(space,'apollo-11'));
-  await waitText(updated,'[data-event-detail] h3','Apollo 11 aluna');
+  await checkApollo(archived);
   await context.setOffline(false);
-  await updated.goto(nav(space,'apollo-11'));
-  await waitText(updated,'[data-event-detail] h3','Apollo 11 aluna');
+  await checkApollo(spaceUpdate.revision);
   assert.ok(await updated.evaluate(()=>performance.getEntriesByType('resource').some(r=>r.name.includes('/0123456789ac/narrative.json'))));
   await context.setOffline(true);
+  await checkApollo(archived);
   await updated.goto(base+'?editor');
   await draftSaved(updated);
   await context.setOffline(false);
