@@ -252,8 +252,11 @@ async function testUpdate(context,page) {
   spaceUpdate.pack.narrative.summary.pt+=' Revisão de teste.';
   const edited=[...packs.filter(item=>item.pack.narrative.id!==space),spaceUpdate,{pack:synthetic,revision:'0123456789ab'}];
   await build({packages:edited,output,commit:'browser-update'});
-  await page.evaluate(async()=>{const reg=await navigator.serviceWorker.ready;await reg.update();});
-  await page.waitForFunction(async()=>Boolean((await navigator.serviceWorker.getRegistration())?.waiting));
+  const registration=await page.evaluateHandle(()=>navigator.serviceWorker.ready);
+  await registration.evaluate(reg=>reg.update());
+  // Playwright 1.58 polls the predicate's immediate result. A Promise is
+  // truthy even when its eventual value is false.
+  await page.waitForFunction(reg=>reg.waiting?.state==='installed',registration);
   await other.locator('aside[role=status]').waitFor();
   await page.locator('aside[role=status]').waitFor();
   assert.equal(await other.locator('.card').count(),catalog.stories.length);
@@ -265,7 +268,8 @@ async function testUpdate(context,page) {
   const outside=new URL('/observer',base).href;
   await observer.route(outside,route=>route.fulfill({contentType:'text/html',body:'<!doctype html>'}));
   await observer.goto(outside);
-  const candidate=await observer.evaluateHandle(async scope=>(await navigator.serviceWorker.getRegistration(scope)).waiting,base);
+  const observed=await observer.evaluateHandle(scope=>navigator.serviceWorker.getRegistration(scope),base);
+  const candidate=await observer.waitForFunction(reg=>reg.waiting,observed);
   assert.equal(await candidate.evaluate(worker=>worker.state),'installed');
   await page.close();
   await observer.waitForFunction(worker=>worker.state==='activated',candidate);
