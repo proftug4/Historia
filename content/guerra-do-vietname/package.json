@@ -149,9 +149,9 @@
     "sources": [
       {
         "id": "geneva",
-        "title": "Geneva Agreements, 20–21 July 1954",
-        "publisher": "United Nations Peacemaker",
-        "url": "https://peacemaker.un.org/sites/default/files/document/files/2024/05/kh-la-vn540720genevaagreements.pdf"
+        "title": "Agreement on the Cessation of Hostilities in Vietnam, 20 July 1954",
+        "publisher": "Office of the Historian, FRUS",
+        "url": "https://history.state.gov/historicaldocuments/frus1952-54v16/d1035"
       },
       {
         "id": "geneva-final",
@@ -245,9 +245,9 @@
       },
       {
         "id": "paris",
-        "title": "Agreement on Ending the War and Restoring Peace in Viet-Nam",
-        "publisher": "United Nations Peacemaker",
-        "url": "https://peacemaker.un.org/sites/default/files/document/files/2024/05/agreement20on20ending20the20war20and20restoring20peace20in20vietnam.pdf"
+        "title": "Agreement on Ending the War and Restoring Peace in Viet-Nam, 27 January 1973",
+        "publisher": "United Nations Treaty Series, vol. 935, no. 13295",
+        "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20935/volume-935-I-13295-English.pdf"
       },
       {
         "id": "archive",
@@ -295,13 +295,13 @@
         "id": "laos",
         "title": "Laos: A Country Study",
         "publisher": "Library of Congress, Federal Research Division",
-        "url": "https://www.loc.gov/item/95017235/"
+        "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/la/laoscountrystudy00sava_0/laoscountrystudy00sava_0.pdf"
       },
       {
         "id": "awm",
         "title": "Vietnam War 1962–75",
         "publisher": "Australian War Memorial",
-        "url": "https://www.awm.gov.au/articles/atwar/vietnam"
+        "url": "https://www.awm.gov.au/articles/event/vietnam"
       },
       {
         "id": "hist-ind",
@@ -349,7 +349,7 @@
         "id": "migration",
         "title": "A Displaced Nation: The 1954 Evacuation and Its Political Impact on the Vietnam Wars",
         "publisher": "Phi-Vân Nguyễn, Cornell University Press",
-        "url": "https://academic.oup.com/cornell-scholarship-online/book/60342"
+        "url": "https://cornellpress.cornell.edu/book/9781501778612/a-displaced-nation/"
       },
       {
         "id": "seato-src",
@@ -403,7 +403,7 @@
         "id": "normal",
         "title": "Vietnam: Diplomatic Relations",
         "publisher": "Office of the Historian, US Department of State",
-        "url": "https://history.state.gov/countries/vietnam/diplomatic_relations"
+        "url": "https://history.state.gov/countries/vietnam"
       },
       {
         "id": "frequent",
@@ -486,8 +486,8 @@
       {
         "id": "warpowers",
         "title": "H.J.Res.542, 93rd Congress, War Powers Resolution",
-        "publisher": "US Congress",
-        "url": "https://www.congress.gov/bill/93rd-congress/house-joint-resolution/542"
+        "publisher": "US Government Publishing Office",
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-87/pdf/STATUTE-87-Pg555.pdf"
       },
       {
         "id": "memorial",
@@ -510,14 +510,32 @@
       {
         "id": "women-trail",
         "title": "The “steel roses” of the Trường Sơn Trail gather at the Vietnamese Women’s Museum",
-        "publisher": "Vietnam Women’s Union",
-        "url": "https://vwu.vn/tin-chi-tiet/-/chi-tiet/the-quot-steel-roses-quot-of-truong-son-trail-gather-at-the-vietnamese-women-s-museum-30494-601.html"
+        "publisher": "VietNamNet, reporting on the Vietnamese Women’s Museum",
+        "url": "https://vietnamnet.vn/en/exhibition-honours-the-women-of-the-truong-son-trail-532862.html"
       },
       {
         "id": "icrc-missing",
         "title": "Missing persons and their families",
         "publisher": "International Committee of the Red Cross",
         "url": "https://www.icrc.org/sites/default/files/document/file_list/missing_persons_and_their_families.pdf"
+      },
+      {
+        "id": "phong-nhi",
+        "title": "The Nguyen Decision: The Landmark Decision Finding South Korea’s Liability of Phong Ni Massacre",
+        "publisher": "University of Miami, International and Comparative Law Review",
+        "url": "https://international-and-comparative-law-review.law.miami.edu/the-nguyen-decision-the-landmark-decision-finding-south-koreas-liability-of-phong-ni-massacre-and-its-future-implications-in-modern-east-asian-politics/"
+      },
+      {
+        "id": "agent-health",
+        "title": "Veterans and Agent Orange: Update 11 (2018)",
+        "publisher": "National Academies of Sciences, Engineering, and Medicine",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK535904/"
+      },
+      {
+        "id": "icmp",
+        "title": "Viet Nam, Missing Persons Programme",
+        "publisher": "International Commission on Missing Persons",
+        "url": "https://icmp.int/what-we-do/geographic-programs/vietnam/"
       }
     ],
     "events": [
@@ -1970,6 +1988,30 @@
         ]
       },
       {
+        "id": "phong-nhi",
+        "title": {
+          "pt": "Massacre em Phong Nhị e Phong Nhất",
+          "en": "Massacre at Phong Nhị and Phong Nhất"
+        },
+        "body": {
+          "pt": "Soldados sul-coreanos mataram civis nestas povoações da província de Quảng Nam. Em 2023, um tribunal de Seul reconheceu a responsabilidade do Estado sul-coreano num processo civil movido por uma sobrevivente. O testemunho e a decisão judicial documentam o caso décadas depois.",
+          "en": "South Korean troops killed civilians in these villages in Quảng Nam Province. In 2023 a Seoul court found the South Korean state liable in a civil case brought by a survivor. Testimony and the ruling document the case decades later."
+        },
+        "category": "sociedade",
+        "certainty": "documented",
+        "sources": [
+          "phong-nhi"
+        ],
+        "start": {
+          "year": 1968,
+          "month": 2,
+          "day": 12
+        },
+        "places": [
+          "phong-nhi-local"
+        ]
+      },
+      {
         "id": "my-lai",
         "title": {
           "pt": "Massacre de Mỹ Lai",
@@ -2578,7 +2620,8 @@
         "sources": [
           "paris",
           "dpaa",
-          "icrc-missing"
+          "icrc-missing",
+          "icmp"
         ],
         "start": {
           "year": 1973,
@@ -4199,6 +4242,24 @@
           "pt": "Marcador indicativo do golfo, sem precisão para situar os incidentes de Agosto de 1964.",
           "en": "General marker for the gulf, without the precision needed to locate the August 1964 incidents."
         }
+      },
+      {
+        "id": "phong-nhi-local",
+        "coordinate": [
+          108.24,
+          15.91
+        ],
+        "sources": [
+          "phong-nhi"
+        ],
+        "title": {
+          "pt": "Phong Nhị e Phong Nhất",
+          "en": "Phong Nhị and Phong Nhất"
+        },
+        "body": {
+          "pt": "Marcador aproximado das povoações de Quảng Nam afectadas pelo massacre de Fevereiro de 1968.",
+          "en": "Approximate marker for the Quảng Nam villages affected by the February 1968 massacre."
+        }
       }
     ],
     "routes": [
@@ -4890,7 +4951,7 @@
         "sources": [
           "stellman",
           "bien-hoa",
-          "veterans",
+          "agent-health",
           "uxo",
           "vn-uxo"
         ],
