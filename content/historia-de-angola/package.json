@@ -169,14 +169,14 @@
       {
         "id": "dundo",
         "title": "Museu do Dundo",
-        "publisher": "Fundação Brilhante",
-        "url": "https://www.fundacaobrilhante.ao/museu-do-dundo/"
+        "publisher": "Governo Provincial da Lunda Norte",
+        "url": "https://lunda-norte.ao/visite/destinos/44"
       },
       {
         "id": "neto",
         "title": "Maria da Conceição Neto, In Town and Out of Town: A Social History of Huambo",
         "publisher": "SOAS, University of London",
-        "url": "https://eprints.soas.ac.uk/13822/"
+        "url": "https://soas-repository.worktribe.com/output/402023/in-town-and-out-of-town-a-social-history-of-huambo-angola-1902-1961"
       },
       {
         "id": "ball",
@@ -252,9 +252,9 @@
       },
       {
         "id": "apology",
-        "title": "João Lourenço pede desculpas públicas pelas execuções de 27 de Maio, 26 de Maio de 2021",
-        "publisher": "Rádio Nacional de Angola, relato e intervenção oficial",
-        "url": "https://rna.ao/rna.ao/2021/05/26/joao-lourenco-pede-desculpas-publicas-e-perdao-pelas-execucoes-de-27-de-maio/"
+        "title": "João Lourenço pede perdão em nome do Estado às vítimas do massacre de 27 de Maio",
+        "publisher": "Voz da América, serviço em português",
+        "url": "https://www.voaportugues.com/a/jo%C3%A3o-louren%C3%A7o-pede-desculpas-em-nome-do-estado-%C3%A0s-v%C3%ADtimas-do-massacre-de-27-de-maio/5905400.html"
       },
       {
         "id": "unavem",
@@ -277,8 +277,8 @@
       {
         "id": "bicesse",
         "title": "Peace Accords for Angola (Bicesse Accords)",
-        "publisher": "United Nations Peacemaker",
-        "url": "https://peacemaker.un.org/en/node/9614"
+        "publisher": "PA-X, Universidade de Edimburgo, reprodução do documento",
+        "url": "https://www.peaceagreements.org/agreements/207/"
       },
       {
         "id": "hrw94",
@@ -415,8 +415,8 @@
       {
         "id": "mabeko",
         "title": "The Emergence of a Third Liberation Movement in Angola: The Founding History of UNITA, 1964–1966",
-        "publisher": "Journal of Southern African Studies",
-        "url": "https://www.tandfonline.com/doi/full/10.1080/03057070.2026.2679344"
+        "publisher": "Journal of Southern African Studies, registo bibliográfico RePEc",
+        "url": "https://ideas.repec.org/a/taf/cjssxx/v52y2026i1p91-113.html"
       },
       {
         "id": "mpla-versions",
@@ -451,8 +451,8 @@
       {
         "id": "un-angola",
         "title": "Memorandum of Understanding (Luena Agreement)",
-        "publisher": "United Nations Peacemaker",
-        "url": "https://peacemaker.un.org/en/node/9625"
+        "publisher": "PA-X, Universidade de Edimburgo, reprodução do documento",
+        "url": "https://www.peaceagreements.org/agreements/978/"
       },
       {
         "id": "angola-pop",
@@ -463,8 +463,8 @@
       {
         "id": "migracao-fluxos",
         "title": "Cláudia Castelo, A migração de metropolitanos para Angola e Moçambique (1945–1974), Quadro 2",
-        "publisher": "VIII Congresso Luso-Afro-Brasileiro de Ciências Sociais, Centro de Estudos Sociais, Universidade de Coimbra, registo Dialnet",
-        "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=4619665"
+        "publisher": "Centro de Estudos Sociais, Universidade de Coimbra, comunicação e quadro 2",
+        "url": "https://www.ces.uc.pt/en/lab2004/pdfs/ClaudiaCastelo.pdf"
       },
       {
         "id": "veteranos-angola",
@@ -631,8 +631,8 @@
       {
         "id": "usa-rec",
         "title": "Remarks and an Exchange With Reporters Prior to Discussions With Archbishop Desmond Tutu, 19 May 1993",
-        "publisher": "Presidência dos Estados Unidos, reprodução The American Presidency Project",
-        "url": "https://www.presidency.ucsb.edu/documents/remarks-and-exchange-with-reporters-prior-discussions-with-archbishop-desmond-tutu"
+        "publisher": "Presidência dos Estados Unidos, arquivo da Casa Branca",
+        "url": "https://clintonwhitehouse6.archives.gov/1993/05/1993-05-19-remarks-by-president-in-photo-op-with-bishop-desmond-tutu.html"
       },
       {
         "id": "camoes",
@@ -648,9 +648,9 @@
       },
       {
         "id": "semba-rna",
-        "title": "Semba conquista lugar na Lista Representativa do Património Cultural Imaterial da Humanidade",
-        "publisher": "Rádio Nacional de Angola",
-        "url": "https://rna.ao/rna.ao/2026/12/02/e-oficial-semba-conquista-lugar-na-lista-representativa-do-patrimonio-cultural-imaterial-da-humanidade/"
+        "title": "Semba é Património Cultural Imaterial da Humanidade",
+        "publisher": "Governo de Angola",
+        "url": "https://www.governo.gov.ao/noticias/3345/governo/reconhecimento-da-unesco/semba-e-patrimonio-cultural-imaterial-da-humanidade"
       },
       {
         "id": "lusaka",
@@ -734,7 +734,7 @@
         "id": "cuito-memory",
         "title": "A batalha de Cuito Cuanavale 1987–1988: a guerra pela sua memória",
         "publisher": "Tempo e Argumento, Universidade do Estado de Santa Catarina",
-        "url": "https://revistas.udesc.br/index.php/tempo/en/article/view/2175180313322021e0105"
+        "url": "https://revistas.udesc.br/index.php/tempo/pt_BR/article/download/2175180313322021e0105/12896"
       },
       {
         "id": "clist",
@@ -991,9 +991,9 @@
           "en": "Documentation on the ceasefire, elections and armed forces."
         },
         "creator": "Governo de Angola e UNITA",
-        "credit": "United Nations Peacemaker",
+        "credit": "PA-X, Universidade de Edimburgo",
         "license": "Consulta no repositório de origem / Consult at source repository",
-        "rights": "https://peacemaker.un.org/en/node/9614",
+        "rights": "https://www.peaceagreements.org/agreements/207/",
         "sources": [
           "bicesse"
         ]
@@ -1029,9 +1029,9 @@
           "en": "Text supplementing the Lusaka Protocol."
         },
         "creator": "Governo de Angola e UNITA",
-        "credit": "United Nations Peacemaker",
+        "credit": "PA-X, Universidade de Edimburgo",
         "license": "Consulta no repositório de origem / Consult at source repository",
-        "rights": "https://peacemaker.un.org/en/node/9625",
+        "rights": "https://www.peaceagreements.org/agreements/978/",
         "sources": [
           "un-angola"
         ]
@@ -1063,13 +1063,13 @@
           "en": "Presidential statement on 27 May"
         },
         "description": {
-          "pt": "Registo radiofónico da comunicação presidencial de 2021 e do reconhecimento estatal das execuções.",
-          "en": "Broadcast record of the 2021 presidential address and the state’s acknowledgement of executions."
+          "pt": "Notícia com excertos da comunicação presidencial de 2021 sobre o reconhecimento estatal das execuções.",
+          "en": "News coverage with excerpts from the 2021 presidential address acknowledging the executions."
         },
-        "creator": "Rádio Nacional de Angola / João Manuel Gonçalves Lourenço",
-        "credit": "Rádio Nacional de Angola",
+        "creator": "Voz da América / João Manuel Gonçalves Lourenço",
+        "credit": "Voz da América, serviço em português",
         "license": "Consulta no repositório de origem / Consult at source repository",
-        "rights": "https://rna.ao/rna.ao/2021/05/26/joao-lourenco-pede-desculpas-publicas-e-perdao-pelas-execucoes-de-27-de-maio/",
+        "rights": "https://www.voaportugues.com/a/jo%C3%A3o-louren%C3%A7o-pede-desculpas-em-nome-do-estado-%C3%A0s-v%C3%ADtimas-do-massacre-de-27-de-maio/5905400.html",
         "sources": [
           "apology"
         ]
