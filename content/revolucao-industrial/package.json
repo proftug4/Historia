@@ -164,7 +164,31 @@
         "id": "census",
         "title": "Manchester District: Total Population",
         "publisher": "Great Britain Historical GIS, University of Portsmouth",
-        "url": "https://www.visionofbritain.org.uk/unit/10033007/cube/TOT_POP"
+        "url": "https://www.visionofbritain.org.uk/unit/10033007/cube/TOT_POP",
+        "note": {
+          "pt": "Unidade 10033007 (distrito moderno de Manchester, ONS 00BN). Coluna «Current Total Population» (TOT_POP:now). Os dados de origem são do Censo de 1851, Population tables 2, Table [1], «Population Abstract»; a série foi estimada por redelimitação geográfica.",
+          "en": "Unit 10033007 (modern Manchester district, ONS 00BN). “Current Total Population” column (TOT_POP:now). The underlying data come from the 1851 Census, Population tables 2, Table [1], “Population Abstract”; the series was estimated by geographical redistricting."
+        }
+      },
+      {
+        "id": "census-method",
+        "title": "Vision of Britain: historical statistics for modern areas",
+        "publisher": "Great Britain Historical GIS, University of Portsmouth",
+        "url": "https://www.visionofbritain.org.uk/about/faq_statistics/2",
+        "note": {
+          "pt": "Método de redelimitação: sobreposição de áreas e pressuposto de distribuição uniforme da população dentro das unidades históricas de origem. As estimativas não são contagens directas.",
+          "en": "Redistricting method: area overlap and an assumption of uniform population distribution within the original historical units. Estimates are not direct counts."
+        }
+      },
+      {
+        "id": "census-contrast",
+        "title": "1861 Census, Appendix, Table 46, p. 102",
+        "publisher": "Census of Great Britain",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Census_of_England_and_Wales_for_the_year_1861_-_population_tables_%28IA_b24751261_0003%29.pdf#page=124",
+        "note": {
+          "pt": "A tabela apresenta 316 213 habitantes em 1851 nos limites urbanos usados em 1861; é um universo geográfico diferente, não um valor alternativo para a mesma unidade da série.",
+          "en": "The table gives 316,213 residents in 1851 within the urban boundaries used in 1861; this is a different geographical universe, not an alternative value for the same unit as the series."
+        }
       },
       {
         "id": "stink",
@@ -707,18 +731,20 @@
       {
         "id": "manchester-1851",
         "title": {
-          "pt": "Manchester nos números do censo",
-          "en": "Manchester in the census"
+          "pt": "Manchester: estimativas da população",
+          "en": "Manchester: population estimates"
         },
         "body": {
-          "pt": "A série de população do distrito de registo evidencia crescimento. Mudanças de fronteiras administrativas e de compilação condicionam comparações. A gravura dá uma fonte visual de natureza diferente.",
-          "en": "The population series for the registration district shows growth. Boundary and compilation changes affect comparisons. The engraving supplies a different kind of evidence."
+          "pt": "As estimativas de população para os limites do distrito moderno de Manchester mostram crescimento até 1851. Baseiam-se na redelimitação de dados censitários históricos, não em contagens directas dessa unidade. A área urbana histórica tinha outros limites; os valores não são directamente comparáveis. A gravura fornece um testemunho visual de natureza diferente.",
+          "en": "Population estimates for the boundaries of the modern Manchester district show growth up to 1851. They are based on the redistricting of historical census data, not direct counts of that unit. The historical urban area had different boundaries; these values are not directly comparable. The engraving supplies a different kind of visual evidence."
         },
         "sources": [
           "census",
+          "census-method",
+          "census-contrast",
           "goodall"
         ],
-        "certainty": "documented",
+        "certainty": "estimate",
         "start": {
           "year": 1851
         },
@@ -882,31 +908,55 @@
       {
         "id": "pop-manchester",
         "title": {
-          "pt": "População no distrito de Manchester",
-          "en": "Population of Manchester district"
+          "pt": "Estimativa da população no distrito moderno de Manchester",
+          "en": "Estimated population of the modern Manchester district"
         },
         "body": {
-          "pt": "Valores da coluna «Population» do distrito de registo de Manchester. Os limites do distrito diferem dos da cidade actual. Leia a série com as suas notas administrativas.",
-          "en": "Values from the “Population” column for Manchester registration district. Its boundaries differ from those of the present-day city. Read the series with its administrative notes."
+          "pt": "Estimativas de 1801 a 1851 da coluna «Current Total Population», referidas aos limites do distrito moderno de Manchester. A fonte redistribui os valores dos censos históricos segundo a sobreposição das áreas, pressupondo distribuição uniforme da população dentro de cada unidade de origem. São aproximações, não contagens censitárias directas do distrito de registo nem da malha urbana histórica. As contagens históricas de Manchester ajudam a confirmar a tendência de crescimento, mas não medem a mesma área e não devem ser misturadas com esta série.",
+          "en": "Estimates from 1801 to 1851 from the “Current Total Population” column, using the boundaries of the modern Manchester district. The source redistributes historical census values according to area overlap, assuming a uniform population distribution within each original unit. These are approximations, not direct census counts of the registration district or the historical urban area. Historical Manchester counts help confirm the growth trend, but do not measure the same area and should not be combined with this series."
         },
         "columns": [
           {
-            "pt": "Censo",
-            "en": "Census"
+            "pt": "Ano",
+            "en": "Year"
           },
           {
-            "pt": "População",
-            "en": "Population"
+            "pt": "Estimativa da população",
+            "en": "Population estimate"
           }
         ],
         "rows": [
+          {
+            "label": {
+              "pt": "1801",
+              "en": "1801"
+            },
+            "cells": [
+              68854
+            ],
+            "sources": [
+              "census"
+            ]
+          },
+          {
+            "label": {
+              "pt": "1811",
+              "en": "1811"
+            },
+            "cells": [
+              81989
+            ],
+            "sources": [
+              "census"
+            ]
+          },
           {
             "label": {
               "pt": "1821",
               "en": "1821"
             },
             "cells": [
-              81989
+              113375
             ],
             "sources": [
               "census"
@@ -918,7 +968,7 @@
               "en": "1831"
             },
             "cells": [
-              113375
+              163770
             ],
             "sources": [
               "census"
@@ -930,7 +980,19 @@
               "en": "1841"
             },
             "cells": [
-              163770
+              216115
+            ],
+            "sources": [
+              "census"
+            ]
+          },
+          {
+            "label": {
+              "pt": "1851",
+              "en": "1851"
+            },
+            "cells": [
+              288033
             ],
             "sources": [
               "census"
@@ -942,9 +1004,11 @@
           "pt": "habitantes",
           "en": "residents"
         },
-        "certainty": "documented",
+        "certainty": "estimate",
         "sources": [
-          "census"
+          "census",
+          "census-method",
+          "census-contrast"
         ]
       }
     ],
