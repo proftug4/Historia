@@ -179,7 +179,7 @@
         "id": "col",
         "title": "Angola: A Country Study, ed. Thomas Collelo",
         "publisher": "Library of Congress, Federal Research Division",
-        "url": "https://www.loc.gov/resource/gdcmassbookdig.angolacountrystu00coll_0/?st=list",
+        "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/an/angolacountrystu00coll_0/angolacountrystu00coll_0.pdf",
         "note": {
           "pt": "Síntese publicada em 1991, com investigação concluída em 1989. Útil para o período colonial e a primeira fase da guerra.",
           "en": "Published in 1991 and based on research completed in 1989. Useful for the colonial period and the first phase of the war."
@@ -435,7 +435,7 @@
         "id": "unma",
         "title": "Report of the Secretary-General on the United Nations Mission in Angola, S/2002/1353",
         "publisher": "United Nations Security Council",
-        "url": "https://digitallibrary.un.org/record/481305"
+        "url": "https://digitallibrary.un.org/record/481305/files/S_2002_1353-EN.pdf"
       },
       {
         "id": "hrw94",
@@ -533,13 +533,13 @@
         "id": "wburb",
         "title": "Urban population (% of total population), Angola",
         "publisher": "World Bank, World Development Indicators",
-        "url": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=AO"
+        "url": "https://api.worldbank.org/v2/country/AGO/indicator/SP.URB.TOTL.IN.ZS?date=1975:2014&format=json&per_page=60"
       },
       {
         "id": "wboil",
         "title": "Oil rents (% of GDP), Angola",
         "publisher": "World Bank, World Development Indicators",
-        "url": "https://data.worldbank.org/indicator/NY.GDP.PETR.RT.ZS?locations=AO"
+        "url": "https://api.worldbank.org/v2/country/AGO/indicator/NY.GDP.PETR.RT.ZS?date=1990:2014&format=json&per_page=60"
       },
       {
         "id": "wbre",
@@ -555,9 +555,9 @@
       },
       {
         "id": "usrec",
-        "title": "Angola: A Guide to the United States’ History of Recognition, Diplomatic, and Consular Relations",
-        "publisher": "U.S. Department of State, Office of the Historian",
-        "url": "https://history.state.gov/countries/angola/summary"
+        "title": "Remarks and an Exchange With Reporters Prior to Discussions With Archbishop Desmond Tutu, 19 May 1993",
+        "publisher": "Public Papers of the Presidents / U.S. Government Publishing Office",
+        "url": "https://www.govinfo.gov/content/pkg/PPP-1993-book1/pdf/PPP-1993-book1-doc-pg704.pdf"
       },
       {
         "id": "map",
@@ -573,9 +573,9 @@
       },
       {
         "id": "portrait",
-        "title": "Johnas Savimbi, leader of Unita, the Angolan Rebels",
-        "publisher": "Michael Geissinger / Library of Congress via Wikimedia Commons",
-        "url": "https://commons.wikimedia.org/wiki/File:Johnas_Savimbi,_leader_of_Unita,_the_Angolan_Rebels.jpg"
+        "title": "President Ronald Reagan meeting with Jonas Savimbi, 30 January 1986, C33120 (01)",
+        "publisher": "Ronald Reagan Presidential Library / White House Photographic Collection",
+        "url": "https://www.reaganlibrary.gov/archives/photo/c33120-01"
       },
       {
         "id": "year92",
@@ -613,7 +613,7 @@
         "id": "march",
         "title": "Identical letters dated 20 March 2002, S/2002/300",
         "publisher": "Permanent Representative of Angola to the United Nations",
-        "url": "https://digitallibrary.un.org/record/460243",
+        "url": "https://digitallibrary.un.org/record/460243/files/S_2002_300-EN.pdf",
         "note": {
           "pt": "Comunicação oficial do Governo de Angola depositada na ONU. Distingue-se da verificação pela ONU.",
           "en": "Official communication from the Angolan government deposited with the UN. Distinct from UN verification."
@@ -680,6 +680,34 @@
         "title": "História de Angola — Memorando do Luena e fim da guerra",
         "publisher": "Historia",
         "url": "https://proftug4.github.io/Historia/?n=historia-de-angola&e=paz-luena"
+      },
+      {
+        "id": "admission",
+        "title": "Admission of the People’s Republic of Angola to membership in the United Nations, A/RES/31/44",
+        "publisher": "United Nations General Assembly",
+        "url": "https://digitallibrary.un.org/record/199650/files/A_RES_31_44-EN.pdf"
+      },
+      {
+        "id": "lusaka-un",
+        "title": "Lusaka Protocol, annex to S/1994/1441",
+        "publisher": "United Nations Security Council",
+        "url": "https://digitallibrary.un.org/record/198147/files/S_1994_1441-EN.pdf"
+      },
+      {
+        "id": "lusaka-dates",
+        "title": "Letter from the Secretary-General, S/1994/1395",
+        "publisher": "United Nations Security Council",
+        "url": "https://digitallibrary.un.org/record/166840/files/S_1994_1395-EN.pdf",
+        "note": {
+          "pt": "O Secretário-Geral distingue a rubrica de 31 de Outubro da assinatura de 20 de Novembro.",
+          "en": "The Secretary-General distinguishes initialling on 31 October from signature on 20 November."
+        }
+      },
+      {
+        "id": "luena-un",
+        "title": "Memorandum of Understanding, annex to S/2002/483",
+        "publisher": "United Nations Security Council",
+        "url": "https://digitallibrary.un.org/record/472372/files/S_2002_483-EN.pdf"
       }
     ],
     "resources": [
@@ -1850,7 +1878,7 @@
         "category": "pol",
         "certainty": "documented",
         "sources": [
-          "col",
+          "admission",
           "usrec"
         ],
         "places": [
@@ -3442,8 +3470,8 @@
           "en": "Signing of the Lusaka Protocol"
         },
         "body": {
-          "pt": "O protocolo combinou cessar-fogo, aquartelamento e integração militar com compromissos políticos. Os negociadores rubricaram o texto a 15 de Novembro e a assinatura formal ocorreu a 20, como indica o documento anexo da ONU.",
-          "en": "The protocol combined a ceasefire, quartering and military integration with political commitments. Negotiators initialled the text on 15 November and formally signed it on 20 November, as the annexed UN document records."
+          "pt": "O protocolo combinou cessar-fogo, aquartelamento e integração militar com compromissos políticos. Os negociadores rubricaram o texto a 31 de Outubro e a assinatura formal ocorreu a 20, como indica o documento anexo da ONU.",
+          "en": "The protocol combined a ceasefire, quartering and military integration with political commitments. Negotiators initialled the text on 31 October and formally signed it on 20 November, as the annexed UN document records."
         },
         "start": {
           "year": 1994,
@@ -3454,6 +3482,8 @@
         "certainty": "documented",
         "sources": [
           "lusaka",
+          "lusaka-un",
+          "lusaka-dates",
           "un3",
           "hrw99"
         ],
@@ -4338,6 +4368,7 @@
         "certainty": "documented",
         "sources": [
           "luena",
+          "luena-un",
           "unma"
         ],
         "places": [
@@ -6286,7 +6317,7 @@
         }
       },
       {
-        "id": "cuantos-1977",
+        "id": "vitimas-1977",
         "certainty": "disputed",
         "sources": [
           "ai",
