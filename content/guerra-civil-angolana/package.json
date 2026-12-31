@@ -573,9 +573,9 @@
       },
       {
         "id": "portrait",
-        "title": "President Ronald Reagan meeting with Jonas Savimbi, 30 January 1986, C33120 (01)",
-        "publisher": "Ronald Reagan Presidential Library / White House Photographic Collection",
-        "url": "https://www.reaganlibrary.gov/archives/photo/c33120-01"
+        "title": "President Ronald Reagan Meeting with Dr. Jonas Savimbi Regarding Angola in the Oval Office, 30 January 1986",
+        "publisher": "National Archives and Records Administration, catalog 75854577",
+        "url": "https://catalog.archives.gov/id/75854577"
       },
       {
         "id": "year92",
@@ -763,7 +763,7 @@
         },
         "kind": "photograph",
         "creator": "White House Photographic Collection",
-        "credit": "Ronald Reagan Presidential Library, C33120 (01) / Wikimedia Commons",
+        "credit": "National Archives and Records Administration, 75854577 (C33119-8) / Wikimedia Commons",
         "license": "Domínio público nos EUA / U.S. Government work",
         "sources": [
           "portrait"
