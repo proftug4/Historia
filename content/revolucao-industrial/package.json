@@ -166,8 +166,8 @@
         "publisher": "Great Britain Historical GIS, University of Portsmouth",
         "url": "https://www.visionofbritain.org.uk/unit/10033007/cube/TOT_POP",
         "note": {
-          "pt": "Unidade 10033007 (distrito moderno de Manchester, ONS 00BN). Coluna «Current Total Population» (TOT_POP:now). Os dados de origem são do Censo de 1851, Population tables 2, Table [1], «Population Abstract»; a série foi estimada por redelimitação geográfica.",
-          "en": "Unit 10033007 (modern Manchester district, ONS 00BN). “Current Total Population” column (TOT_POP:now). The underlying data come from the 1851 Census, Population tables 2, Table [1], “Population Abstract”; the series was estimated by geographical redistricting."
+          "pt": "Unidade 10033007 (distrito moderno de Manchester, ONS 00BN; áreas modernas de referência de 2024 do projecto). Coluna «Current Total Population» (TOT_POP:now). Os dados de origem são do Censo de 1851, Population tables 2, Table [1], «Population Abstract»; a série foi estimada por redelimitação geográfica.",
+          "en": "Unit 10033007 (modern Manchester district, ONS 00BN; project’s 2024 reference geography for modern areas). “Current Total Population” column (TOT_POP:now). The underlying data come from the 1851 Census, Population tables 2, Table [1], “Population Abstract”; the series was estimated by geographical redistricting."
         }
       },
       {
@@ -176,18 +176,18 @@
         "publisher": "Great Britain Historical GIS, University of Portsmouth",
         "url": "https://www.visionofbritain.org.uk/about/faq_statistics/2",
         "note": {
-          "pt": "Método de redelimitação: sobreposição de áreas e pressuposto de distribuição uniforme da população dentro das unidades históricas de origem. As estimativas não são contagens directas.",
-          "en": "Redistricting method: area overlap and an assumption of uniform population distribution within the original historical units. Estimates are not direct counts."
+          "pt": "Método de redelimitação: sobreposição das áreas modernas com as paróquias históricas e pressuposto de distribuição uniforme da população dentro de cada paróquia de origem. As estimativas não são contagens directas.",
+          "en": "Redistricting method: overlap of modern areas with historical parishes and an assumption of uniform population distribution within each original parish. Estimates are not direct counts."
         }
       },
       {
         "id": "census-contrast",
-        "title": "1861 Census, Appendix, Table 46, p. 102",
-        "publisher": "Census of Great Britain",
+        "title": "Census of England and Wales for the Year 1861, Appendix to Report, Table 46, p. 102",
+        "publisher": "Her Majesty's Stationery Office (printed by George Edward Eyre and William Spottiswoode)",
         "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Census_of_England_and_Wales_for_the_year_1861_-_population_tables_%28IA_b24751261_0003%29.pdf#page=124",
         "note": {
-          "pt": "A tabela apresenta 316 213 habitantes em 1851 nos limites urbanos usados em 1861; é um universo geográfico diferente, não um valor alternativo para a mesma unidade da série.",
-          "en": "The table gives 316,213 residents in 1851 within the urban boundaries used in 1861; this is a different geographical universe, not an alternative value for the same unit as the series."
+          "pt": "A tabela apresenta 316 213 pessoas em 1851 nos limites urbanos usados em 1861; é um universo geográfico diferente, não um valor alternativo para a mesma unidade da série.",
+          "en": "The table gives 316,213 persons in 1851 within the urban boundaries used in 1861; this is a different geographical universe, not an alternative value for the same unit as the series."
         }
       },
       {
@@ -912,8 +912,8 @@
           "en": "Estimated population of the modern Manchester district"
         },
         "body": {
-          "pt": "Estimativas de 1801 a 1851 da coluna «Current Total Population», referidas aos limites do distrito moderno de Manchester. A fonte redistribui os valores dos censos históricos segundo a sobreposição das áreas, pressupondo distribuição uniforme da população dentro de cada unidade de origem. São aproximações, não contagens censitárias directas do distrito de registo nem da malha urbana histórica. As contagens históricas de Manchester ajudam a confirmar a tendência de crescimento, mas não medem a mesma área e não devem ser misturadas com esta série.",
-          "en": "Estimates from 1801 to 1851 from the “Current Total Population” column, using the boundaries of the modern Manchester district. The source redistributes historical census values according to area overlap, assuming a uniform population distribution within each original unit. These are approximations, not direct census counts of the registration district or the historical urban area. Historical Manchester counts help confirm the growth trend, but do not measure the same area and should not be combined with this series."
+          "pt": "Estimativas de 1801 a 1851 da coluna «Current Total Population», para o distrito de Manchester segundo as áreas modernas de referência de 2024 do projecto. A fonte redistribui os valores dos censos históricos segundo a sobreposição dessas áreas com as paróquias históricas, pressupondo distribuição uniforme da população dentro de cada paróquia de origem. São aproximações, não contagens censitárias directas do distrito de registo nem da malha urbana histórica. As contagens históricas de Manchester ajudam a confirmar a tendência de crescimento, mas não medem a mesma área e não devem ser misturadas com esta série.",
+          "en": "Estimates from 1801 to 1851 from the “Current Total Population” column, for the Manchester district using the project’s 2024 reference geography for modern areas. The source redistributes historical census values according to the overlap of these areas with historical parishes, assuming a uniform population distribution within each original parish. These are approximations, not direct census counts of the registration district or the historical urban area. Historical Manchester counts help confirm the growth trend, but do not measure the same area and should not be combined with this series."
         },
         "columns": [
           {
@@ -1001,8 +1001,8 @@
         ],
         "chartColumn": 1,
         "unit": {
-          "pt": "habitantes",
-          "en": "residents"
+          "pt": "pessoas",
+          "en": "persons"
         },
         "certainty": "estimate",
         "sources": [
