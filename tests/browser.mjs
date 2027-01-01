@@ -107,7 +107,9 @@ try {
   await page.goto(nav('revolucao-industrial'));
   await clickTab(page,'Indicadores');
   await waitText(page,'.story-body h3','Manchester');
-  assert.equal(await page.locator('tbody .bar').count(),3);
+  assert.equal(await page.locator('tbody .bar').count(),6);
+  assert.deepEqual(await page.locator('tbody tr').evaluateAll(rows=>rows.map(row=>[Number(row.querySelector('th').innerText),Number(row.querySelector('td').innerText.replace(/[^0-9]/g,''))])),[[1801,68854],[1811,81989],[1821,113375],[1831,163770],[1841,216115],[1851,288033]]);
+  assert.equal(await page.locator('.story-body article .chip').innerText(),'Estimativa');
   await page.goto(nav(space,'apollo-11'));
   await waitText(page,'[data-event-detail] h3','Apollo 11 aluna');
   await clickTab(page,'Indicadores');
